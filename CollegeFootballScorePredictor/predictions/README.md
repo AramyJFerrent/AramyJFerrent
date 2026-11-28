@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sat Nov 28, 2026 04:14 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Sat Nov 28, 2026 05:15 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,30 +12,28 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 11/28 4:15 PM | Oklahoma @ Missouri | Oklahoma 20, Missouri 17 | Oklahoma 51% | Oklahoma -105 / Missouri +105 | 21.2 – 20.7 | 9–34 / 9–34 | Oklahoma -2.8 / Oklahoma -0.2 | 42.3 / 41.8 | no edge | no edge | no edge |  |
-| Sat 11/28 4:15 PM | Michigan State @ Rutgers | Michigan State 24, Rutgers 21 | Michigan State 56% | Michigan State -130 / Rutgers +130 | 24.3 – 22.1 | 10–38 / 10–35 | Rutgers -0.6 / Michigan State -2.5 | 51.0 / 45.5 | no edge | no edge | no edge |  |
-| Sat 11/28 6:00 PM | Boise State @ Colorado State | Boise State 48, Colorado State 27 | Boise State 90% | Boise State -870 / Colorado State +870 | 47.9 – 27.6 | 33–63 / 13–42 | Boise State -13.3 / Boise State -21.0 | 68.6 / 77.2 | no edge | Colorado State (+948): EV +4.5%, 10%, stake 0.1u | Under 77.25 (-110*): EV +3.9%, 54%, stake 1.1u | * price not posted; assumed -110 |
-| Sat 11/28 6:15 PM | Kansas @ Oklahoma State | Kansas 31, Oklahoma State 34 | Oklahoma State 64% | Kansas +180 / Oklahoma State -180 | 29.3 – 35.1 | 16–44 / 20–51 | Oklahoma State -3.1 / Oklahoma State -6.0 | 59.4 / 65.5 | no edge | no edge | no edge |  |
-| Sat 11/28 6:30 PM | San Diego State @ Washington State | San Diego State 21, Washington State 24 | Washington State 59% | San Diego State +140 / Washington State -140 | 21.9 – 24.9 | 10–35 / 13–38 | San Diego State -0.9 / Washington State -3.5 | 48.3 / 46.5 | no edge | no edge | no edge |  |
-| Sat 11/28 7:00 PM | Tennessee @ Vanderbilt | Tennessee 31, Vanderbilt 17 | Tennessee 83% | Tennessee -490 / Vanderbilt +490 | 28.6 – 15.1 | 14–43 / 3–27 | Tennessee -13.8 / Tennessee -13.5 | 45.6 / 43.2 | no edge | no edge | no edge |  |
-| Sat 11/28 7:00 PM | Purdue @ Indiana | Purdue 14, Indiana 38 | Indiana 95% | Purdue +1735 / Indiana -1735 | 14.3 – 37.9 | 3–26 / 23–54 | Indiana -25.2 / Indiana -23.5 | 49.8 / 52.8 | no edge | no edge | no edge |  |
-| Sat 11/28 7:30 PM | Auburn @ Alabama | Auburn 17, Alabama 31 | Alabama 82% | Auburn +465 / Alabama -465 | 19.0 – 32.7 | 7–31 / 17–48 | Alabama -9.9 / Alabama -14.0 | 51.5 / 51.8 | no edge | no edge | no edge |  |
-| Sat 11/28 7:30 PM | Pittsburgh @ California | Pittsburgh 28, California 21 | Pittsburgh 74% | Pittsburgh -285 / California +285 | 28.5 – 19.3 | 14–43 / 7–32 | Pittsburgh -8.7 / Pittsburgh -9.2 | 49.4 / 47.5 | no edge | no edge | no edge |  |
-| Sat 11/28 7:30 PM | Washington @ Oregon | Washington 17, Oregon 31 | Oregon 82% | Washington +445 / Oregon -445 | 18.9 – 32.4 | 7–31 / 17–48 | Oregon -13.8 / Oregon -13.5 | 48.9 / 51.8 | no edge | no edge | no edge |  |
-| Sat 11/28 9:00 PM | Arizona State @ Arizona | Arizona State 24, Arizona 31 | Arizona 73% | Arizona State +270 / Arizona -270 | 22.1 – 31.4 | 10–35 / 17–45 | Arizona -7.1 / Arizona -9.5 | 53.4 / 53.5 | no edge | no edge | no edge |  |
-| Sat 11/28 9:00 PM | Nevada @ UNLV | Nevada 17, UNLV 24 | UNLV 64% | Nevada +175 / UNLV -175 | 19.8 – 24.8 | 7–33 / 13–38 | UNLV -9.6 / UNLV -4.5 | 45.5 / 44.5 | no edge | no edge | no edge |  |
-| Sat 11/28 9:30 PM | Baylor @ Houston | Baylor 28, Houston 31 | Houston 58% | Baylor +140 / Houston -140 | 26.8 – 29.9 | 13–41 / 16–45 | Houston -1.9 / Houston -3.2 | 57.3 / 56.5 | no edge | no edge | no edge |  |
+| Sat 11/28 6:00 PM | Boise State @ Colorado State | Boise State 48, Colorado State 27 | Boise State 91% | Boise State -980 / Colorado State +980 | 48.2 – 27.5 | 33–64 / 13–42 | Boise State -13.3 / Boise State -21.5 | 68.6 / 77.5 | no edge | no edge | Under 77.5 (-110*): EV +5.5%, 55%, stake 1.5u | * price not posted; assumed -110 |
+| Sat 11/28 6:15 PM | Kansas @ Oklahoma State | Kansas 31, Oklahoma State 34 | Oklahoma State 63% | Kansas +170 / Oklahoma State -170 | 29.5 – 34.9 | 16–44 / 20–50 | Oklahoma State -3.1 / Oklahoma State -5.8 | 59.4 / 65.5 | no edge | no edge | no edge |  |
+| Sat 11/28 6:30 PM | San Diego State @ Washington State | San Diego State 21, Washington State 24 | Washington State 59% | San Diego State +145 / Washington State -145 | 21.9 – 24.9 | 10–35 / 13–38 | San Diego State -0.9 / Washington State -3.5 | 48.3 / 46.5 | no edge | no edge | no edge |  |
+| Sat 11/28 7:00 PM | Tennessee @ Vanderbilt | Tennessee 31, Vanderbilt 17 | Tennessee 83% | Tennessee -500 / Vanderbilt +500 | 28.6 – 15.1 | 14–43 / 3–27 | Tennessee -13.8 / Tennessee -13.5 | 45.6 / 43.2 | no edge | no edge | no edge |  |
+| Sat 11/28 7:00 PM | Purdue @ Indiana | Purdue 14, Indiana 38 | Indiana 95% | Purdue +1830 / Indiana -1830 | 14.3 – 37.9 | 3–26 / 23–55 | Indiana -25.2 / Indiana -23.5 | 49.8 / 52.8 | no edge | no edge | no edge |  |
+| Sat 11/28 7:30 PM | Auburn @ Alabama | Auburn 17, Alabama 31 | Alabama 82% | Auburn +465 / Alabama -465 | 19.5 – 33.1 | 7–32 / 17–49 | Alabama -9.9 / Alabama -14.0 | 51.5 / 52.8 | no edge | no edge | no edge |  |
+| Sat 11/28 7:30 PM | Pittsburgh @ California | Pittsburgh 28, California 21 | Pittsburgh 73% | Pittsburgh -270 / California +270 | 28.5 – 19.3 | 14–42 / 7–33 | Pittsburgh -8.7 / Pittsburgh -9.2 | 49.4 / 47.5 | no edge | no edge | no edge |  |
+| Sat 11/28 7:30 PM | Washington @ Oregon | Washington 17, Oregon 31 | Oregon 82% | Washington +450 / Oregon -450 | 18.6 – 32.2 | 7–31 / 17–48 | Oregon -13.8 / Oregon -13.5 | 48.9 / 51.2 | no edge | no edge | no edge |  |
+| Sat 11/28 9:00 PM | Arizona State @ Arizona | Arizona State 24, Arizona 31 | Arizona 72% | Arizona State +265 / Arizona -265 | 21.6 – 30.9 | 10–35 / 17–45 | Arizona -7.1 / Arizona -9.5 | 53.4 / 52.2 | no edge | no edge | no edge |  |
+| Sat 11/28 9:00 PM | Nevada @ UNLV | Nevada 21, UNLV 24 | UNLV 63% | Nevada +170 / UNLV -170 | 20.0 – 24.7 | 7–32 / 10–38 | UNLV -9.6 / UNLV -4.2 | 45.5 / 44.5 | no edge | no edge | no edge |  |
+| Sat 11/28 9:30 PM | Baylor @ Houston | Baylor 28, Houston 31 | Houston 58% | Baylor +135 / Houston -135 | 26.8 – 29.9 | 14–41 / 16–44 | Houston -1.9 / Houston -3.2 | 57.3 / 56.5 | no edge | no edge | no edge |  |
 | Sat 11/28 9:30 PM | Texas State @ Utah State | Texas State 31, Utah State 24 | Texas State 69% | Texas State -220 / Utah State +220 | 30.7 – 23.3 | 17–45 / 10–37 | Texas State -8.8 / Texas State -7.2 | 57.2 / 53.2 | no edge | no edge | no edge |  |
-| Sat 11/28 10:00 PM | Oregon State @ Fresno State | Oregon State 28, Fresno State 31 | Fresno State 54% | Oregon State +115 / Fresno State -115 | 28.9 – 30.2 | 14–44 / 17–45 | Oregon State -0.8 / Fresno State -1.5 | 58.3 / 59.2 | no edge | no edge | no edge |  |
-| Sat 11/28 11:00 PM | Sacramento State @ Hawai'i | Sacramento State 14, Hawai'i 28 | Hawai'i 84% | Sacramento State +520 / Hawai'i -520 | 13.7 – 27.2 | 3–24 / 13–42 | Hawai'i -12.7 / Hawai'i -13.5 | 47.4 / 39.5 | no edge | no edge | no edge |  |
+| Sat 11/28 10:00 PM | Oregon State @ Fresno State | Oregon State 28, Fresno State 31 | Fresno State 54% | Oregon State +115 / Fresno State -115 | 28.9 – 30.2 | 14–44 / 16–45 | Oregon State -0.8 / Fresno State -1.5 | 58.3 / 59.2 | no edge | no edge | no edge |  |
+| Sat 11/28 11:00 PM | Sacramento State @ Hawai'i | Sacramento State 13, Hawai'i 27 | Hawai'i 84% | Sacramento State +530 / Hawai'i -530 | 13.7 – 27.2 | 3–24 / 13–42 | Hawai'i -12.7 / Hawai'i -13.5 | 47.4 / 39.5 | no edge | no edge | Over 39.5 (-110*): EV +4.1%, 55%, stake 1.1u | * price not posted; assumed -110 |
 
 ## 2026 Week 14
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Fri 12/04 7:00 PM | Jacksonville State @ Liberty | Jacksonville State 21, Liberty 31 | Liberty 76% | Jacksonville State +320 / Liberty -320 | 20.4 – 30.9 | 7–34 / 17–45 | Liberty -10.5 / – | 51.2 / – | no line yet | no line yet (fair: Liberty -320) | no line yet |  |
-| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 38 | Boise State 84% | San Diego State +540 / Boise State -540 | 21.5 – 36.6 | 9–35 / 21–52 | Boise State -12.0 / Boise State -15.5 | 56.4 / 58.5 | no edge | no edge | no edge |  |
-| Sat 12/05 12:00 PM | Wake Forest vs Miami | Wake Forest 28, Miami 31 | Miami 57% | Wake Forest +130 / Miami -130 | 27.5 – 29.8 | 14–42 / 16–45 | Miami -0.8 / Miami -2.5 | 56.4 / 57.5 | no edge | no edge | no edge | neutral site |
+| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 38 | Boise State 84% | San Diego State +510 / Boise State -510 | 21.1 – 36.2 | 9–34 / 21–52 | Boise State -12.0 / Boise State -15.5 | 56.4 / 57.5 | no edge | no edge | no edge |  |
+| Sat 12/05 12:00 PM | Wake Forest vs Miami | Wake Forest 28, Miami 31 | Miami 56% | Wake Forest +125 / Miami -125 | 27.5 – 29.8 | 14–42 / 16–45 | Miami -0.8 / Miami -2.5 | 56.4 / 57.5 | no edge | no edge | no edge | neutral site |
 
 ## How the 2026 predictions have done
 
