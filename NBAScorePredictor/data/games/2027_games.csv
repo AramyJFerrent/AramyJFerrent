@@ -269,17 +269,17 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401909323,2027,R,2026-11-26 01:30:00+00:00,HOU,PHX,116.0,104.0,4.0,False,Toyota Center (Houston),Houston,TX
 401909324,2027,R,2026-11-26 03:00:00+00:00,GSW,SAC,129.0,110.0,4.0,False,Chase Center,San Francisco,CA
 401909325,2027,R,2026-11-26 03:00:00+00:00,POR,SAS,116.0,111.0,4.0,False,Moda Center,Portland,OR
-401909326,2027,R,2026-11-28 00:00:00+00:00,NYK,MIA,,,,False,Madison Square Garden,New York,NY
-401909327,2027,R,2026-11-28 00:30:00+00:00,DET,MIL,,,,False,Little Caesars Arena,Detroit,MI
-401909328,2027,R,2026-11-28 00:30:00+00:00,IND,PHI,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401909329,2027,R,2026-11-28 00:30:00+00:00,TOR,BKN,,,,False,Scotiabank Arena,Toronto,ON
-401909330,2027,R,2026-11-28 01:00:00+00:00,BOS,ATL,,,,False,TD Garden,Boston,MA
-401909331,2027,R,2026-11-28 01:30:00+00:00,MIN,MEM,,,,False,Target Center,Minneapolis,MN
-401909332,2027,R,2026-11-28 02:00:00+00:00,PHX,DAL,,,,False,Mortgage Matchup Center,Phoenix,AZ
-401909333,2027,R,2026-11-28 02:30:00+00:00,SAS,LAL,,,,False,Frost Bank Center,San Antonio,TX
-401909334,2027,R,2026-11-28 02:30:00+00:00,UTA,DEN,,,,False,Delta Center,Salt Lake City,UT
-401909335,2027,R,2026-11-28 02:30:00+00:00,LAC,NOP,,,,False,Intuit Dome,Inglewood,CA
-401909336,2027,R,2026-11-28 02:30:00+00:00,POR,GSW,,,,False,Moda Center,Portland,OR
+401909326,2027,R,2026-11-28 00:00:00+00:00,NYK,MIA,105.0,108.0,4.0,False,Madison Square Garden,New York,NY
+401909327,2027,R,2026-11-28 00:30:00+00:00,DET,MIL,113.0,98.0,4.0,False,Little Caesars Arena,Detroit,MI
+401909328,2027,R,2026-11-28 00:30:00+00:00,IND,PHI,87.0,111.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401909329,2027,R,2026-11-28 00:30:00+00:00,TOR,BKN,124.0,100.0,4.0,False,Scotiabank Arena,Toronto,ON
+401909330,2027,R,2026-11-28 01:00:00+00:00,BOS,ATL,86.0,87.0,4.0,False,TD Garden,Boston,MA
+401909331,2027,R,2026-11-28 01:30:00+00:00,MIN,MEM,109.0,114.0,4.0,False,Target Center,Minneapolis,MN
+401909332,2027,R,2026-11-28 02:00:00+00:00,PHX,DAL,109.0,113.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
+401909333,2027,R,2026-11-28 02:30:00+00:00,SAS,LAL,99.0,96.0,4.0,False,Frost Bank Center,San Antonio,TX
+401909334,2027,R,2026-11-28 02:30:00+00:00,UTA,DEN,107.0,120.0,4.0,False,Delta Center,Salt Lake City,UT
+401909335,2027,R,2026-11-28 02:30:00+00:00,LAC,NOP,104.0,105.0,4.0,False,Intuit Dome,Inglewood,CA
+401909336,2027,R,2026-11-28 02:30:00+00:00,POR,GSW,116.0,94.0,4.0,False,Moda Center,Portland,OR
 401910046,2027,R,2026-11-28 22:00:00+00:00,WAS,ORL,,,,False,Capital One Arena,Washington,DC
 401910047,2027,R,2026-11-28 23:00:00+00:00,CHA,BKN,,,,False,Spectrum Center,Charlotte,NC
 401910048,2027,R,2026-11-29 01:00:00+00:00,CHI,IND,,,,False,United Center,Chicago,IL
@@ -317,13 +317,39 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910080,2027,R,2026-12-03 01:00:00+00:00,MIL,NYK,,,,False,Fiserv Forum,Milwaukee,WI
 401910081,2027,R,2026-12-03 01:00:00+00:00,NOP,LAL,,,,False,Smoothie King Center,New Orleans,LA
 401910082,2027,R,2026-12-03 01:00:00+00:00,OKC,BKN,,,,False,Paycom Center,Oklahoma City,OK
+401910085,2027,R,2026-12-03 01:00:00+00:00,ATL,IND,,,,False,State Farm Arena,Atlanta,GA
+401910088,2027,R,2026-12-03 01:00:00+00:00,SAS,TOR,,,,False,Frost Bank Center,San Antonio,TX
 401910083,2027,R,2026-12-03 02:00:00+00:00,PHX,SAC,,,,False,Mortgage Matchup Center,Phoenix,AZ
 401910084,2027,R,2026-12-03 03:30:00+00:00,LAC,MIN,,,,False,Intuit Dome,Inglewood,CA
-401910085,2027,R,2026-12-04 00:00:00+00:00,ATL,IND,,,,False,State Farm Arena,Atlanta,GA
 401910086,2027,R,2026-12-04 00:30:00+00:00,MIA,WAS,,,,False,Kaseya Center,Miami,FL
 401910087,2027,R,2026-12-04 01:00:00+00:00,CHI,CLE,,,,False,United Center,Chicago,IL
-401910088,2027,R,2026-12-04 01:00:00+00:00,SAS,TOR,,,,False,Frost Bank Center,San Antonio,TX
 401910089,2027,R,2026-12-04 03:00:00+00:00,POR,UTA,,,,False,Moda Center,Portland,OR
+401909450,2027,R,2026-12-05 00:00:00+00:00,ATL,PHI,,,,False,State Farm Arena,Atlanta,GA
+401909451,2027,R,2026-12-05 02:30:00+00:00,DAL,SAS,,,,False,American Airlines Center,Dallas,TX
+401909452,2027,R,2026-12-06 00:30:00+00:00,DET,BOS,,,,False,Little Caesars Arena,Detroit,MI
+401909453,2027,R,2026-12-06 03:00:00+00:00,POR,MEM,,,,False,Moda Center,Portland,OR
+401937096,2027,R,2026-12-06 20:30:00+00:00,HOU,PHX,,,,False,Toyota Center (Houston),Houston,TX
+401937097,2027,R,2026-12-06 22:00:00+00:00,UTA,MIL,,,,False,Delta Center,Salt Lake City,UT
+401937098,2027,R,2026-12-06 23:00:00+00:00,CLE,ORL,,,,False,Rocket Arena,Cleveland,OH
+401937099,2027,R,2026-12-06 23:00:00+00:00,NYK,WAS,,,,False,Madison Square Garden,New York,NY
+401937100,2027,R,2026-12-07 00:00:00+00:00,MIN,LAC,,,,False,Target Center,Minneapolis,MN
+401937101,2027,R,2026-12-07 00:00:00+00:00,OKC,LAL,,,,False,Paycom Center,Oklahoma City,OK
+401937102,2027,R,2026-12-07 02:00:00+00:00,DEN,SAC,,,,False,Ball Arena,Denver,CO
+401937103,2027,R,2026-12-08 00:00:00+00:00,IND,MIA,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
+401937104,2027,R,2026-12-08 00:30:00+00:00,TOR,CHA,,,,False,Scotiabank Arena,Toronto,ON
+401937105,2027,R,2026-12-08 01:00:00+00:00,CHI,BKN,,,,False,United Center,Chicago,IL
+401937106,2027,R,2026-12-08 01:00:00+00:00,NOP,GSW,,,,False,Smoothie King Center,New Orleans,LA
+401937107,2027,R,2026-12-11 00:00:00+00:00,CHA,NYK,,,,False,Spectrum Center,Charlotte,NC
+401937108,2027,R,2026-12-11 00:00:00+00:00,ORL,CHI,,,,False,Kia Center,Orlando,FL
+401937109,2027,R,2026-12-11 00:00:00+00:00,WAS,IND,,,,False,Capital One Arena,Washington,DC
+401937110,2027,R,2026-12-11 00:30:00+00:00,BKN,NOP,,,,False,Barclays Center,Brooklyn,NY
+401937111,2027,R,2026-12-11 00:30:00+00:00,MIA,CLE,,,,False,Kaseya Center,Miami,FL
+401937112,2027,R,2026-12-11 01:00:00+00:00,MIL,TOR,,,,False,Fiserv Forum,Milwaukee,WI
+401937113,2027,R,2026-12-11 02:00:00+00:00,PHX,OKC,,,,False,Mortgage Matchup Center,Phoenix,AZ
+401937114,2027,R,2026-12-11 03:00:00+00:00,GSW,DEN,,,,False,Chase Center,San Francisco,CA
+401937115,2027,R,2026-12-11 03:00:00+00:00,LAL,UTA,,,,False,crypto.com Arena,Los Angeles,CA
+401937116,2027,R,2026-12-11 03:00:00+00:00,SAC,MIN,,,,False,Golden 1 Center,Sacramento,CA
+401937117,2027,R,2026-12-11 03:30:00+00:00,LAC,HOU,,,,False,Intuit Dome,Inglewood,CA
 401910090,2027,R,2026-12-12 22:00:00+00:00,MEM,MIL,,,,False,FedExForum,Memphis,TN
 401910091,2027,R,2026-12-13 00:00:00+00:00,WAS,CHA,,,,False,Capital One Arena,Washington,DC
 401910092,2027,R,2026-12-13 00:30:00+00:00,PHI,ORL,,,,False,Xfinity Mobile Arena,Philadelphia,PA
