@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sat Nov 28, 2026 04:17 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Sat Nov 28, 2026 07:32 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -18,17 +18,17 @@ Saturday, December 05, 2026 · first bout locks Sat Dec 5, 10:00 AM ET
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Israel Adesanya** vs. **Shara Magomedov**<br>MW, 5 rds | Adesanya 59% – 41% Magomedov | -145 / +145 | Adesanya 60% (-166 / +140) | Adesanya 46% (+120) | Adesanya 32% / 5% / 22%<br>Magomedov 23% / 4% / 14% | 36% | Adesanya by KO/TKO (32%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Adesanya +215 / +1750 / +350<br>Magomedov +335 / +2350 / +635 |
 | **Ian Machado Garry** vs. **Yaroslav Amosov**<br>WW, 3 rds | Garry 59% – 41% Amosov | -140 / +140 | Garry 60% (-170 / +142) | Garry 42% (+140) | Garry 17% / 6% / 36%<br>Amosov 4% / 20% / 17% | 53% | Garry by decision (36%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Garry +470 / +1690 / +180<br>Amosov +2215 / +405 / +485 |
-| **Serghei Spivac** vs. **Mario Pinto**<br>HW, 3 rds | Spivac 22% – 78% Pinto | +365 / -365 | Spivac 28% (+250 / -305) | Spivac 23% (+335) | Spivac 7% / 3% / 11%<br>Pinto 35% / 14% / 30% | 41% | Pinto by KO/TKO (35%) | Pinto (-305): EV +4.2%, 78%, stake 3.0u | no edge | no prices yet; fair KO / Sub / Dec<br>Spivac +1250 / +3205 / +800<br>Pinto +190 / +630 / +230 |
+| **Serghei Spivac** vs. **Mario Pinto**<br>HW, 3 rds | Spivac 22% – 78% Pinto | +350 / -350 | Spivac 28% (+240 / -298) | Spivac 23% (+335) | Spivac 8% / 3% / 11%<br>Pinto 34% / 14% / 30% | 41% | Pinto by KO/TKO (34%) | Pinto (-298): EV +4.0%, 78%, stake 3.0u | no edge | no prices yet; fair KO / Sub / Dec<br>Spivac +1210 / +3105 / +775<br>Pinto +190 / +635 / +235 |
 | **Levan Chokheli** vs. **Islam Dulatov**<br>WW, 3 rds | Chokheli 37% – 63% Dulatov | +170 / -170 | Chokheli 38% (+154 / -185) | Chokheli 47% (+110) | Chokheli 19% / 3% / 15%<br>Dulatov 29% / 6% / 28% | 43% | Dulatov by KO/TKO (29%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Chokheli +435 / +3720 / +550<br>Dulatov +245 / +1470 / +255 |
 | **Mairon Santos** vs. **Akbar Abdullaev**<br>LW, 3 rds, UFC debut: Abdullaev | Santos 31% – 69% Abdullaev | +220 / -220 | Santos 27% (+260 / -325) | Santos 73% (-275) | Santos 13% / 3% / 15%<br>Abdullaev 20% / 13% / 36% | 51% | Abdullaev by decision (36%) | Santos (+260): EV +12.4%, 31%, stake 1.2u | no edge | no prices yet; fair KO / Sub / Dec<br>Santos +670 / +3100 / +560<br>Abdullaev +400 / +680 / +180 |
 | **Magomed Tuchalov** vs. **Ion Cutelaba**<br>LHW, 3 rds | Tuchalov 65% – 35% Cutelaba | -185 / +185 | Tuchalov 62% (-185 / +154) | Tuchalov 59% (-145) | Tuchalov 25% / 16% / 24%<br>Cutelaba 11% / 10% / 15% | 38% | Tuchalov by KO/TKO (25%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Tuchalov +300 / +530 / +320<br>Cutelaba +810 / +920 / +585 |
+| **Luke Riley** vs. **Gabriel Santos**<br>FW, 3 rds | Riley 58% – 42% Santos | -135 / +135 | Riley 54% (-130 / +110) | Riley 64% (-180) | Riley 26% / 3% / 29%<br>Santos 10% / 8% / 24% | 53% | Riley by decision (29%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Riley +290 / +2795 / +245<br>Santos +880 / +1150 / +315 |
 | **Bruno Silva** vs. **Jafel Filho**<br>FLW, 3 rds, UFC debut: Silva | Silva 45% – 55% Filho | +120 / -120 | no line yet | Silva 45% (+120) | Silva 9% / 11% / 25%<br>Filho 6% / 30% / 18% | 43% | Filho by submission (30%) | no line yet | no edge | no prices yet; fair KO / Sub / Dec<br>Silva +1000 / +775 / +305<br>Filho +1450 / +235 / +445 |
 | **Uran Satybaldiev** vs. **Ivan Gnizditskiy**<br>LHW, 3 rds, UFC debut: Gnizditskiy | Satybaldiev 56% – 44% Gnizditskiy | -125 / +125 | Satybaldiev 56% (-142 / +120) | Satybaldiev 48% (+110) | Satybaldiev 26% / 16% / 13%<br>Gnizditskiy 21% / 7% / 16% | 30% | Satybaldiev by KO/TKO (26%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Satybaldiev +280 / +510 / +650<br>Gnizditskiy +380 / +1330 / +515 |
 | **Marco Tulio** vs. **JunYong Park**<br>MW, 3 rds | Tulio 59% – 41% Park | -145 / +145 | no line yet | Tulio 59% (-145) | Tulio 28% / 6% / 25%<br>Park 18% / 7% / 16% | 40% | Tulio by KO/TKO (28%) | no line yet | no price yet; fair Over 2.5 +125, Under -125 | no prices yet; fair KO / Sub / Dec<br>Tulio +255 / +1490 / +310<br>Park +455 / +1275 / +540 |
 | **Pavel Andrusca** vs. **Mehemmedeli Osmanli**<br>BW, 3 rds | Andrusca 66% – 34% Osmanli | -190 / +190 | Andrusca 56% (-142 / +120) | Andrusca 83% (-480) | Andrusca 12% / 13% / 41%<br>Osmanli 9% / 5% / 20% | 61% | Andrusca by decision (41%) | Andrusca (-142): EV +11.8%, 66%, stake 3.0u | no edge | no prices yet; fair KO / Sub / Dec<br>Andrusca +745 / +660 / +145<br>Osmanli +990 / +1775 / +405 |
 | **Modestino Rodrigues** vs. **Matthieu Letho Duclos**<br>MW, 3 rds, UFC debut: Rodrigues | Rodrigues 43% – 57% Duclos | +135 / -135 | Rodrigues 46% (+110 / -130) | Rodrigues 38% (+165) | Rodrigues 16% / 8% / 18%<br>Duclos 31% / 7% / 19% | 37% | Duclos by KO/TKO (31%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rodrigues +520 / +1115 / +450<br>Duclos +220 / +1360 / +420 |
 | **Abdul Hussein** vs. **Hecher Sosa**<br>BW, 3 rds | Hussein 65% – 35% Sosa | -185 / +185 | Hussein 61% (-175 / +145) | Hussein 66% (-195) | Hussein 17% / 23% / 25%<br>Sosa 8% / 3% / 23% | 48% | Hussein by decision (25%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Hussein +480 / +340 / +300<br>Sosa +1085 / +2840 / +330 |
-| **Luke Riley** vs. **Gabriel Santos**<br>FW, 3 rds | Riley 58% – 42% Santos | -135 / +135 | Riley 54% (-130 / +110) | Riley 64% (-180) | Riley 26% / 3% / 29%<br>Santos 10% / 8% / 24% | 53% | Riley by decision (29%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Riley +290 / +2795 / +245<br>Santos +880 / +1150 / +315 |
 | **Mateusz Rębecki** vs. **Elves Brener**<br>LW, 3 rds | Rębecki 55% – 45% Brener | -120 / +120 | Rębecki 54% (-130 / +110) | Rębecki 53% (-110) | Rębecki 21% / 6% / 28%<br>Brener 19% / 6% / 20% | 48% | Rębecki by decision (28%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rębecki +365 / +1580 / +260<br>Brener +420 / +1645 / +400 |
 
 When it ends (either fighter):
@@ -41,13 +41,13 @@ When it ends (either fighter):
 | Chokheli vs. Dulatov | 30% | 18% | 9% |  |  | 43% |
 | Santos vs. Abdullaev | 25% | 16% | 8% |  |  | 51% |
 | Tuchalov vs. Cutelaba | 33% | 19% | 9% |  |  | 38% |
+| Riley vs. Santos | 24% | 15% | 8% |  |  | 53% |
 | Silva vs. Filho | 30% | 18% | 9% |  |  | 43% |
 | Satybaldiev vs. Gnizditskiy | 40% | 21% | 9% |  |  | 30% |
 | Tulio vs. Park | 32% | 19% | 9% |  |  | 40% |
 | Andrusca vs. Osmanli | 19% | 13% | 7% |  |  | 61% |
 | Rodrigues vs. Duclos | 34% | 19% | 9% |  |  | 37% |
 | Hussein vs. Sosa | 27% | 17% | 8% |  |  | 48% |
-| Riley vs. Santos | 24% | 15% | 8% |  |  | 53% |
 | Rębecki vs. Brener | 27% | 17% | 8% |  |  | 48% |
 
 ## UFC 335: Oliveira vs. Lopes
