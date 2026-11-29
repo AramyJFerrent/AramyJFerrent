@@ -1,6 +1,6 @@
 # MLB score predictions
 
-Updated Sat Nov 28, 2026 03:51 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
+Updated Sun Nov 29, 2026 03:38 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
 
 Each game is simulated 10,000 times inning by inning from tonight's starting pitchers, lineups and bullpens, with the home team skipping the bottom of the ninth when ahead, walk-offs, and the runner on second in regular-season extra innings. The predicted score is a common final score in which the likelier winner wins. Baseball is the most luck-driven of the major sports, so read the win chance and the ranges (80% of simulated outcomes for each team) before the single score.
 
@@ -54,9 +54,9 @@ Runs per game better than an average team against an average opponent at a neutr
 | # | Team | Net | Lineup | Rotation | Bullpen | Fielding and the rest | Starter innings | Elo |
 |---|---|---|---|---|---|---|---|---|
 | 1 | LAD | +1.49 | +0.75 | +0.40 | +0.11 | +0.23 | 5.2 | 1576 |
-| 2 | MIL | +0.94 | +0.39 | +0.16 | +0.15 | +0.24 | 4.9 | 1613 |
-| 3 | ATL | +0.70 | +0.33 | +0.15 | +0.09 | +0.13 | 5.1 | 1529 |
-| 4 | CHC | +0.67 | +0.58 | +0.03 | +0.00 | +0.06 | 5.3 | 1539 |
+| 2 | MIL | +0.93 | +0.39 | +0.16 | +0.15 | +0.24 | 4.9 | 1613 |
+| 3 | ATL | +0.70 | +0.33 | +0.15 | +0.09 | +0.12 | 5.1 | 1529 |
+| 4 | CHC | +0.67 | +0.57 | +0.03 | +0.00 | +0.06 | 5.3 | 1539 |
 | 5 | NYY | +0.64 | +0.19 | +0.19 | +0.07 | +0.19 | 5.2 | 1560 |
 | 6 | SD | +0.62 | +0.37 | -0.02 | +0.15 | +0.12 | 5.0 | 1546 |
 | 7 | PHI | +0.62 | +0.21 | +0.23 | +0.10 | +0.09 | 5.5 | 1531 |
@@ -73,7 +73,7 @@ Runs per game better than an average team against an average opponent at a neutr
 | 18 | TEX | +0.15 | +0.05 | +0.05 | +0.06 | +0.00 | 5.0 | 1489 |
 | 19 | TOR | +0.11 | -0.02 | +0.03 | +0.03 | +0.07 | 4.8 | 1502 |
 | 20 | MIN | +0.10 | +0.08 | +0.09 | +0.02 | -0.10 | 5.3 | 1470 |
-| 21 | BAL | +0.02 | +0.01 | -0.08 | +0.06 | +0.03 | 5.4 | 1496 |
+| 21 | BAL | +0.02 | +0.01 | -0.08 | +0.06 | +0.02 | 5.4 | 1496 |
 | 22 | KC | -0.16 | -0.02 | -0.04 | -0.04 | -0.07 | 5.2 | 1460 |
 | 23 | WSH | -0.25 | +0.05 | -0.08 | -0.06 | -0.16 | 4.7 | 1475 |
 | 24 | MIA | -0.33 | -0.26 | -0.05 | +0.01 | -0.03 | 4.8 | 1502 |
