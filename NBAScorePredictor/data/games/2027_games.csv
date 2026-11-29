@@ -280,11 +280,11 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401909334,2027,R,2026-11-28 02:30:00+00:00,UTA,DEN,107.0,120.0,4.0,False,Delta Center,Salt Lake City,UT
 401909335,2027,R,2026-11-28 02:30:00+00:00,LAC,NOP,104.0,105.0,4.0,False,Intuit Dome,Inglewood,CA
 401909336,2027,R,2026-11-28 02:30:00+00:00,POR,GSW,116.0,94.0,4.0,False,Moda Center,Portland,OR
-401910046,2027,R,2026-11-28 22:00:00+00:00,WAS,ORL,,,,False,Capital One Arena,Washington,DC
-401910047,2027,R,2026-11-28 23:00:00+00:00,CHA,BKN,,,,False,Spectrum Center,Charlotte,NC
-401910048,2027,R,2026-11-29 01:00:00+00:00,CHI,IND,,,,False,United Center,Chicago,IL
-401910049,2027,R,2026-11-29 01:00:00+00:00,MIL,OKC,,,,False,Fiserv Forum,Milwaukee,WI
-401910050,2027,R,2026-11-29 01:30:00+00:00,HOU,PHI,,,,False,Toyota Center (Houston),Houston,TX
+401910046,2027,R,2026-11-28 22:00:00+00:00,WAS,ORL,91.0,116.0,4.0,False,Capital One Arena,Washington,DC
+401910047,2027,R,2026-11-28 23:00:00+00:00,CHA,BKN,116.0,118.0,4.0,False,Spectrum Center,Charlotte,NC
+401910048,2027,R,2026-11-29 01:00:00+00:00,CHI,IND,108.0,107.0,4.0,False,United Center,Chicago,IL
+401910049,2027,R,2026-11-29 01:00:00+00:00,MIL,OKC,119.0,111.0,4.0,False,Fiserv Forum,Milwaukee,WI
+401910050,2027,R,2026-11-29 01:30:00+00:00,HOU,PHI,131.0,93.0,4.0,False,Toyota Center (Houston),Houston,TX
 401910054,2027,R,2026-11-29 20:30:00+00:00,CLE,MIA,,,,False,Rocket Arena,Cleveland,OH
 401910051,2027,R,2026-11-29 21:00:00+00:00,MEM,LAL,,,,False,FedExForum,Memphis,TN
 401910052,2027,R,2026-11-29 21:00:00+00:00,SAS,BOS,,,,False,Frost Bank Center,San Antonio,TX
