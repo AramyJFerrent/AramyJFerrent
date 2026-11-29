@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sat Nov 28, 2026 10:01 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Sun Nov 29, 2026 04:28 AM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -8,21 +8,21 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns judge each bet by its expected value per $1 staked at the posted price, using the final prediction: the model blended with the line, run through the score simulator, pushes included, and anchored to the market's own chances so that only what the blend moves off the line counts. The model's own spread and total (shown alongside) sit several points from the line in most games, but the blend keeps only the share of that disagreement the model has earned in past seasons, so edges are rare. The side with the higher value is shown when it reaches 3% (+3 cents per $1), as the team or side, the price, the expected value, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll with at most 3 units on one game; anything short is no edge. Where a book posts no price for a spread or total it is assumed to be -110 and marked -110*; moneylines are never assumed. In the walk-forward backtest against closing lines, edges returned spread -100.0% on 1 bets (posted prices, 2016–2019); spread -3.9% on 156 bets (assumed -110 prices, 2016–2025); moneyline +13.7% on 575 bets (posted prices, 2016–2025); total +2.6% on 367 bets (posted prices, 2016–2019); total -5.7% on 172 bets (assumed -110 prices, 2016–2025). None of these is clearly above zero, so treat these edges as an experiment, not a betting system. The live record is tracked below, graded at the price logged with the last prediction before kickoff.
 
-## 2026 Week 13
-
-| Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 11/28 11:00 PM | Sacramento State @ Hawai'i | Sacramento State 14, Hawai'i 28 | Hawai'i 83% | Sacramento State +505 / Hawai'i -505 | 13.8 – 27.0 | 3–25 / 13–41 | Hawai'i -12.9 / Hawai'i -13.2 | 47.2 / 39.5 | no edge | no edge | no edge |  |
-
 ## 2026 Week 14
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Fri 12/04 7:00 PM | Jacksonville State @ Liberty | Jacksonville State 17, Liberty 31 | Liberty 81% | Jacksonville State +435 / Liberty -435 | 19.5 – 32.8 | 7–33 / 17–48 | Liberty -11.4 / Liberty -13.5 | 51.5 / 52.5 | no edge | no edge | no edge |  |
-| Fri 12/04 8:00 PM | Texas Tech vs Utah | Texas Tech 28, Utah 31 | Utah 56% | Texas Tech +125 / Utah -125 | 28.3 – 30.7 | 14–43 / 17–45 | Utah -1.1 / Utah -2.5 | 52.0 / 60.5 | no edge | no edge | no edge | neutral site |
-| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 35 | Boise State 82% | San Diego State +460 / Boise State -460 | 21.5 – 35.8 | 10–35 / 20–51 | Boise State -12.0 / Boise State -14.5 | 56.2 / 57.5 | no edge | no edge | no edge |  |
-| Sat 12/05 12:00 PM | Wake Forest vs Miami | Wake Forest 28, Miami 31 | Miami 57% | Wake Forest +135 / Miami -135 | 27.2 – 30.0 | 13–41 / 16–45 | Miami -0.9 / Miami -3.0 | 55.5 / 57.5 | no edge | no edge | no edge | neutral site |
-| Sat 12/05 12:00 PM | Toledo vs Buffalo | Toledo 28, Buffalo 21 | Toledo 70% | Toledo -230 / Buffalo +230 | 28.6 – 21.1 | 14–43 / 9–34 | Toledo -11.5 / Toledo -7.0 | 50.6 / 49.5 | no edge | no edge | no edge | neutral site |
+| Fri 12/04 7:00 PM | Jacksonville State @ Liberty | Jacksonville State 17, Liberty 31 | Liberty 82% | Jacksonville State +445 / Liberty -445 | 19.5 – 32.8 | 7–33 / 17–48 | Liberty -11.4 / Liberty -13.5 | 51.5 / 52.5 | no edge | no edge | no edge |  |
+| Fri 12/04 8:00 PM | Texas Tech vs Utah | Texas Tech 28, Utah 31 | Utah 55% | Texas Tech +125 / Utah -125 | 28.3 – 30.7 | 14–43 / 17–45 | Utah -1.1 / Utah -2.5 | 52.0 / 60.5 | no edge | no edge | no edge | neutral site |
+| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 38 | Boise State 86% | San Diego State +630 / Boise State -630 | 20.6 – 36.7 | 7–34 / 21–52 | Boise State -12.0 / Boise State -16.5 | 56.2 / 57.5 | no edge | no edge | no edge |  |
+| Sat 12/05 12:00 PM | Wake Forest vs Miami | Wake Forest 28, Miami 31 | Miami 57% | Wake Forest +130 / Miami -130 | 27.6 – 30.4 | 14–42 / 16–45 | Miami -0.9 / Miami -3.0 | 55.5 / 58.5 | no edge | no edge | no edge | neutral site |
+| Sat 12/05 12:00 PM | Toledo vs Buffalo | Toledo 28, Buffalo 21 | Toledo 69% | Toledo -225 / Buffalo +225 | 28.6 – 21.1 | 14–43 / 9–34 | Toledo -11.5 / Toledo -7.0 | 50.6 / 49.5 | no edge | no edge | no edge | neutral site |
+
+## 2026 Week 15
+
+| Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sat 12/12 3:00 PM | Navy vs Army | Navy 21, Army 24 | Army 53% | Navy +110 / Army -110 | 21.2 – 22.3 | 9–35 / 10–35 | Navy -2.2 / Army -1.5 | 57.8 / 40.5 | no edge | no edge | Over 40.5 (-110*): EV +12.0%, 59%, stake 3.0u | neutral site, * price not posted; assumed -110 |
 
 ## How the 2026 predictions have done
 
