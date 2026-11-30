@@ -1,6 +1,6 @@
 # MLB score predictions
 
-Updated Sun Nov 29, 2026 03:38 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
+Updated Mon Nov 30, 2026 04:45 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
 
 Each game is simulated 10,000 times inning by inning from tonight's starting pitchers, lineups and bullpens, with the home team skipping the bottom of the ninth when ahead, walk-offs, and the runner on second in regular-season extra innings. The predicted score is a common final score in which the likelier winner wins. Baseball is the most luck-driven of the major sports, so read the win chance and the ranges (80% of simulated outcomes for each team) before the single score.
 
@@ -55,11 +55,11 @@ Runs per game better than an average team against an average opponent at a neutr
 |---|---|---|---|---|---|---|---|---|
 | 1 | LAD | +1.49 | +0.75 | +0.40 | +0.11 | +0.23 | 5.2 | 1576 |
 | 2 | MIL | +0.93 | +0.39 | +0.16 | +0.15 | +0.24 | 4.9 | 1613 |
-| 3 | ATL | +0.70 | +0.33 | +0.15 | +0.09 | +0.12 | 5.1 | 1529 |
+| 3 | ATL | +0.70 | +0.34 | +0.15 | +0.09 | +0.12 | 5.1 | 1529 |
 | 4 | CHC | +0.67 | +0.57 | +0.03 | +0.00 | +0.06 | 5.3 | 1539 |
-| 5 | NYY | +0.64 | +0.19 | +0.19 | +0.07 | +0.19 | 5.2 | 1560 |
-| 6 | SD | +0.62 | +0.37 | -0.02 | +0.15 | +0.12 | 5.0 | 1546 |
-| 7 | PHI | +0.62 | +0.21 | +0.23 | +0.10 | +0.09 | 5.5 | 1531 |
+| 5 | NYY | +0.63 | +0.19 | +0.19 | +0.07 | +0.18 | 5.2 | 1560 |
+| 6 | PHI | +0.62 | +0.21 | +0.23 | +0.10 | +0.09 | 5.5 | 1531 |
+| 7 | SD | +0.62 | +0.37 | -0.02 | +0.15 | +0.12 | 5.0 | 1546 |
 | 8 | TB | +0.58 | +0.07 | +0.22 | +0.13 | +0.16 | 5.2 | 1552 |
 | 9 | NYM | +0.48 | +0.51 | -0.02 | +0.03 | -0.04 | 5.2 | 1497 |
 | 10 | ARI | +0.48 | +0.41 | +0.01 | +0.11 | -0.04 | 5.2 | 1512 |
@@ -78,11 +78,11 @@ Runs per game better than an average team against an average opponent at a neutr
 | 23 | WSH | -0.25 | +0.05 | -0.08 | -0.06 | -0.16 | 4.7 | 1475 |
 | 24 | MIA | -0.33 | -0.26 | -0.05 | +0.01 | -0.03 | 4.8 | 1502 |
 | 25 | STL | -0.36 | -0.22 | -0.10 | -0.01 | -0.04 | 5.1 | 1481 |
-| 26 | CIN | -0.57 | -0.18 | -0.21 | +0.00 | -0.18 | 5.0 | 1456 |
+| 26 | CIN | -0.56 | -0.18 | -0.21 | +0.00 | -0.18 | 5.0 | 1456 |
 | 27 | SF | -0.64 | -0.51 | -0.10 | -0.02 | +0.00 | 4.8 | 1461 |
 | 28 | ATH | -0.64 | -0.01 | -0.18 | -0.07 | -0.39 | 4.8 | 1405 |
 | 29 | LAA | -0.67 | -0.54 | -0.02 | -0.03 | -0.07 | 5.2 | 1434 |
-| 30 | COL | -0.95 | -0.19 | -0.24 | -0.00 | -0.53 | 4.9 | 1379 |
+| 30 | COL | -0.95 | -0.19 | -0.24 | -0.00 | -0.52 | 4.9 | 1379 |
 
 ## Current model fit
 
