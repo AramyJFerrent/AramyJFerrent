@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Sun Nov 29, 2026 09:53 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Sun Nov 29, 2026 11:14 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,10 +14,10 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | WAS @ CHA | WAS 108, CHA 110 | CHA 55% | WAS +125 / CHA -125 | CHA -1.6 | 217.8 | 94–122 / 96–124 | 5% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.2)<br>CHA: Dennis Schroder (out); Kon Knueppel (out) (-0.2) | no line yet | no line yet | no line yet |
-| 7:00 PM | DEN @ DET | DEN 112, DET 113 | DET 54% | DEN +115 / DET -115 | DET -1.1 | 224.8 | 97–126 / 99–127 | 5% | DEN: Spencer Jones (out) (+0.8)<br>DET: Cade Cunningham (out); Duncan Robinson (out); Jalen Duren (out) (-1.0) | no line yet | no line yet | no line yet |
-| 7:30 PM | OKC @ BKN | OKC 117, BKN 110 | OKC 72% | OKC -250 / BKN +250<br>posted OKC -261 / BKN +214 | OKC -7.6 / OKC -7.5 (fav covers 51%) | 226.6 / 226.5 (over 50%) | 103–131 / 95–124 | 4% | OKC: Chet Holmgren (out); Jalen Williams (out); Aday Mara (out); Cason Wallace (out); Jaylin Williams (out) (+1.5)<br>BKN: Nolan Traore (out); Moritz Wagner (out) (+0.9) | no edge | no edge | no edge |
-| 7:30 PM | LAL @ HOU | LAL 111, HOU 117 | HOU 67% | LAL +200 / HOU -200 | HOU -5.7 | 228.2 | 97–126 / 102–132 | 5% | HOU: Steven Adams (out) (-0.5) | no line yet | no line yet | no line yet |
+| 7:00 PM | WAS @ CHA | WAS 106, CHA 109 | CHA 60% | WAS +150 / CHA -150<br>posted WAS +124 / CHA -147 | CHA -3.1 / CHA -3.5 (fav covers 51%) | 214.8 / 214.5 (over 50%) | 92–120 / 95–123 | 5% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.2)<br>CHA: Dennis Schroder (out); Kon Knueppel (out) (-0.2) | no edge | no edge | no edge |
+| 7:00 PM | DEN @ DET | DEN 111, DET 113 | DET 54% | DEN +120 / DET -120 | DET -1.5 | 224.2 | 97–126 / 99–127 | 5% | DEN: Spencer Jones (day-to-day) (+0.3)<br>DET: Cade Cunningham (out); Duncan Robinson (out); Jalen Duren (out) (-1.0) | no line yet | no line yet | no line yet |
+| 7:30 PM | OKC @ BKN | OKC 117, BKN 109 | OKC 74% | OKC -280 / BKN +280<br>posted OKC -331 / BKN +266 | OKC -8.4 / OKC -8.5 (fav covers 50%) | 225.6 / 225.5 (over 50%) | 103–131 / 94–123 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Aday Mara (out); Cason Wallace (out); Jaylin Williams (out) (+1.5)<br>BKN: Nolan Traore (out); Moritz Wagner (out) (+0.9) | no edge | no edge | no edge |
+| 7:30 PM | LAL @ HOU | LAL 108, HOU 115 | HOU 70% | LAL +235 / HOU -235<br>posted LAL +213 / HOU -259 | HOU -7.1 / HOU -7.5 (fav covers 49%) | 223.4 / 223.5 (over 49%) | 94–123 / 101–129 | 4% | HOU: Steven Adams (out) (-0.5) | no edge | no edge | no edge |
 | 8:00 PM | BOS @ DAL | BOS 112, DAL 108 | BOS 61% | BOS -160 / DAL +160 | BOS -3.8 | 219.6 | 98–126 / 94–122 | 6% | BOS: Mitchell Robinson (out) (+0.4)<br>DAL: Daniel Gafford (day-to-day); Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no line yet | no line yet | no line yet |
 | 8:00 PM | SAS @ MIL | SAS 119, MIL 108 | SAS 80% | SAS -390 / MIL +390 | SAS -11.2 | 227.5 | 105–134 / 94–123 | 4% | SAS: Tobias Harris (out) (+0.8)<br>MIL: Myles Turner (out) (-0.3) | no line yet | no line yet | no line yet |
 | 10:00 PM | NOP @ SAC | NOP 115, SAC 116 | SAC 52% | NOP +110 / SAC -110 | SAC -0.6 | 229.8 | 100–129 / 101–130 | 5% | NOP: Zion Williamson (out); Dejounte Murray (out); Bennedict Mathurin (out) (-1.3)<br>SAC: Maxime Raynaud (out); Zach LaVine (out) (+0.4) | no line yet | no line yet | no line yet |
@@ -85,7 +85,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 5 | DET | +5.0 | +4.9 | +1.7 | +3.4 | 97.6 | -1.0 | 1642 |
 | 6 | LAL | +4.4 | +4.4 | +3.1 | +1.3 | 101.2 | +0.0 | 1604 |
 | 7 | NYK | +4.3 | +4.1 | +0.0 | +4.4 | 95.1 | +0.9 | 1691 |
-| 8 | DEN | +4.2 | +4.2 | +4.5 | -0.3 | 101.3 | +0.8 | 1565 |
+| 8 | DEN | +4.2 | +4.2 | +4.5 | -0.3 | 101.3 | +0.3 | 1565 |
 | 9 | POR | +3.7 | +3.8 | +1.9 | +1.8 | 102.6 | -1.1 | 1611 |
 | 10 | OKC | +1.9 | +1.9 | -0.5 | +2.3 | 100.6 | +1.5 | 1589 |
 | 11 | MIA | +1.4 | +1.4 | +2.4 | -1.1 | 104.1 | +0.0 | 1563 |
