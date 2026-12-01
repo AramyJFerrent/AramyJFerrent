@@ -2944,126 +2944,158 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401891330,2026,12,regular,Chicago State,Southern Utah,0,False,fcs,fcs,FCS Independents,Big Sky,60,21.0000,-8.1237,3.0000,14.0000,-7.0906,7.0000,-1.0330,-12.1784,13,1,39,-1.1622
 401891330,2026,12,regular,Southern Utah,Chicago State,1,False,fcs,fcs,Big Sky,FCS Independents,65,33.0000,11.8653,17.0000,12.0000,4.6795,21.0000,7.1858,12.1784,11,1,32,8.6846
 401856756,2026,13,regular,Texas,Texas A&M,0,False,fbs,fbs,SEC,SEC,65,65.0000,-15.1711,21.0000,36.0000,-9.7496,29.0000,-5.4215,3.7028,11,3,0,0.0000
-401856756,2026,13,regular,Texas A&M,Texas,1,False,fbs,fbs,SEC,SEC,60,60.0000,-14.6623,18.0000,37.0000,-7.5673,23.0000,-7.0950,-3.7028,10,2,0,0.0000
-401856758,2026,13,regular,Arkansas,LSU,1,False,fbs,fbs,SEC,SEC,63,63.0000,-11.0732,23.0000,36.0000,-4.3643,27.0000,-6.7089,-0.3921,9,1,0,0.0000
+401856756,2026,13,regular,Texas A&M,Texas,1,False,fbs,fbs,SEC,SEC,60,60.0000,-14.6956,18.0000,37.0000,-7.6006,23.0000,-7.0950,-3.7028,10,2,0,0.0000
+401856757,2026,13,regular,Alabama,Auburn,1,False,fbs,fbs,SEC,SEC,71,71.0000,5.8336,29.0000,36.0000,4.2246,35.0000,1.6090,-0.4384,12,3,0,0.0000
+401856757,2026,13,regular,Auburn,Alabama,0,False,fbs,fbs,SEC,SEC,52,52.0000,4.5051,27.0000,13.0000,2.8721,39.0000,1.6330,0.4384,12,1,0,0.0000
+401856758,2026,13,regular,Arkansas,LSU,1,False,fbs,fbs,SEC,SEC,64,64.0000,-9.3956,24.0000,37.0000,-2.7646,27.0000,-6.6310,-0.3921,9,1,0,0.0000
 401856758,2026,13,regular,LSU,Arkansas,0,False,fbs,fbs,SEC,SEC,83,83.0000,9.3149,43.0000,39.0000,2.3977,44.0000,6.9172,0.3921,11,2,0,0.0000
-401856759,2026,13,regular,Florida,Florida State,0,False,fbs,fbs,SEC,ACC,53,53.0000,-10.9367,21.0000,18.0000,-5.0748,35.0000,-5.8619,9.7205,12,4,0,0.0000
-401856759,2026,13,regular,Florida State,Florida,1,False,fbs,fbs,ACC,SEC,72,72.0000,-18.5490,25.0000,41.0000,-16.2287,31.0000,-2.3202,-9.7205,13,1,0,0.0000
+401856759,2026,13,regular,Florida,Florida State,0,False,fbs,fbs,SEC,ACC,54,54.0000,-11.0179,21.0000,18.0000,-5.0748,36.0000,-5.9431,8.0372,12,4,0,0.0000
+401856759,2026,13,regular,Florida State,Florida,1,False,fbs,fbs,ACC,SEC,72,72.0000,-18.5490,25.0000,41.0000,-16.2287,31.0000,-2.3202,-8.0372,13,1,0,0.0000
 401856760,2026,13,regular,Georgia,Georgia Tech,1,False,fbs,fbs,SEC,ACC,79,42.0000,23.3557,28.0000,25.0000,15.4901,17.0000,7.8656,0.4281,10,0,37,15.8191
 401856760,2026,13,regular,Georgia Tech,Georgia,0,False,fbs,fbs,ACC,SEC,41,25.0000,-8.6590,7.0000,9.0000,-5.2060,16.0000,-3.4530,-0.4281,10,0,16,-1.2518
-401856761,2026,13,regular,Kentucky,Louisville,1,False,fbs,fbs,SEC,ACC,52,52.0000,1.4037,23.0000,17.0000,-2.3519,35.0000,3.7556,2.9628,10,1,0,0.0000
-401856761,2026,13,regular,Louisville,Kentucky,0,False,fbs,fbs,ACC,SEC,72,72.0000,10.3222,33.0000,37.0000,-2.9874,35.0000,13.3096,-2.9628,9,2,0,0.0000
-401856762,2026,13,regular,Mississippi State,Ole Miss,0,False,fbs,fbs,SEC,SEC,60,54.0000,-5.1664,22.0000,31.0000,-11.6721,23.0000,6.5057,0.7821,11,1,6,-0.6987
+401856761,2026,13,regular,Kentucky,Louisville,1,False,fbs,fbs,SEC,ACC,52,52.0000,1.0985,23.0000,17.0000,-2.3519,35.0000,3.4503,2.7281,10,1,0,0.0000
+401856761,2026,13,regular,Louisville,Kentucky,0,False,fbs,fbs,ACC,SEC,72,72.0000,10.3222,33.0000,37.0000,-2.9874,35.0000,13.3096,-2.7281,9,2,0,0.0000
+401856762,2026,13,regular,Mississippi State,Ole Miss,0,False,fbs,fbs,SEC,SEC,60,54.0000,-5.2496,22.0000,31.0000,-11.7553,23.0000,6.5057,0.7821,11,1,6,-0.6987
 401856762,2026,13,regular,Ole Miss,Mississippi State,1,False,fbs,fbs,SEC,SEC,66,66.0000,10.8977,33.0000,38.0000,6.4998,28.0000,4.3979,-0.7821,11,2,0,0.0000
 401856763,2026,13,regular,Missouri,Oklahoma,1,False,fbs,fbs,SEC,SEC,44,44.0000,5.3148,18.0000,28.0000,11.6892,16.0000,-6.3744,-0.6045,12,3,0,0.0000
 401856763,2026,13,regular,Oklahoma,Missouri,0,False,fbs,fbs,SEC,SEC,74,74.0000,14.2410,44.0000,33.0000,13.4350,41.0000,0.8061,0.6045,11,2,0,0.0000
-401856764,2026,13,regular,Clemson,South Carolina,1,False,fbs,fbs,ACC,SEC,68,68.0000,8.4902,28.0000,29.0000,4.0815,39.0000,4.4087,-4.7669,12,0,0,0.0000
-401856764,2026,13,regular,South Carolina,Clemson,0,False,fbs,fbs,SEC,ACC,63,63.0000,-12.8094,23.0000,30.0000,-7.3583,33.0000,-5.4511,4.7669,11,1,0,0.0000
-401856875,2026,13,regular,Colorado,UCF,1,False,fbs,fbs,Big 12,Big 12,81,58.0000,22.2811,31.0000,18.0000,8.2689,40.0000,14.0122,0.1357,13,0,23,-2.8576
+401856764,2026,13,regular,Clemson,South Carolina,1,False,fbs,fbs,ACC,SEC,68,68.0000,8.4902,28.0000,29.0000,4.0629,39.0000,4.4273,-4.5313,12,0,0,0.0000
+401856764,2026,13,regular,South Carolina,Clemson,0,False,fbs,fbs,SEC,ACC,64,64.0000,-8.5550,24.0000,31.0000,-7.1227,33.0000,-1.4323,4.5313,12,1,0,0.0000
+401856765,2026,13,regular,Tennessee,Vanderbilt,0,False,fbs,fbs,SEC,SEC,80,76.0000,-4.3571,36.0000,27.0000,4.1084,49.0000,-8.4655,4.0071,12,4,4,-7.9537
+401856765,2026,13,regular,Vanderbilt,Tennessee,1,False,fbs,fbs,SEC,SEC,52,49.0000,-14.8700,11.0000,38.0000,-14.6471,11.0000,-0.2229,-4.0071,11,2,3,-1.5097
+401856873,2026,13,regular,Arizona,Arizona State,1,False,fbs,fbs,Big 12,Big 12,36,30.0000,10.9389,13.0000,17.0000,10.6518,13.0000,0.2871,0.8788,11,0,6,-3.6196
+401856873,2026,13,regular,Arizona State,Arizona,0,False,fbs,fbs,Big 12,Big 12,93,55.0000,-16.5012,17.0000,37.0000,-21.3958,18.0000,4.8947,-0.8788,13,0,38,3.3590
+401856874,2026,13,regular,Baylor,Houston,0,False,fbs,fbs,Big 12,Big 12,67,67.0000,13.6733,30.0000,41.0000,0.3860,26.0000,13.2873,-0.8832,12,2,0,0.0000
+401856874,2026,13,regular,Houston,Baylor,1,False,fbs,fbs,Big 12,Big 12,84,84.0000,11.7830,40.0000,34.0000,0.7250,50.0000,11.0580,0.8832,13,3,0,0.0000
+401856875,2026,13,regular,Colorado,UCF,1,False,fbs,fbs,Big 12,Big 12,81,58.0000,22.3479,31.0000,18.0000,8.2689,40.0000,14.0790,0.1357,13,0,23,-2.8576
 401856875,2026,13,regular,UCF,Colorado,0,False,fbs,fbs,Big 12,Big 12,50,22.0000,-2.0030,5.0000,14.0000,0.4346,8.0000,-2.4377,-0.1357,13,0,28,12.2064
 401856876,2026,13,regular,BYU,Cincinnati,1,False,fbs,fbs,Big 12,Big 12,55,49.0000,22.8700,29.0000,30.0000,16.4805,19.0000,6.3896,-0.8162,10,0,6,0.4880
-401856876,2026,13,regular,Cincinnati,BYU,0,False,fbs,fbs,Big 12,Big 12,63,47.0000,-0.4612,18.0000,17.0000,4.5635,30.0000,-5.0247,0.8162,10,1,16,-4.5813
+401856876,2026,13,regular,Cincinnati,BYU,0,False,fbs,fbs,Big 12,Big 12,63,47.0000,3.0882,18.0000,17.0000,4.5635,30.0000,-1.4753,0.8162,10,1,16,-4.5813
+401856877,2026,13,regular,Kansas,Oklahoma State,0,False,fbs,fbs,Big 12,Big 12,83,83.0000,13.7288,37.0000,29.0000,-4.2019,54.0000,17.9307,-1.2705,12,2,0,0.0000
+401856877,2026,13,regular,Oklahoma State,Kansas,1,False,fbs,fbs,Big 12,Big 12,63,63.0000,21.6211,31.0000,40.0000,16.5578,23.0000,5.0633,1.2705,12,2,0,0.0000
 401856878,2026,13,regular,Iowa State,Kansas State,1,False,fbs,fbs,Big 12,Big 12,55,48.0000,20.6869,21.0000,18.0000,12.0189,30.0000,8.6680,-3.4377,12,1,7,-2.3707
 401856878,2026,13,regular,Kansas State,Iowa State,0,False,fbs,fbs,Big 12,Big 12,55,51.0000,-6.2272,19.0000,20.0000,2.5930,31.0000,-8.8202,3.4377,13,2,4,5.3318
 401856879,2026,13,regular,TCU,Texas Tech,0,False,fbs,fbs,Big 12,Big 12,86,52.0000,-6.3621,18.0000,26.0000,2.0587,26.0000,-8.4208,-16.5018,13,2,34,18.3660
-401856879,2026,13,regular,Texas Tech,TCU,1,False,fbs,fbs,Big 12,Big 12,52,40.0000,13.2694,22.0000,24.0000,18.0212,16.0000,-4.7518,16.5018,12,2,12,3.0496
-401856880,2026,13,regular,Utah,West Virginia,1,False,fbs,fbs,Big 12,Big 12,64,32.0000,19.0730,19.0000,17.0000,18.3810,15.0000,0.6919,12.5309,12,1,32,-2.8044
+401856879,2026,13,regular,Texas Tech,TCU,1,False,fbs,fbs,Big 12,Big 12,52,40.0000,13.2694,21.0000,24.0000,18.0212,16.0000,-4.7518,16.5018,12,2,12,3.0496
+401856880,2026,13,regular,Utah,West Virginia,1,False,fbs,fbs,Big 12,Big 12,66,33.0000,19.0241,20.0000,17.0000,18.3286,16.0000,0.6956,12.5309,12,1,33,1.0731
 401856880,2026,13,regular,West Virginia,Utah,0,False,fbs,fbs,Big 12,Big 12,77,43.0000,2.6122,18.0000,18.0000,1.0044,25.0000,1.6078,-12.5309,13,0,34,18.5743
-401858311,2026,13,regular,Boston College,Miami,0,False,fbs,fbs,ACC,ACC,54,47.0000,-6.6800,12.0000,23.0000,-14.0063,24.0000,7.3263,0.2324,11,1,7,0.6979
+401858311,2026,13,regular,Boston College,Miami,0,False,fbs,fbs,ACC,ACC,54,47.0000,-7.1119,12.0000,23.0000,-14.4382,24.0000,7.3263,0.2324,11,1,7,0.6979
 401858311,2026,13,regular,Miami,Boston College,1,False,fbs,fbs,ACC,ACC,71,50.0000,23.1384,28.0000,32.0000,26.1742,18.0000,-3.0358,-0.2324,10,1,21,0.2095
-401858312,2026,13,regular,Duke,Wake Forest,0,False,fbs,fbs,ACC,ACC,59,51.0000,-13.0234,17.0000,24.0000,-8.5926,27.0000,-4.4308,-8.0661,11,0,8,-0.2163
-401858312,2026,13,regular,Wake Forest,Duke,1,False,fbs,fbs,ACC,ACC,59,55.0000,3.3205,23.0000,25.0000,1.2140,30.0000,2.1065,8.0661,11,1,4,-0.1157
-401858313,2026,13,regular,NC State,North Carolina,0,False,fbs,fbs,ACC,ACC,63,49.0000,-10.6332,19.0000,35.0000,-8.1449,14.0000,-2.4883,-4.2390,12,2,14,-1.8199
-401858313,2026,13,regular,North Carolina,NC State,1,False,fbs,fbs,ACC,ACC,65,57.0000,3.2954,31.0000,32.0000,6.4283,25.0000,-3.1330,4.2390,10,0,8,-3.4467
-401858314,2026,13,regular,Notre Dame,Syracuse,0,False,fbs,fbs,FBS Independents,ACC,58,27.0000,25.7871,16.0000,14.0000,16.0697,13.0000,9.7175,2.5464,9,1,31,4.2774
+401858312,2026,13,regular,Duke,Wake Forest,0,False,fbs,fbs,ACC,ACC,59,51.0000,-13.0594,17.0000,24.0000,-8.6286,27.0000,-4.4308,-9.1203,11,0,8,-0.2163
+401858312,2026,13,regular,Wake Forest,Duke,1,False,fbs,fbs,ACC,ACC,59,55.0000,5.2839,23.0000,25.0000,3.1773,30.0000,2.1065,9.1203,11,1,4,-0.1157
+401858313,2026,13,regular,NC State,North Carolina,0,False,fbs,fbs,ACC,ACC,63,49.0000,-10.6332,19.0000,35.0000,-8.1449,14.0000,-2.4883,-4.2390,12,2,14,-2.4859
+401858313,2026,13,regular,North Carolina,NC State,1,False,fbs,fbs,ACC,ACC,66,57.0000,3.2954,31.0000,32.0000,6.4283,25.0000,-3.1330,4.2390,10,0,9,-4.2847
+401858314,2026,13,regular,Notre Dame,Syracuse,0,False,fbs,fbs,FBS Independents,ACC,58,27.0000,22.3881,16.0000,14.0000,12.7076,13.0000,9.6804,2.5464,9,1,31,4.2774
 401858314,2026,13,regular,Syracuse,Notre Dame,1,False,fbs,fbs,ACC,FBS Independents,69,38.0000,-4.7558,14.0000,10.0000,-4.8130,28.0000,0.0572,-2.5464,10,1,31,7.4763
-401858316,2026,13,regular,SMU,Stanford,0,False,fbs,fbs,ACC,ACC,72,72.0000,13.8610,36.0000,39.0000,17.6974,33.0000,-3.8363,0.9035,10,2,0,0.0000
-401858316,2026,13,regular,Stanford,SMU,1,False,fbs,fbs,ACC,ACC,75,75.0000,25.1351,42.0000,46.0000,20.7484,29.0000,4.3867,-0.9035,9,0,0,0.0000
-401858317,2026,13,regular,Virginia,Virginia Tech,0,False,fbs,fbs,ACC,ACC,65,63.0000,2.2294,29.0000,22.0000,-2.1317,41.0000,4.3611,1.5891,12,3,2,0.4490
+401858315,2026,13,regular,California,Pittsburgh,1,False,fbs,fbs,ACC,ACC,78,78.0000,-4.4159,26.0000,51.0000,10.0369,27.0000,-14.4528,-5.3373,11,2,0,0.0000
+401858315,2026,13,regular,Pittsburgh,California,0,False,fbs,fbs,ACC,ACC,60,56.0000,-18.7234,19.0000,27.0000,-19.3555,29.0000,0.6321,5.3373,13,1,4,-0.0955
+401858316,2026,13,regular,SMU,Stanford,0,False,fbs,fbs,ACC,ACC,73,73.0000,12.7626,37.0000,39.0000,17.5671,34.0000,-4.8045,0.9035,10,2,0,0.0000
+401858316,2026,13,regular,Stanford,SMU,1,False,fbs,fbs,ACC,ACC,75,75.0000,23.5474,42.0000,46.0000,20.5970,29.0000,2.9504,-0.9035,9,0,0,0.0000
+401858317,2026,13,regular,Virginia,Virginia Tech,0,False,fbs,fbs,ACC,ACC,65,63.0000,1.1354,29.0000,22.0000,-2.1317,41.0000,3.2671,1.5891,12,3,2,0.4490
 401858317,2026,13,regular,Virginia Tech,Virginia,1,False,fbs,fbs,ACC,ACC,76,61.0000,-27.9161,16.0000,41.0000,-21.8121,20.0000,-6.1039,-1.5891,14,0,15,9.0497
 401858536,2026,13,regular,Iowa,Nebraska,1,False,fbs,fbs,Big Ten,Big Ten,59,56.0000,9.2743,25.0000,21.0000,3.4451,35.0000,5.8291,0.4735,11,1,3,-0.8451
-401858536,2026,13,regular,Nebraska,Iowa,0,False,fbs,fbs,Big Ten,Big Ten,61,56.0000,-9.1874,22.0000,30.0000,-4.5887,26.0000,-4.5987,-0.4735,11,0,5,-2.0805
-401858537,2026,13,regular,Illinois,Northwestern,0,False,fbs,fbs,Big Ten,Big Ten,60,60.0000,-1.8113,28.0000,26.0000,0.5248,34.0000,-2.3361,0.9749,10,1,0,0.0000
-401858537,2026,13,regular,Northwestern,Illinois,1,False,fbs,fbs,Big Ten,Big Ten,58,58.0000,9.4438,30.0000,23.0000,1.9416,35.0000,7.5022,-0.9749,11,1,0,0.0000
-401858539,2026,13,regular,Maryland,Penn State,1,False,fbs,fbs,Big Ten,Big Ten,58,58.0000,6.4589,23.0000,30.0000,5.1510,28.0000,1.3080,-5.1891,10,4,0,0.0000
-401858539,2026,13,regular,Penn State,Maryland,0,False,fbs,fbs,Big Ten,Big Ten,66,66.0000,19.2560,28.0000,35.0000,13.6753,31.0000,5.5807,5.1891,9,2,0,0.0000
+401858536,2026,13,regular,Nebraska,Iowa,0,False,fbs,fbs,Big Ten,Big Ten,61,55.0000,-8.2480,22.0000,29.0000,-3.6493,26.0000,-4.5987,-0.4735,11,0,6,-2.9951
+401858537,2026,13,regular,Illinois,Northwestern,0,False,fbs,fbs,Big Ten,Big Ten,60,60.0000,-2.1150,28.0000,26.0000,0.5248,34.0000,-2.6398,2.3321,10,1,0,0.0000
+401858537,2026,13,regular,Northwestern,Illinois,1,False,fbs,fbs,Big Ten,Big Ten,58,58.0000,9.4438,30.0000,23.0000,1.9416,35.0000,7.5022,-2.3321,11,1,0,0.0000
+401858538,2026,13,regular,Indiana,Purdue,1,False,fbs,fbs,Big Ten,Big Ten,51,39.0000,5.1090,22.0000,19.0000,5.9487,20.0000,-0.8396,10.3647,12,2,12,1.4717
+401858538,2026,13,regular,Purdue,Indiana,0,False,fbs,fbs,Big Ten,Big Ten,68,50.0000,-9.6650,19.0000,24.0000,-6.3523,26.0000,-3.3127,-10.3647,11,0,18,13.4713
+401858539,2026,13,regular,Maryland,Penn State,1,False,fbs,fbs,Big Ten,Big Ten,58,58.0000,6.4589,23.0000,30.0000,5.1510,28.0000,1.3080,-3.5302,10,4,0,0.0000
+401858539,2026,13,regular,Penn State,Maryland,0,False,fbs,fbs,Big Ten,Big Ten,66,66.0000,19.0253,28.0000,35.0000,13.6753,31.0000,5.3500,3.5302,9,2,0,0.0000
 401858540,2026,13,regular,Michigan,Ohio State,0,False,fbs,fbs,Big Ten,Big Ten,44,35.0000,-6.5286,8.0000,18.0000,-2.4836,17.0000,-4.0451,-3.8753,10,0,9,-4.1490
-401858540,2026,13,regular,Ohio State,Michigan,1,False,fbs,fbs,Big Ten,Big Ten,70,51.0000,16.3714,28.0000,28.0000,9.8921,23.0000,6.4793,3.8753,10,1,19,8.4051
-401858542,2026,13,regular,Michigan State,Rutgers,0,False,fbs,fbs,Big Ten,Big Ten,73,73.0000,5.7914,34.0000,35.0000,4.7400,38.0000,1.0514,4.5712,9,1,0,0.0000
-401858542,2026,13,regular,Rutgers,Michigan State,1,False,fbs,fbs,Big Ten,Big Ten,50,50.0000,-0.3406,15.0000,27.0000,3.5120,23.0000,-3.8527,-4.5712,10,0,0,0.0000
-401858543,2026,13,regular,UCLA,USC,1,False,fbs,fbs,Big Ten,Big Ten,60,40.0000,-13.5791,14.0000,24.0000,-6.1489,16.0000,-7.4302,2.1877,10,1,20,7.0617
-401858543,2026,13,regular,USC,UCLA,0,False,fbs,fbs,Big Ten,Big Ten,72,55.0000,17.8420,35.0000,22.0000,10.1874,33.0000,7.6545,-2.1877,10,1,17,-2.2416
+401858540,2026,13,regular,Ohio State,Michigan,1,False,fbs,fbs,Big Ten,Big Ten,71,52.0000,18.4660,28.0000,28.0000,9.8921,24.0000,8.5738,3.8753,10,1,19,8.4051
+401858541,2026,13,regular,Oregon,Washington,1,False,fbs,fbs,Big Ten,Big Ten,60,60.0000,9.6921,29.0000,32.0000,12.9993,28.0000,-3.3072,-1.2563,12,2,0,0.0000
+401858541,2026,13,regular,Washington,Oregon,0,False,fbs,fbs,Big Ten,Big Ten,70,70.0000,-0.0971,30.0000,44.0000,4.5678,26.0000,-4.6649,1.2563,12,2,0,0.0000
+401858542,2026,13,regular,Michigan State,Rutgers,0,False,fbs,fbs,Big Ten,Big Ten,75,75.0000,9.1239,35.0000,36.0000,9.7507,39.0000,-0.6268,4.9939,10,1,0,0.0000
+401858542,2026,13,regular,Rutgers,Michigan State,1,False,fbs,fbs,Big Ten,Big Ten,50,50.0000,-0.3406,15.0000,27.0000,3.5120,23.0000,-3.8527,-4.9939,10,0,0,0.0000
+401858543,2026,13,regular,UCLA,USC,1,False,fbs,fbs,Big Ten,Big Ten,60,40.0000,-13.5791,14.0000,24.0000,-6.1489,16.0000,-7.4302,2.1154,10,1,20,7.0617
+401858543,2026,13,regular,USC,UCLA,0,False,fbs,fbs,Big Ten,Big Ten,72,55.0000,17.8420,35.0000,22.0000,10.1874,33.0000,7.6545,-2.1154,10,1,17,-2.2416
 401858544,2026,13,regular,Minnesota,Wisconsin,0,False,fbs,fbs,Big Ten,Big Ten,42,33.0000,-11.6465,5.0000,24.0000,-6.9342,9.0000,-4.7124,4.1022,11,1,9,-2.5723
 401858544,2026,13,regular,Wisconsin,Minnesota,1,False,fbs,fbs,Big Ten,Big Ten,70,53.0000,18.3913,31.0000,17.0000,12.5212,36.0000,5.8701,-4.1022,10,0,17,-6.8234
+401860926,2026,13,regular,Boise State,Colorado State,0,False,fbs,fbs,Pac-12,Pac-12,65,65.0000,34.5009,42.0000,28.0000,17.9085,37.0000,16.5924,14.1270,10,0,0,0.0000
+401860926,2026,13,regular,Colorado State,Boise State,1,False,fbs,fbs,Pac-12,Pac-12,72,72.0000,12.2325,32.0000,41.0000,6.6600,31.0000,5.5725,-14.1270,11,0,0,0.0000
+401860927,2026,13,regular,Fresno State,Oregon State,1,False,fbs,fbs,Pac-12,Pac-12,82,62.0000,2.2364,25.0000,34.0000,-0.2184,28.0000,2.4549,-1.2637,10,1,20,-0.1566
+401860927,2026,13,regular,Oregon State,Fresno State,0,False,fbs,fbs,Pac-12,Pac-12,51,51.0000,11.7924,27.0000,27.0000,9.9700,24.0000,1.8224,1.2637,9,1,0,0.0000
+401860928,2026,13,regular,Texas State,Utah State,0,False,fbs,fbs,Pac-12,Pac-12,79,79.0000,12.2239,37.0000,46.0000,16.1999,33.0000,-3.9760,-4.5705,14,1,0,0.0000
+401860928,2026,13,regular,Utah State,Texas State,1,False,fbs,fbs,Pac-12,Pac-12,68,68.0000,10.2247,28.0000,33.0000,7.0753,35.0000,3.1494,4.5705,13,3,0,0.0000
+401860929,2026,13,regular,San Diego State,Washington State,0,False,fbs,fbs,Pac-12,Pac-12,49,49.0000,-6.3319,15.0000,25.0000,-6.8477,24.0000,0.5159,-0.7876,11,0,0,0.0000
+401860929,2026,13,regular,Washington State,San Diego State,1,False,fbs,fbs,Pac-12,Pac-12,69,69.0000,6.8131,30.0000,10.0000,-3.4382,59.0000,10.2513,0.7876,11,2,0,0.0000
 401861969,2026,13,regular,UConn,Wyoming,0,False,fbs,fbs,FBS Independents,Mountain West,65,65.0000,12.3185,34.0000,22.0000,3.7047,43.0000,8.6137,0.4932,10,1,0,0.0000
 401861969,2026,13,regular,Wyoming,UConn,1,False,fbs,fbs,Mountain West,FBS Independents,57,57.0000,-6.1618,21.0000,36.0000,-8.2009,21.0000,2.0390,-0.4932,9,1,0,0.0000
 401862837,2026,13,regular,East Carolina,Florida Atlantic,1,False,fbs,fbs,American Athletic,American Athletic,84,55.0000,-8.5384,13.0000,31.0000,-3.8174,24.0000,-4.7209,-16.1950,13,1,29,4.4661
 401862837,2026,13,regular,Florida Atlantic,East Carolina,0,False,fbs,fbs,American Athletic,American Athletic,59,50.0000,8.9674,27.0000,25.0000,7.8801,25.0000,1.0873,16.1950,10,0,9,-2.3118
 401862838,2026,13,regular,Memphis,Temple,1,False,fbs,fbs,American Athletic,American Athletic,61,61.0000,0.6593,33.0000,21.0000,1.7165,40.0000,-1.0572,-1.3832,12,1,0,0.0000
-401862838,2026,13,regular,Temple,Memphis,0,False,fbs,fbs,American Athletic,American Athletic,74,74.0000,16.5084,35.0000,36.0000,-0.7445,38.0000,17.2529,1.3832,10,0,0,0.0000
-401862839,2026,13,regular,South Florida,Tulane,1,False,fbs,fbs,American Athletic,American Athletic,69,69.0000,0.7334,28.0000,38.0000,0.6551,31.0000,0.0782,5.6609,10,2,0,0.0000
-401862839,2026,13,regular,Tulane,South Florida,0,False,fbs,fbs,American Athletic,American Athletic,66,66.0000,-2.1296,24.0000,42.0000,-7.3302,24.0000,5.2006,-5.6609,12,1,0,0.0000
-401862840,2026,13,regular,Tulsa,UTSA,0,False,fbs,fbs,American Athletic,American Athletic,52,52.0000,8.0192,20.0000,30.0000,10.5488,22.0000,-2.5296,0.9659,11,0,0,0.0000
+401862838,2026,13,regular,Temple,Memphis,0,False,fbs,fbs,American Athletic,American Athletic,74,74.0000,16.4061,35.0000,36.0000,-0.7445,38.0000,17.1507,1.3832,10,0,0,0.0000
+401862839,2026,13,regular,South Florida,Tulane,1,False,fbs,fbs,American Athletic,American Athletic,70,70.0000,5.4840,29.0000,39.0000,5.4163,31.0000,0.0677,5.7131,10,2,0,0.0000
+401862839,2026,13,regular,Tulane,South Florida,0,False,fbs,fbs,American Athletic,American Athletic,66,66.0000,-0.9576,24.0000,42.0000,-6.1581,24.0000,5.2006,-5.7131,12,1,0,0.0000
+401862840,2026,13,regular,Tulsa,UTSA,0,False,fbs,fbs,American Athletic,American Athletic,52,52.0000,7.9575,20.0000,30.0000,10.4180,22.0000,-2.4605,0.9659,11,0,0,0.0000
 401862840,2026,13,regular,UTSA,Tulsa,1,False,fbs,fbs,American Athletic,American Athletic,69,69.0000,12.7871,25.0000,34.0000,15.7503,35.0000,-2.9632,-0.9659,12,1,0,0.0000
 401862841,2026,13,regular,Army,Rice,0,False,fbs,fbs,American Athletic,American Athletic,57,57.0000,11.5627,23.0000,5.0000,-1.8834,52.0000,13.4461,5.6910,10,0,0,0.0000
 401862841,2026,13,regular,Rice,Army,1,False,fbs,fbs,American Athletic,American Athletic,60,60.0000,-3.7284,27.0000,19.0000,-10.4298,41.0000,6.7014,-5.6910,11,1,0,0.0000
 401862842,2026,13,regular,Charlotte,Navy,1,False,fbs,fbs,American Athletic,American Athletic,48,48.0000,20.0579,25.0000,27.0000,22.5848,21.0000,-2.5270,0.8114,7,2,0,0.0000
 401862842,2026,13,regular,Navy,Charlotte,0,False,fbs,fbs,American Athletic,American Athletic,70,70.0000,19.8854,39.0000,12.0000,4.6077,58.0000,15.2778,-0.8114,8,0,0,0.0000
-401862843,2026,13,regular,North Texas,UAB,1,False,fbs,fbs,American Athletic,American Athletic,67,59.0000,3.7225,27.0000,10.0000,10.3474,49.0000,-6.6249,1.8898,12,1,8,-3.0950
-401862843,2026,13,regular,UAB,North Texas,0,False,fbs,fbs,American Athletic,American Athletic,51,44.0000,-17.8076,12.0000,20.0000,-13.0802,24.0000,-4.7274,-1.8898,11,0,7,9.2047
-401864546,2026,13,regular,Air Force,New Mexico,0,False,fbs,fbs,Mountain West,Mountain West,74,64.0000,4.2300,27.0000,23.0000,9.2344,41.0000,-5.0043,-1.5980,10,2,10,-1.4532
-401864546,2026,13,regular,New Mexico,Air Force,1,False,fbs,fbs,Mountain West,Mountain West,55,55.0000,23.0508,28.0000,27.0000,17.1174,28.0000,5.9334,1.5980,9,0,0,0.0000
-401864549,2026,13,regular,North Dakota State,San José State,0,False,fbs,fbs,Mountain West,Mountain West,65,65.0000,-9.5098,24.0000,24.0000,3.8697,41.0000,-13.3795,2.2817,14,1,0,0.0000
+401862843,2026,13,regular,North Texas,UAB,1,False,fbs,fbs,American Athletic,American Athletic,67,59.0000,3.7225,27.0000,10.0000,10.3474,49.0000,-6.6249,1.9365,12,1,8,-3.0950
+401862843,2026,13,regular,UAB,North Texas,0,False,fbs,fbs,American Athletic,American Athletic,51,44.0000,-17.8076,12.0000,20.0000,-13.0802,24.0000,-4.7274,-1.9365,11,0,7,9.2047
+401864546,2026,13,regular,Air Force,New Mexico,0,False,fbs,fbs,Mountain West,Mountain West,74,64.0000,4.2300,27.0000,23.0000,9.2344,41.0000,-5.0043,-1.5877,10,2,10,-1.4532
+401864546,2026,13,regular,New Mexico,Air Force,1,False,fbs,fbs,Mountain West,Mountain West,55,55.0000,23.1035,28.0000,27.0000,17.1174,28.0000,5.9862,1.5877,9,0,0,0.0000
+401864547,2026,13,regular,Hawai'i,Sacramento State,1,False,fbs,fbs,Mountain West,Mid-American,74,74.0000,8.4776,33.0000,51.0000,9.6557,23.0000,-1.1780,14.1894,9,3,0,0.0000
+401864547,2026,13,regular,Sacramento State,Hawai'i,0,False,fbs,fbs,Mid-American,Mountain West,49,49.0000,1.4678,13.0000,22.0000,2.7161,27.0000,-1.2483,-14.1894,9,2,0,0.0000
+401864548,2026,13,regular,Nevada,UNLV,0,False,fbs,fbs,Mountain West,Mountain West,52,52.0000,4.4849,16.0000,27.0000,2.1949,25.0000,2.2900,-0.7947,9,0,0,0.0000
+401864548,2026,13,regular,UNLV,Nevada,1,False,fbs,fbs,Mountain West,Mountain West,63,63.0000,11.6377,31.0000,24.0000,9.1488,39.0000,2.4889,0.7947,10,2,0,0.0000
+401864549,2026,13,regular,North Dakota State,San José State,0,False,fbs,fbs,Mountain West,Mountain West,66,66.0000,-7.7048,25.0000,24.0000,3.8696,42.0000,-11.5744,2.2817,14,1,0,0.0000
 401864549,2026,13,regular,San José State,North Dakota State,1,False,fbs,fbs,Mountain West,Mountain West,80,80.0000,-1.9154,31.0000,52.0000,-0.4769,28.0000,-1.4385,-2.2817,16,1,0,0.0000
-401864550,2026,13,regular,Northern Illinois,UTEP,1,False,fbs,fbs,Mountain West,Mountain West,60,60.0000,-16.1509,19.0000,34.0000,-5.6509,26.0000,-10.5000,1.0999,13,1,0,0.0000
-401864550,2026,13,regular,UTEP,Northern Illinois,0,False,fbs,fbs,Mountain West,Mountain West,79,79.0000,6.5808,24.0000,38.0000,0.0161,41.0000,6.5648,-1.0999,15,1,0,0.0000
-401866470,2026,13,regular,Eastern Michigan,Kent State,1,False,fbs,fbs,Mid-American,Mid-American,63,63.0000,-13.4699,18.0000,30.0000,-14.2193,33.0000,0.7494,-5.0471,13,1,0,0.0000
-401866470,2026,13,regular,Kent State,Eastern Michigan,0,False,fbs,fbs,Mid-American,Mid-American,57,57.0000,-3.1200,18.0000,30.0000,-0.9008,27.0000,-2.2192,5.0471,12,0,0,0.0000
-401866471,2026,13,regular,Miami (OH),Western Michigan,0,False,fbs,fbs,Mid-American,Mid-American,57,57.0000,12.3953,21.0000,27.0000,5.3894,30.0000,7.0060,-8.8591,11,0,0,0.0000
-401866471,2026,13,regular,Western Michigan,Miami (OH),1,False,fbs,fbs,Mid-American,Mid-American,72,72.0000,0.5960,34.0000,25.0000,-15.9801,47.0000,16.5761,8.8591,12,1,0,0.0000
-401866472,2026,13,regular,Akron,Buffalo,1,False,fbs,fbs,Mid-American,Mid-American,58,58.0000,1.4969,20.0000,26.0000,1.6405,32.0000,-0.1436,-8.1846,9,1,0,0.0000
-401866472,2026,13,regular,Buffalo,Akron,0,False,fbs,fbs,Mid-American,Mid-American,52,52.0000,2.1311,24.0000,19.0000,-0.1319,33.0000,2.2630,8.1846,9,1,0,0.0000
-401866473,2026,13,regular,Ohio,Toledo,1,False,fbs,fbs,Mid-American,Mid-American,70,70.0000,23.5024,31.0000,37.0000,16.8698,33.0000,6.6326,-3.4979,12,1,0,0.0000
+401864550,2026,13,regular,Northern Illinois,UTEP,1,False,fbs,fbs,Mountain West,Mountain West,60,60.0000,-17.3643,19.0000,34.0000,-4.4728,26.0000,-12.8915,4.2950,13,1,0,0.0000
+401864550,2026,13,regular,UTEP,Northern Illinois,0,False,fbs,fbs,Mountain West,Mountain West,79,79.0000,4.3580,24.0000,38.0000,-0.4296,41.0000,4.7876,-4.2950,15,1,0,0.0000
+401866470,2026,13,regular,Eastern Michigan,Kent State,1,False,fbs,fbs,Mid-American,Mid-American,63,63.0000,-13.4699,18.0000,30.0000,-14.2192,33.0000,0.7493,-0.3689,13,1,0,0.0000
+401866470,2026,13,regular,Kent State,Eastern Michigan,0,False,fbs,fbs,Mid-American,Mid-American,57,57.0000,-2.9247,18.0000,30.0000,-0.9008,27.0000,-2.0239,0.3689,12,0,0,0.0000
+401866471,2026,13,regular,Miami (OH),Western Michigan,0,False,fbs,fbs,Mid-American,Mid-American,58,58.0000,10.6326,21.0000,27.0000,5.3894,31.0000,5.2432,-3.8778,12,0,0,0.0000
+401866471,2026,13,regular,Western Michigan,Miami (OH),1,False,fbs,fbs,Mid-American,Mid-American,73,73.0000,5.1778,34.0000,26.0000,-11.3983,47.0000,16.5761,3.8778,12,1,0,0.0000
+401866472,2026,13,regular,Akron,Buffalo,1,False,fbs,fbs,Mid-American,Mid-American,58,58.0000,1.1430,20.0000,26.0000,1.5060,32.0000,-0.3630,-10.7163,9,1,0,0.0000
+401866472,2026,13,regular,Buffalo,Akron,0,False,fbs,fbs,Mid-American,Mid-American,52,52.0000,2.1311,24.0000,19.0000,-0.1319,33.0000,2.2630,10.7163,9,1,0,0.0000
+401866473,2026,13,regular,Ohio,Toledo,1,False,fbs,fbs,Mid-American,Mid-American,70,70.0000,22.7280,31.0000,37.0000,16.8698,33.0000,5.8582,-3.4979,12,1,0,0.0000
 401866473,2026,13,regular,Toledo,Ohio,0,False,fbs,fbs,Mid-American,Mid-American,66,66.0000,5.7430,34.0000,32.0000,-0.4182,34.0000,6.1612,3.4979,12,2,0,0.0000
-401866474,2026,13,regular,Ball State,Central Michigan,1,False,fbs,fbs,Mid-American,Mid-American,51,51.0000,-12.3944,16.0000,28.0000,-10.3870,23.0000,-2.0074,1.6609,9,1,0,0.0000
-401866474,2026,13,regular,Central Michigan,Ball State,0,False,fbs,fbs,Mid-American,Mid-American,69,69.0000,14.8231,30.0000,22.0000,10.0500,47.0000,4.7732,-1.6609,10,1,0,0.0000
+401866474,2026,13,regular,Ball State,Central Michigan,1,False,fbs,fbs,Mid-American,Mid-American,51,51.0000,-12.7146,16.0000,28.0000,-10.3870,23.0000,-2.3276,2.5334,9,1,0,0.0000
+401866474,2026,13,regular,Central Michigan,Ball State,0,False,fbs,fbs,Mid-American,Mid-American,69,69.0000,14.8231,30.0000,22.0000,10.0500,47.0000,4.7732,-2.5334,10,1,0,0.0000
+401866475,2026,13,regular,Bowling Green,Massachusetts,1,False,fbs,fbs,Mid-American,Mid-American,49,49.0000,-11.5646,14.0000,14.0000,-2.1153,35.0000,-9.4492,1.3086,11,2,0,0.0000
+401866475,2026,13,regular,Massachusetts,Bowling Green,0,False,fbs,fbs,Mid-American,Mid-American,66,66.0000,-11.8437,18.0000,25.0000,-12.5657,41.0000,0.7221,-1.3086,11,3,0,0.0000
 401868957,2026,13,regular,Grambling,Southern,0,False,fcs,fcs,SWAC,SWAC,58,58.0000,14.2001,27.0000,33.0000,2.3538,25.0000,11.8463,6.7654,8,1,0,0.0000
 401868957,2026,13,regular,Southern,Grambling,1,False,fcs,fcs,SWAC,SWAC,65,65.0000,26.4680,30.0000,25.0000,18.4445,40.0000,8.0235,-6.7654,8,1,0,0.0000
-401869930,2026,13,regular,App State,South Alabama,0,False,fbs,fbs,Sun Belt,Sun Belt,71,71.0000,-14.1550,29.0000,34.0000,-0.5639,37.0000,-13.5912,1.6679,11,2,0,0.0000
-401869930,2026,13,regular,South Alabama,App State,1,False,fbs,fbs,Sun Belt,Sun Belt,61,61.0000,3.2105,21.0000,25.0000,5.6099,36.0000,-2.3993,-1.6679,11,2,0,0.0000
-401869939,2026,13,regular,Arkansas State,Troy,1,False,fbs,fbs,Sun Belt,Sun Belt,57,57.0000,7.6636,22.0000,24.0000,6.2623,33.0000,1.4013,6.2843,9,0,0,0.0000
-401869939,2026,13,regular,Troy,Arkansas State,0,False,fbs,fbs,Sun Belt,Sun Belt,55,55.0000,-12.0528,17.0000,27.0000,-8.2453,28.0000,-3.8075,-6.2843,8,0,0,0.0000
+401869930,2026,13,regular,App State,South Alabama,0,False,fbs,fbs,Sun Belt,Sun Belt,72,72.0000,-10.8191,29.0000,34.0000,-0.5639,38.0000,-10.2552,0.1861,11,2,0,0.0000
+401869930,2026,13,regular,South Alabama,App State,1,False,fbs,fbs,Sun Belt,Sun Belt,61,61.0000,4.2903,22.0000,25.0000,5.5633,36.0000,-1.2731,-0.1861,11,2,0,0.0000
+401869939,2026,13,regular,Arkansas State,Troy,1,False,fbs,fbs,Sun Belt,Sun Belt,57,57.0000,10.7917,22.0000,24.0000,9.3901,33.0000,1.4016,6.2843,9,0,0,0.0000
+401869939,2026,13,regular,Troy,Arkansas State,0,False,fbs,fbs,Sun Belt,Sun Belt,55,55.0000,-12.0803,17.0000,27.0000,-8.2729,28.0000,-3.8075,-6.2843,8,0,0,0.0000
 401869947,2026,13,regular,Coastal Carolina,James Madison,0,False,fbs,fbs,Sun Belt,Sun Belt,57,42.0000,-3.4568,14.0000,24.0000,-0.7164,18.0000,-2.7404,-1.6093,12,1,15,-8.0617
-401869947,2026,13,regular,James Madison,Coastal Carolina,1,False,fbs,fbs,Sun Belt,Sun Belt,75,56.0000,22.5480,37.0000,20.0000,14.6886,36.0000,7.8594,1.6093,11,1,19,10.2452
-401869954,2026,13,regular,Georgia Southern,Louisiana Tech,1,False,fbs,fbs,Sun Belt,Sun Belt,56,44.0000,3.3856,25.0000,27.0000,9.5681,17.0000,-6.1826,-1.3034,11,2,12,0.1145
-401869954,2026,13,regular,Louisiana Tech,Georgia Southern,0,False,fbs,fbs,Sun Belt,Sun Belt,64,41.0000,-8.0600,17.0000,23.0000,-10.7626,18.0000,2.7026,1.3034,13,1,23,-6.9622
-401869959,2026,13,regular,Georgia State,Louisiana,1,False,fbs,fbs,Sun Belt,Sun Belt,79,79.0000,10.8474,37.0000,40.0000,9.4877,39.0000,1.3597,-3.4833,11,1,0,0.0000
-401869959,2026,13,regular,Louisiana,Georgia State,0,False,fbs,fbs,Sun Belt,Sun Belt,54,54.0000,18.3195,29.0000,19.0000,3.6687,35.0000,14.6508,3.4833,10,2,0,0.0000
-401870804,2026,13,regular,Kennesaw State,Western Kentucky,0,False,fbs,fbs,Conference USA,Conference USA,65,65.0000,12.0702,28.0000,42.0000,11.2778,23.0000,0.7923,1.7867,13,2,0,0.0000
-401870804,2026,13,regular,Western Kentucky,Kennesaw State,1,False,fbs,fbs,Conference USA,Conference USA,88,88.0000,9.4539,45.0000,45.0000,-0.5754,43.0000,10.0293,-1.7867,14,1,0,0.0000
+401869947,2026,13,regular,James Madison,Coastal Carolina,1,False,fbs,fbs,Sun Belt,Sun Belt,75,56.0000,22.5480,37.0000,20.0000,14.6855,36.0000,7.8625,1.6093,11,1,19,10.2452
+401869954,2026,13,regular,Georgia Southern,Louisiana Tech,1,False,fbs,fbs,Sun Belt,Sun Belt,56,44.0000,3.3856,25.0000,27.0000,9.5681,17.0000,-6.1826,-1.4656,11,2,12,0.1145
+401869954,2026,13,regular,Louisiana Tech,Georgia Southern,0,False,fbs,fbs,Sun Belt,Sun Belt,63,40.0000,-4.9037,17.0000,22.0000,-7.4440,18.0000,2.5403,1.4656,13,1,23,-6.9622
+401869959,2026,13,regular,Georgia State,Louisiana,1,False,fbs,fbs,Sun Belt,Sun Belt,79,79.0000,10.8474,37.0000,40.0000,9.4877,39.0000,1.3597,-3.4148,11,1,0,0.0000
+401869959,2026,13,regular,Louisiana,Georgia State,0,False,fbs,fbs,Sun Belt,Sun Belt,54,54.0000,18.3195,29.0000,19.0000,3.6687,35.0000,14.6508,3.4148,10,2,0,0.0000
+401870804,2026,13,regular,Kennesaw State,Western Kentucky,0,False,fbs,fbs,Conference USA,Conference USA,65,65.0000,12.2276,28.0000,42.0000,11.4353,23.0000,0.7923,1.7867,13,2,0,0.0000
+401870804,2026,13,regular,Western Kentucky,Kennesaw State,1,False,fbs,fbs,Conference USA,Conference USA,88,88.0000,14.1686,46.0000,45.0000,4.1600,43.0000,10.0086,-1.7867,14,1,0,0.0000
 401871062,2026,13,regular,Delaware,Jacksonville State,1,False,fbs,fbs,Conference USA,Conference USA,71,71.0000,3.6895,32.0000,51.0000,2.3111,20.0000,1.3784,-0.0659,11,0,0,0.0000
 401871062,2026,13,regular,Jacksonville State,Delaware,0,False,fbs,fbs,Conference USA,Conference USA,65,65.0000,3.8417,31.0000,30.0000,1.7098,35.0000,2.1320,0.0659,11,0,0,0.0000
-401871063,2026,13,regular,Liberty,Missouri State,0,False,fbs,fbs,Conference USA,Conference USA,65,58.0000,35.9136,35.0000,24.0000,20.7808,34.0000,15.1328,-0.0604,12,1,7,0.8451
-401871063,2026,13,regular,Missouri State,Liberty,1,False,fbs,fbs,Conference USA,Conference USA,61,49.0000,2.9932,17.0000,33.0000,2.7431,16.0000,0.2501,0.0604,12,0,12,4.7412
+401871063,2026,13,regular,Liberty,Missouri State,0,False,fbs,fbs,Conference USA,Conference USA,66,59.0000,37.8145,35.0000,24.0000,20.7808,35.0000,17.0337,-0.0604,12,1,7,0.8451
+401871063,2026,13,regular,Missouri State,Liberty,1,False,fbs,fbs,Conference USA,Conference USA,61,49.0000,2.9932,17.0000,33.0000,2.7431,16.0000,0.2501,0.0604,12,0,12,4.7275
 401871082,2026,13,regular,Florida International,Sam Houston,1,False,fbs,fbs,Conference USA,Conference USA,68,68.0000,0.5597,30.0000,33.0000,-1.8759,35.0000,2.4356,-2.4599,12,0,0,0.0000
 401871082,2026,13,regular,Sam Houston,Florida International,0,False,fbs,fbs,Conference USA,Conference USA,65,65.0000,-10.0215,23.0000,38.0000,-12.9017,27.0000,2.8801,2.4599,12,1,0,0.0000
-401871083,2026,13,regular,Middle Tennessee,New Mexico State,1,False,fbs,fbs,Conference USA,Conference USA,55,53.0000,22.8678,29.0000,19.0000,23.7497,34.0000,-0.8819,3.2826,12,0,2,-2.4650
-401871083,2026,13,regular,New Mexico State,Middle Tennessee,0,False,fbs,fbs,Conference USA,Conference USA,78,70.0000,9.9763,29.0000,46.0000,5.2454,24.0000,4.7309,-3.2826,13,0,8,11.6519
-401871102,2026,13,regular,Marshall,UL Monroe,0,False,fbs,fbs,Sun Belt,Sun Belt,71,71.0000,1.4261,34.0000,24.0000,-1.8250,47.0000,3.2511,0.0055,11,2,0,0.0000
+401871083,2026,13,regular,Middle Tennessee,New Mexico State,1,False,fbs,fbs,Conference USA,Conference USA,56,54.0000,24.3411,29.0000,19.0000,23.7497,35.0000,0.5913,3.2826,12,0,2,-2.4650
+401871083,2026,13,regular,New Mexico State,Middle Tennessee,0,False,fbs,fbs,Conference USA,Conference USA,79,71.0000,10.5006,29.0000,47.0000,5.7698,24.0000,4.7309,-3.2826,13,0,8,11.6519
+401871102,2026,13,regular,Marshall,UL Monroe,0,False,fbs,fbs,Sun Belt,Sun Belt,72,72.0000,-0.3720,34.0000,24.0000,-1.8250,48.0000,1.4530,0.0055,11,2,0,0.0000
 401871102,2026,13,regular,UL Monroe,Marshall,1,False,fbs,fbs,Sun Belt,Sun Belt,52,52.0000,-1.1761,24.0000,26.0000,-1.3366,26.0000,0.1605,-0.0055,12,1,0,0.0000
-401871103,2026,13,regular,Old Dominion,Southern Miss,1,False,fbs,fbs,Sun Belt,Sun Belt,89,89.0000,-15.4392,36.0000,66.0000,-10.2234,23.0000,-5.2158,-3.9309,13,1,0,0.0000
-401871103,2026,13,regular,Southern Miss,Old Dominion,0,False,fbs,fbs,Sun Belt,Sun Belt,62,62.0000,-5.8057,25.0000,34.0000,4.4449,28.0000,-10.2505,3.9309,10,2,0,0.0000
-401934095,2026,13,regular,Harvard,Monmouth,0,False,fcs,fcs,Ivy,Coastal Athletic,71,71.0000,16.1278,32.0000,25.0000,10.3277,46.0000,5.8000,-2.6473,11,2,0,0.0000
-401934095,2026,13,regular,Monmouth,Harvard,1,False,fcs,fcs,Coastal Athletic,Ivy,79,79.0000,8.7119,33.0000,50.0000,10.1770,29.0000,-1.4651,2.6473,10,2,0,0.0000
-401934096,2026,13,regular,Idaho State,North Dakota,0,False,fcs,fcs,Big Sky,MVFC,77,77.0000,14.3784,32.0000,57.0000,8.6539,20.0000,5.7245,-2.2529,15,1,0,0.0000
-401934096,2026,13,regular,North Dakota,Idaho State,1,False,fcs,fcs,MVFC,Big Sky,69,69.0000,13.0074,22.0000,27.0000,3.7916,42.0000,9.2158,2.2529,15,2,0,0.0000
+401871103,2026,13,regular,Old Dominion,Southern Miss,1,False,fbs,fbs,Sun Belt,Sun Belt,89,89.0000,-15.4392,36.0000,66.0000,-10.2234,23.0000,-5.2158,-2.2281,13,1,0,0.0000
+401871103,2026,13,regular,Southern Miss,Old Dominion,0,False,fbs,fbs,Sun Belt,Sun Belt,62,62.0000,-6.4095,25.0000,34.0000,4.4449,28.0000,-10.8543,2.2281,10,2,0,0.0000
+401934095,2026,13,regular,Harvard,Monmouth,0,False,fcs,fcs,Ivy,Coastal Athletic,70,70.0000,19.4359,32.0000,24.0000,14.3598,46.0000,5.0760,-2.6178,11,2,0,0.0000
+401934095,2026,13,regular,Monmouth,Harvard,1,False,fcs,fcs,Coastal Athletic,Ivy,79,79.0000,8.7119,33.0000,50.0000,10.1813,29.0000,-1.4694,2.6178,10,2,0,0.0000
+401934096,2026,13,regular,Idaho State,North Dakota,0,False,fcs,fcs,Big Sky,MVFC,77,77.0000,14.3793,32.0000,57.0000,8.6548,20.0000,5.7245,-2.2538,15,1,0,0.0000
+401934096,2026,13,regular,North Dakota,Idaho State,1,False,fcs,fcs,MVFC,Big Sky,69,69.0000,13.0074,22.0000,27.0000,3.7687,42.0000,9.2387,2.2538,15,2,0,0.0000
 401934097,2026,13,regular,Lehigh,UAlbany,1,False,fcs,fcs,Patriot,Coastal Athletic,61,61.0000,-3.0161,21.0000,19.0000,0.3757,42.0000,-3.3917,2.4778,12,1,0,0.0000
-401934097,2026,13,regular,UAlbany,Lehigh,0,False,fcs,fcs,Coastal Athletic,Patriot,59,59.0000,-4.3306,24.0000,24.0000,-9.4250,35.0000,5.0944,-2.4778,11,0,0,0.0000
-401934098,2026,13,regular,Austin Peay,Illinois State,1,False,fcs,fcs,UAC,MVFC,68,68.0000,14.2272,30.0000,37.0000,-0.4772,31.0000,14.7044,-7.3387,14,3,0,0.0000
-401934098,2026,13,regular,Illinois State,Austin Peay,0,False,fcs,fcs,MVFC,UAC,73,73.0000,-9.5674,23.0000,44.0000,-6.4001,29.0000,-3.1673,7.3387,15,0,0,0.0000
-401934099,2026,13,regular,Weber State,Western Illinois,1,False,fcs,fcs,Big Sky,OVC,67,58.0000,23.8750,29.0000,34.0000,23.9752,24.0000,-0.1002,-1.3056,12,2,9,1.6388
+401934097,2026,13,regular,UAlbany,Lehigh,0,False,fcs,fcs,Coastal Athletic,Patriot,59,59.0000,-4.3453,24.0000,24.0000,-9.4397,35.0000,5.0944,-2.4778,11,0,0,0.0000
+401934098,2026,13,regular,Austin Peay,Illinois State,1,False,fcs,fcs,UAC,MVFC,68,68.0000,14.2272,30.0000,37.0000,-0.4772,31.0000,14.7044,-6.5466,14,3,0,0.0000
+401934098,2026,13,regular,Illinois State,Austin Peay,0,False,fcs,fcs,MVFC,UAC,73,73.0000,-9.5674,23.0000,44.0000,-6.4001,29.0000,-3.1673,6.5466,15,0,0,0.0000
+401934099,2026,13,regular,Weber State,Western Illinois,1,False,fcs,fcs,Big Sky,OVC,67,58.0000,23.8792,29.0000,34.0000,23.9794,24.0000,-0.1002,-1.3056,12,2,9,1.6388
 401934099,2026,13,regular,Western Illinois,Weber State,0,False,fcs,fcs,OVC,Big Sky,72,52.0000,2.1642,19.0000,24.0000,-3.6378,28.0000,5.8019,1.3056,13,1,20,-8.8477
 401934100,2026,13,regular,Dayton,Tennessee Tech,0,False,fcs,fcs,Pioneer,Southern,47,43.0000,-10.7051,10.0000,27.0000,-6.1543,16.0000,-4.5509,2.2423,10,0,4,7.3458
-401934100,2026,13,regular,Tennessee Tech,Dayton,1,False,fcs,fcs,Southern,Pioneer,73,73.0000,19.8604,39.0000,44.0000,19.1187,29.0000,0.7418,-2.2423,10,1,0,0.0000
+401934100,2026,13,regular,Tennessee Tech,Dayton,1,False,fcs,fcs,Southern,Pioneer,73,73.0000,19.1638,39.0000,44.0000,18.4220,29.0000,0.7418,-2.2423,10,1,0,0.0000
 401934101,2026,13,regular,Long Island University,Northern Arizona,0,False,fcs,fcs,NEC,Big Sky,58,29.0000,1.3111,13.0000,14.0000,-1.7105,15.0000,3.0216,-1.3467,10,1,29,12.5662
 401934101,2026,13,regular,Northern Arizona,Long Island University,1,False,fcs,fcs,Big Sky,NEC,63,35.0000,27.5237,23.0000,15.0000,15.9937,20.0000,11.5300,1.3467,8,0,28,2.5432
+401934102,2026,13,regular,Incarnate Word,Montana,0,False,fcs,fcs,Southland,Big Sky,82,69.0000,-5.5536,24.0000,50.0000,-4.6502,19.0000,-0.9034,-13.6200,18,1,13,8.0719
+401934102,2026,13,regular,Montana,Incarnate Word,1,False,fcs,fcs,Big Sky,Southland,77,77.0000,-4.5079,25.0000,40.0000,-0.6258,37.0000,-3.8822,13.6200,19,2,0,0.0000
