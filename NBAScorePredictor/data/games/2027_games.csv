@@ -285,16 +285,16 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910048,2027,R,2026-11-29 01:00:00+00:00,CHI,IND,108.0,107.0,4.0,False,United Center,Chicago,IL
 401910049,2027,R,2026-11-29 01:00:00+00:00,MIL,OKC,119.0,111.0,4.0,False,Fiserv Forum,Milwaukee,WI
 401910050,2027,R,2026-11-29 01:30:00+00:00,HOU,PHI,131.0,93.0,4.0,False,Toyota Center (Houston),Houston,TX
-401910054,2027,R,2026-11-29 20:30:00+00:00,CLE,MIA,,,,False,Rocket Arena,Cleveland,OH
-401910051,2027,R,2026-11-29 21:00:00+00:00,MEM,LAL,,,,False,FedExForum,Memphis,TN
-401910052,2027,R,2026-11-29 21:00:00+00:00,SAS,BOS,,,,False,Frost Bank Center,San Antonio,TX
-401910053,2027,R,2026-11-29 22:00:00+00:00,UTA,PHX,,,,False,Delta Center,Salt Lake City,UT
-401910055,2027,R,2026-11-29 23:00:00+00:00,DET,ORL,,,,False,Little Caesars Arena,Detroit,MI
-401910056,2027,R,2026-11-29 23:00:00+00:00,NYK,ATL,,,,False,Madison Square Garden,New York,NY
-401910057,2027,R,2026-11-29 23:00:00+00:00,TOR,DEN,,,,False,Scotiabank Arena,Toronto,ON
-401910058,2027,R,2026-11-29 23:00:00+00:00,POR,NOP,,,,False,Moda Center,Portland,OR
-401910059,2027,R,2026-11-30 01:30:00+00:00,GSW,LAC,,,,False,Chase Center,San Francisco,CA
-401910060,2027,R,2026-11-30 02:00:00+00:00,SAC,MIN,,,,False,Golden 1 Center,Sacramento,CA
+401910054,2027,R,2026-11-29 20:30:00+00:00,CLE,MIA,119.0,124.0,4.0,False,Rocket Arena,Cleveland,OH
+401910051,2027,R,2026-11-29 21:00:00+00:00,MEM,LAL,95.0,103.0,4.0,False,FedExForum,Memphis,TN
+401910052,2027,R,2026-11-29 21:00:00+00:00,SAS,BOS,126.0,105.0,4.0,False,Frost Bank Center,San Antonio,TX
+401910053,2027,R,2026-11-29 22:00:00+00:00,UTA,PHX,112.0,105.0,4.0,False,Delta Center,Salt Lake City,UT
+401910055,2027,R,2026-11-29 23:00:00+00:00,DET,ORL,101.0,108.0,4.0,False,Little Caesars Arena,Detroit,MI
+401910056,2027,R,2026-11-29 23:00:00+00:00,NYK,ATL,108.0,132.0,4.0,False,Madison Square Garden,New York,NY
+401910057,2027,R,2026-11-29 23:00:00+00:00,TOR,DEN,118.0,105.0,4.0,False,Scotiabank Arena,Toronto,ON
+401910058,2027,R,2026-11-29 23:00:00+00:00,POR,NOP,112.0,109.0,4.0,False,Moda Center,Portland,OR
+401910059,2027,R,2026-11-30 01:30:00+00:00,GSW,LAC,105.0,103.0,4.0,False,Chase Center,San Francisco,CA
+401910060,2027,R,2026-11-30 02:00:00+00:00,SAC,MIN,98.0,116.0,4.0,False,Golden 1 Center,Sacramento,CA
 401910061,2027,R,2026-12-01 00:00:00+00:00,CHA,WAS,,,,False,Spectrum Center,Charlotte,NC
 401910062,2027,R,2026-12-01 00:00:00+00:00,DET,DEN,,,,False,Little Caesars Arena,Detroit,MI
 401910063,2027,R,2026-12-01 00:30:00+00:00,BKN,OKC,,,,False,Barclays Center,Brooklyn,NY
