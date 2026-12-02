@@ -302,14 +302,14 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910065,2027,R,2026-12-01 01:00:00+00:00,DAL,BOS,101.0,125.0,4.0,False,American Airlines Center,Dallas,TX
 401910066,2027,R,2026-12-01 01:00:00+00:00,MIL,SAS,132.0,125.0,4.0,False,Fiserv Forum,Milwaukee,WI
 401910067,2027,R,2026-12-01 03:00:00+00:00,SAC,NOP,105.0,113.0,4.0,False,Golden 1 Center,Sacramento,CA
-401910068,2027,R,2026-12-02 00:00:00+00:00,CLE,IND,,,,False,Rocket Arena,Cleveland,OH
-401910069,2027,R,2026-12-02 00:00:00+00:00,PHI,MEM,,,,False,Xfinity Mobile Arena,Philadelphia,PA
-401910070,2027,R,2026-12-02 00:30:00+00:00,MIA,ATL,,,,False,Kaseya Center,Miami,FL
-401910071,2027,R,2026-12-02 01:00:00+00:00,CHI,NYK,,,,False,United Center,Chicago,IL
-401910072,2027,R,2026-12-02 01:30:00+00:00,HOU,TOR,,,,False,Toyota Center (Houston),Houston,TX
-401910073,2027,R,2026-12-02 02:00:00+00:00,PHX,LAC,,,,False,Mortgage Matchup Center,Phoenix,AZ
-401910075,2027,R,2026-12-02 03:00:00+00:00,GSW,UTA,,,,False,Chase Center,San Francisco,CA
-401910074,2027,R,2026-12-02 04:00:00+00:00,POR,MIN,,,,False,Moda Center,Portland,OR
+401910068,2027,R,2026-12-02 00:00:00+00:00,CLE,IND,107.0,124.0,4.0,False,Rocket Arena,Cleveland,OH
+401910069,2027,R,2026-12-02 00:00:00+00:00,PHI,MEM,103.0,97.0,4.0,False,Xfinity Mobile Arena,Philadelphia,PA
+401910070,2027,R,2026-12-02 00:30:00+00:00,MIA,ATL,105.0,100.0,4.0,False,Kaseya Center,Miami,FL
+401910071,2027,R,2026-12-02 01:00:00+00:00,CHI,NYK,123.0,117.0,4.0,False,United Center,Chicago,IL
+401910072,2027,R,2026-12-02 01:30:00+00:00,HOU,TOR,119.0,114.0,4.0,False,Toyota Center (Houston),Houston,TX
+401910073,2027,R,2026-12-02 02:00:00+00:00,PHX,LAC,94.0,104.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
+401910075,2027,R,2026-12-02 03:00:00+00:00,GSW,UTA,110.0,114.0,4.0,False,Chase Center,San Francisco,CA
+401910074,2027,R,2026-12-02 04:00:00+00:00,POR,MIN,104.0,113.0,4.0,False,Moda Center,Portland,OR
 401910076,2027,R,2026-12-03 00:00:00+00:00,DET,MEM,,,,False,Little Caesars Arena,Detroit,MI
 401910077,2027,R,2026-12-03 00:00:00+00:00,PHI,DEN,,,,False,Xfinity Mobile Arena,Philadelphia,PA
 401910078,2027,R,2026-12-03 00:30:00+00:00,BOS,CHA,,,,False,TD Garden,Boston,MA
