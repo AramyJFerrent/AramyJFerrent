@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Wed Dec 02, 2026 06:58 AM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Thu Dec 03, 2026 11:03 AM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -16,27 +16,25 @@ Saturday, December 05, 2026 · first bout locks Sat Dec 5, 10:00 AM ET
 
 | Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Israel Adesanya** vs. **Shara Magomedov**<br>MW, 5 rds | Adesanya 59% – 41% Magomedov | -145 / +145 | Adesanya 60% (-166 / +140) | Adesanya 46% (+120) | Adesanya 32% / 5% / 22%<br>Magomedov 23% / 4% / 14% | 36% | Adesanya by KO/TKO (32%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Adesanya +215 / +1750 / +350<br>Magomedov +335 / +2350 / +635 |
-| **Ian Machado Garry** vs. **Yaroslav Amosov**<br>WW, 3 rds | Garry 58% – 42% Amosov | -140 / +140 | Garry 60% (-166 / +140) | Garry 42% (+140) | Garry 17% / 6% / 35%<br>Amosov 4% / 20% / 17% | 53% | Garry by decision (35%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Garry +475 / +1705 / +185<br>Amosov +2195 / +395 / +480 |
+| **Ian Machado Garry** vs. **Yaroslav Amosov**<br>WW, 3 rds | Garry 56% – 44% Amosov | -130 / +130 | Garry 58% (-155 / +130) | Garry 42% (+140) | Garry 17% / 5% / 34%<br>Amosov 5% / 21% / 18% | 52% | Garry by decision (34%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Garry +495 / +1770 / +190<br>Amosov +2105 / +375 / +455 |
 | **Luke Riley** vs. **Gabriel Santos**<br>FW, 3 rds | Riley 57% – 43% Santos | -130 / +130 | Riley 53% (-125 / +105) | Riley 64% (-180) | Riley 25% / 3% / 28%<br>Santos 10% / 8% / 25% | 53% | Riley by decision (28%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Riley +300 / +2860 / +255<br>Santos +860 / +1120 / +310 |
 | **Levan Chokheli** vs. **Islam Dulatov**<br>WW, 3 rds | Chokheli 40% – 60% Dulatov | +150 / -150 | Chokheli 41% (+136 / -162) | Chokheli 47% (+110) | Chokheli 20% / 3% / 17%<br>Dulatov 27% / 6% / 27% | 43% | Dulatov by KO/TKO (27%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Chokheli +395 / +3405 / +500<br>Dulatov +265 / +1565 / +275 |
-| **Mairon Santos** vs. **Akbar Abdullaev**<br>LW, 3 rds, UFC debut: Abdullaev | Santos 30% – 70% Abdullaev | +235 / -235 | Santos 26% (+275 / -345) | Santos 73% (-275) | Santos 12% / 3% / 15%<br>Abdullaev 20% / 13% / 36% | 51% | Abdullaev by decision (36%) | Santos (+275): EV +12.6%, 30%, stake 1.1u | no edge | no prices yet; fair KO / Sub / Dec<br>Santos +705 / +3240 / +585<br>Abdullaev +390 / +665 / +175 |
-| **Magomed Tuchalov** vs. **Ion Cutelaba**<br>LHW, 3 rds | Tuchalov 63% – 37% Cutelaba | -175 / +175 | Tuchalov 61% (-175 / +145) | Tuchalov 59% (-145) | Tuchalov 24% / 16% / 23%<br>Cutelaba 11% / 10% / 15% | 38% | Tuchalov by KO/TKO (24%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Tuchalov +310 / +545 / +330<br>Cutelaba +775 / +880 / +565 |
+| **Mairon Santos** vs. **Akbar Abdullaev**<br>LW, 3 rds, UFC debut: Abdullaev | Santos 31% – 69% Abdullaev | +220 / -220 | Santos 27% (+260 / -325) | Santos 73% (-275) | Santos 13% / 3% / 15%<br>Abdullaev 20% / 13% / 36% | 51% | Abdullaev by decision (36%) | Santos (+260): EV +12.4%, 31%, stake 1.2u | no edge | no prices yet; fair KO / Sub / Dec<br>Santos +670 / +3100 / +560<br>Abdullaev +400 / +680 / +180 |
+| **Magomed Tuchalov** vs. **Ion Cutelaba**<br>LHW, 3 rds | Tuchalov 63% – 37% Cutelaba | -170 / +170 | Tuchalov 61% (-175 / +142) | Tuchalov 59% (-145) | Tuchalov 24% / 15% / 23%<br>Cutelaba 11% / 10% / 15% | 38% | Tuchalov by KO/TKO (24%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Tuchalov +310 / +545 / +330<br>Cutelaba +770 / +875 / +560 |
 | **Uran Satybaldiev** vs. **Ivan Gnizditskiy**<br>LHW, 3 rds, UFC debut: Gnizditskiy | Satybaldiev 56% – 44% Gnizditskiy | -125 / +125 | Satybaldiev 56% (-142 / +120) | Satybaldiev 48% (+110) | Satybaldiev 26% / 16% / 13%<br>Gnizditskiy 21% / 7% / 16% | 30% | Satybaldiev by KO/TKO (26%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Satybaldiev +280 / +510 / +650<br>Gnizditskiy +380 / +1330 / +515 |
 | **Abdul Hussein** vs. **Hecher Sosa**<br>BW, 3 rds | Hussein 66% – 34% Sosa | -195 / +195 | Hussein 62% (-185 / +154) | Hussein 66% (-195) | Hussein 18% / 23% / 25%<br>Sosa 8% / 3% / 22% | 48% | Hussein by decision (25%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Hussein +470 / +330 / +295<br>Sosa +1130 / +2970 / +350 |
-| **Mateusz Rębecki** vs. **Elves Brener**<br>LW, 3 rds | Rębecki 55% – 45% Brener | -120 / +120 | Rębecki 54% (-130 / +110) | Rębecki 53% (-110) | Rębecki 21% / 6% / 28%<br>Brener 19% / 6% / 20% | 48% | Rębecki by decision (28%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rębecki +365 / +1580 / +260<br>Brener +420 / +1645 / +400 |
-| **Modestino Rodrigues** vs. **Matthieu Letho Duclos**<br>MW, 3 rds, UFC debut: Rodrigues | Rodrigues 43% – 57% Duclos | +135 / -135 | Rodrigues 46% (+110 / -130) | Rodrigues 38% (+165) | Rodrigues 16% / 8% / 18%<br>Duclos 31% / 7% / 19% | 37% | Duclos by KO/TKO (31%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rodrigues +520 / +1115 / +450<br>Duclos +220 / +1360 / +420 |
+| **Mateusz Rębecki** vs. **Elves Brener**<br>LW, 3 rds | Rębecki 56% – 44% Brener | -125 / +125 | Rębecki 55% (-135 / +114) | Rębecki 53% (-110) | Rębecki 22% / 6% / 28%<br>Brener 19% / 6% / 20% | 48% | Rębecki by decision (28%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rębecki +360 / +1550 / +255<br>Brener +430 / +1685 / +410 |
+| **Modestino Rodrigues** vs. **Matthieu Letho Duclos**<br>MW, 3 rds, UFC debut: Rodrigues | Rodrigues 44% – 56% Duclos | +130 / -130 | Rodrigues 47% (+105 / -125) | Rodrigues 38% (+165) | Rodrigues 17% / 8% / 19%<br>Duclos 31% / 7% / 19% | 37% | Duclos by KO/TKO (31%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Rodrigues +505 / +1080 / +435<br>Duclos +225 / +1390 / +430 |
 | **Bruno Silva** vs. **Jafel Filho**<br>FLW, 3 rds, UFC debut: Silva | Silva 45% – 55% Filho | +120 / -120 | no line yet | Silva 45% (+120) | Silva 9% / 11% / 25%<br>Filho 6% / 30% / 18% | 43% | Filho by submission (30%) | no line yet | no edge | no prices yet; fair KO / Sub / Dec<br>Silva +1000 / +775 / +305<br>Filho +1450 / +235 / +445 |
 | **Pavel Andrusca** vs. **Mehemmedeli Osmanli**<br>BW, 3 rds | Andrusca 64% – 36% Osmanli | -180 / +180 | Andrusca 55% (-135 / +114) | Andrusca 83% (-480) | Andrusca 12% / 13% / 40%<br>Osmanli 9% / 6% / 21% | 61% | Andrusca by decision (40%) | Andrusca (-135): EV +12.2%, 64%, stake 3.0u | no edge | no prices yet; fair KO / Sub / Dec<br>Andrusca +760 / +680 / +150<br>Osmanli +955 / +1705 / +390 |
 | **Marco Tulio** vs. **JunYong Park**<br>MW, 3 rds | Tulio 59% – 41% Park | -145 / +145 | no line yet | Tulio 59% (-145) | Tulio 28% / 6% / 25%<br>Park 18% / 7% / 16% | 40% | Tulio by KO/TKO (28%) | no line yet | no price yet; fair Over 2.5 +125, Under -125 | no prices yet; fair KO / Sub / Dec<br>Tulio +255 / +1490 / +310<br>Park +455 / +1275 / +540 |
-| **Anvarbek Daniyalbekov** vs. **Robert Bryczek**<br>MW, 3 rds, UFC debut: Daniyalbekov | Daniyalbekov 69% – 31% Bryczek | -225 / +225 | Daniyalbekov 67% (-230 / +190) | Daniyalbekov 58% (-140) | Daniyalbekov 24% / 12% / 33%<br>Bryczek 13% / 6% / 12% | 45% | Daniyalbekov by decision (33%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Daniyalbekov +315 / +715 / +205<br>Bryczek +685 / +1475 / +745 |
+| **Anvarbek Daniyalbekov** vs. **Robert Bryczek**<br>MW, 3 rds, UFC debut: Daniyalbekov | Daniyalbekov 73% – 27% Bryczek | -270 / +270 | Daniyalbekov 71% (-285 / +230) | Daniyalbekov 58% (-140) | Daniyalbekov 25% / 13% / 34%<br>Bryczek 11% / 5% / 10% | 45% | Daniyalbekov by decision (34%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Daniyalbekov +295 / +660 / +190<br>Bryczek +800 / +1730 / +865 |
 
 When it ends (either fighter):
 
 | Bout | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 | Decision |
 |---|---|---|---|---|---|---|
-| Adesanya vs. Magomedov | 23% | 18% | 12% | 6% | 5% | 36% |
-| Garry vs. Amosov | 24% | 15% | 8% |  |  | 53% |
+| Garry vs. Amosov | 24% | 16% | 8% |  |  | 52% |
 | Riley vs. Santos | 24% | 15% | 8% |  |  | 53% |
 | Chokheli vs. Dulatov | 30% | 18% | 9% |  |  | 43% |
 | Santos vs. Abdullaev | 25% | 16% | 8% |  |  | 51% |
@@ -57,10 +55,10 @@ Saturday, December 12, 2026 · first bout locks Sat Dec 12, 5:00 PM ET
 | Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Charles Oliveira** vs. **Diego Lopes**<br>LW, 5 rds | Oliveira 55% – 45% Lopes | -120 / +120 | Oliveira 56% (-142 / +120) | Oliveira 42% (+135) | Oliveira 15% / 23% / 17%<br>Lopes 24% / 7% / 14% | 32% | Lopes by KO/TKO (24%) | no edge | no price yet; fair Over 2.5 +105, Under -105 | no prices yet; fair KO / Sub / Dec<br>Oliveira +570 / +345 / +480<br>Lopes +320 / +1270 / +595 |
-| **Alex Pereira** vs. **Sergei Pavlovich**<br>HW, 5 rds | Pereira 32% – 68% Pavlovich | +215 / -215 | Pereira 36% (+170 / -205) | Pereira 35% (+185) | Pereira 23% / 2% / 7%<br>Pavlovich 49% / 3% / 16% | 24% | Pavlovich by KO/TKO (49%) | no edge | no price yet; fair Over 1.5 -140, Under +140 | no prices yet; fair KO / Sub / Dec<br>Pereira +340 / +6325 / +1240<br>Pavlovich +105 / +3265 / +510 |
-| **Brandon Moreno** vs. **Charles Johnson**<br>FLW, 3 rds | Moreno 70% – 30% Johnson | -230 / +230 | no line yet | Moreno 70% (-230) | Moreno 17% / 11% / 41%<br>Johnson 8% / 4% / 19% | 60% | Moreno by decision (41%) | no line yet | no price yet; fair Over 2.5 -170, Under +170 | no prices yet; fair KO / Sub / Dec<br>Moreno +480 / +770 / +145<br>Johnson +1180 / +2475 / +440 |
+| **Alex Pereira** vs. **Sergei Pavlovich**<br>HW, 5 rds | Pereira 31% – 69% Pavlovich | +225 / -225 | Pereira 34% (+180 / -218) | Pereira 35% (+185) | Pereira 22% / 1% / 7%<br>Pavlovich 50% / 3% / 17% | 24% | Pavlovich by KO/TKO (50%) | no edge | no price yet; fair Over 1.5 -140, Under +140 | no prices yet; fair KO / Sub / Dec<br>Pereira +355 / +6615 / +1295<br>Pavlovich +100 / +3195 / +500 |
+| **Brandon Moreno** vs. **Charles Johnson**<br>FLW, 3 rds | Moreno 71% – 29% Johnson | -245 / +245 | Moreno 66% (-225 / +185) | Moreno 70% (-230) | Moreno 18% / 12% / 42%<br>Johnson 7% / 4% / 18% | 59% | Moreno by decision (42%) | no edge | no price yet; fair Over 2.5 -170, Under +170 | no prices yet; fair KO / Sub / Dec<br>Moreno +470 / +750 / +140<br>Johnson +1245 / +2615 / +465 |
 | **Damian Pinas** vs. **Baisangur Susurkaev**<br>MW, 3 rds | Pinas 44% – 56% Susurkaev | +130 / -130 | no line yet | Pinas 44% (+130) | Pinas 33% / 1% / 10%<br>Susurkaev 18% / 15% / 23% | 34% | Pinas by KO/TKO (33%) | no line yet | no price yet; fair Over 1.5 -115, Under +115 | no prices yet; fair KO / Sub / Dec<br>Pinas +210 / +9900 / +860<br>Susurkaev +445 / +585 / +330 |
-| **Kyler Phillips** vs. **Ethyn Ewing**<br>BW, 3 rds | Phillips 39% – 61% Ewing | +155 / -155 | no line yet | Phillips 39% (+155) | Phillips 8% / 4% / 26%<br>Ewing 16% / 4% / 41% | 67% | Ewing by decision (41%) | no line yet | no price yet; fair Over 2.5 -235, Under +235 | no prices yet; fair KO / Sub / Dec<br>Phillips +1100 / +2175 / +280<br>Ewing +510 / +2490 / +145 |
+| **Kyler Phillips** vs. **Ethyn Ewing**<br>BW, 3 rds | Phillips 27% – 73% Ewing | +275 / -275 | Phillips 29% (+225 / -278) | Phillips 39% (+155) | Phillips 6% / 3% / 18%<br>Ewing 20% / 5% / 48% | 67% | Ewing by decision (48%) | no edge | no price yet; fair Over 2.5 -230, Under +230 | no prices yet; fair KO / Sub / Dec<br>Phillips +1665 / +3385 / +445<br>Ewing +405 / +1955 / +105 |
 | **Quentin Pasley** vs. **Junior Tafa**<br>LHW, 3 rds, UFC debut: Pasley | Pasley 52% – 48% Tafa | -110 / +110 | no line yet | Pasley 52% (-110) | Pasley 26% / 14% / 13%<br>Tafa 28% / 6% / 14% | 26% | Tafa by KO/TKO (28%) | no line yet | no price yet; fair Over 1.5 +115, Under -115 | no prices yet; fair KO / Sub / Dec<br>Pasley +285 / +640 / +685<br>Tafa +255 / +1565 / +630 |
 | **Jacqueline Cavalcanti** vs. **Michelle Montague**<br>W-BW, 3 rds | Cavalcanti 56% – 44% Montague | -130 / +130 | no line yet | Cavalcanti 56% (-130) | Cavalcanti 8% / 4% / 44%<br>Montague 4% / 4% / 36% | 81% | Cavalcanti by decision (44%) | no line yet | no price yet; fair Over 2.5 -470, Under +470 | no prices yet; fair KO / Sub / Dec<br>Cavalcanti +1165 / +2440 / +125<br>Montague +2455 / +2645 / +175 |
 | **Roque Conceição** vs. **Nilson Rojas**<br>FLW, 3 rds, UFC debut: Conceição | Conceição 57% – 43% Rojas | -135 / +135 | no line yet | Conceição 57% (-135) | Conceição 20% / 14% / 23%<br>Rojas 10% / 9% / 23% | 46% | Rojas by decision (23%) | no line yet | no price yet; fair Over 2.5 -100, Under +100 | no prices yet; fair KO / Sub / Dec<br>Conceição +410 / +595 / +330<br>Rojas +860 / +995 / +330 |
@@ -73,7 +71,7 @@ When it ends (either fighter):
 |---|---|---|---|---|---|---|
 | Oliveira vs. Lopes | 26% | 20% | 12% | 6% | 5% | 32% |
 | Pereira vs. Pavlovich | 31% | 22% | 13% | 6% | 5% | 24% |
-| Moreno vs. Johnson | 20% | 13% | 7% |  |  | 60% |
+| Moreno vs. Johnson | 20% | 13% | 7% |  |  | 59% |
 | Pinas vs. Susurkaev | 37% | 20% | 9% |  |  | 34% |
 | Phillips vs. Ewing | 16% | 11% | 6% |  |  | 67% |
 | Pasley vs. Tafa | 43% | 22% | 9% |  |  | 26% |
@@ -145,7 +143,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 5 | Sean O'Malley | 2059 | 245 | 12-3 | 2026-06-14 |
 | Featherweight | 1 | Alexander Volkanovski | 2214 | 226 | 16-3 | 2026-10-24 |
 |  | 2 | Diego Lopes | 2145 | 268 | 7-3 | 2026-06-14 |
-|  | 3 | Aljamain Sterling | 2073 | 221 | 18-6 | 2026-11-21 |
+|  | 3 | Aljamain Sterling | 2073 | 222 | 18-6 | 2026-11-21 |
 |  | 4 | Jean Silva | 2075 | 302 | 7-1 | 2026-09-12 |
 |  | 5 | Jose Aldo | 2015 | 247 | 14-9 | 2025-05-10 |
 | Lightweight | 1 | Ilia Topuria | 2274 | 297 | 9-1 | 2026-06-14 |
