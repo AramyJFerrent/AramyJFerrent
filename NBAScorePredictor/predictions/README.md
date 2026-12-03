@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Thu Dec 03, 2026 02:04 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Thu Dec 03, 2026 04:07 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -15,8 +15,8 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 7:30 PM | WAS @ MIA | WAS 110, MIA 121 | MIA 78% | WAS +350 / MIA -350<br>posted WAS +348 / MIA -449 | MIA -10.4 / MIA -10.5 (fav covers 49%) | 231.3 / 231.5 (over 49%) | 96–125 / 107–135 | 4% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.0) | no edge | no edge | no edge |
-| 8:00 PM | CLE @ CHI | CLE 121, CHI 117 | CLE 61% | CLE -155 / CHI +155<br>posted CLE -173 / CHI +146 | CLE -3.7 / CLE -4.5 (fav covers 50%) | 237.7 / 237.5 (over 49%) | 106–136 / 102–132 | 5% | CLE: James Harden (day-to-day); Evan Mobley (out) (-0.3)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.6) | no edge | no edge | no edge |
-| 10:00 PM | UTA @ POR | UTA 107, POR 118 | POR 79% | UTA +375 / POR -375<br>posted UTA +331 / POR -423 | POR -10.8 / POR -10.5 (fav covers 49%) | 225.2 / 225.5 (over 49%) | 93–122 / 104–132 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.4)<br>POR: Damian Lillard (out); Robert Williams III (day-to-day); Chris Youngblood (out) (+0.0) | no edge | no edge | no edge |
+| 8:00 PM | CLE @ CHI | CLE 120, CHI 116 | CLE 61% | CLE -155 / CHI +155<br>posted CLE -179 / CHI +150 | CLE -3.7 / CLE -4.5 (fav covers 50%) | 236.6 / 236.5 (over 49%) | 105–135 / 102–131 | 5% | CLE: James Harden (day-to-day); Evan Mobley (out) (-0.3)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.6) | no edge | no edge | no edge |
+| 10:00 PM | UTA @ POR | UTA 107, POR 118 | POR 78% | UTA +365 / POR -365<br>posted UTA +331 / POR -423 | POR -10.6 / POR -10.5 (fav covers 49%) | 225.2 / 225.5 (over 49%) | 93–122 / 104–132 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.4)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
 
 ## Friday, December 4
 
@@ -78,7 +78,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 5 | MIN | +4.9 | +5.0 | +1.3 | +3.6 | 102.7 | -2.5 | 1631 |
 | 6 | DET | +4.3 | +4.2 | +1.3 | +3.0 | 97.3 | -0.9 | 1633 |
 | 7 | NYK | +3.3 | +3.2 | -0.1 | +3.4 | 96.0 | +0.1 | 1645 |
-| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | +0.0 | 1600 |
+| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | -1.2 | 1600 |
 | 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.3 | -0.7 | 1593 |
 | 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.7 | +0.0 | 1578 |
 | 11 | TOR | +1.7 | +1.6 | +1.3 | +0.4 | 97.0 | -3.4 | 1501 |
