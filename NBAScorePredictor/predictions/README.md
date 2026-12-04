@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Thu Dec 03, 2026 08:42 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 04, 2026 05:45 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -10,18 +10,19 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns check every side of the spread, the moneyline and the total for expected value: the profit per $1 bet at the posted price, using the final prediction's chances (the model blended with the line, simulated against the posted lines, pushes returning the stake, and anchored to the market's own chances so only what the blend moves off the line counts). The model's own spread and total are shown alongside, but the blend keeps only the share of that disagreement the model has earned in past seasons, so edges are rare. A side is an edge when its EV is 3% or more; the best such side is shown with its price, its EV, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll, with at most 3 units on one game. Where a spread or total price is not posted it is assumed to be -110 (marked \*); a moneyline is never assumed. Edges are logged with each prediction, locked at tip-off and graded below. Treat them as an experiment, not betting advice; see the backtest for how they have done on past seasons.
 
-## Thursday, December 3
-
-| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 10:00 PM | UTA @ POR | UTA 108, POR 118 | POR 78% | UTA +350 / POR -350<br>posted UTA +331 / POR -423 | POR -10.6 / POR -10.5 (fav covers 49%) | 226.4 / 226.5 (over 49%) | 93–123 / 104–133 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.4)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
-
 ## Friday, December 4
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 52% | PHI -110 / ATL +110<br>posted PHI -117 / ATL -101 | PHI -0.9 / PHI -1.5 (fav covers 50%) | 227.6 / 227.5 (over 50%) | 100–129 / 99–128 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
-| 9:30 PM | SAS @ DAL | SAS 115, DAL 107 | SAS 73% | SAS -270 / DAL +270<br>posted SAS -345 / DAL +276 | SAS -8.1 / SAS -8.5 (fav covers 49%) | 222.5 / 222.5 (over 50%) | 101–129 / 93–122 | 5% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
+| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 53% | PHI -115 / ATL +115<br>posted PHI -117 / ATL -101 | PHI -0.9 / PHI -1.5 (fav covers 51%) | 226.5 / 226.5 (over 49%) | 99–128 / 99–127 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 73% | SAS -275 / DAL +275<br>posted SAS -345 / DAL +276 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 224.5 / 224.5 (over 49%) | 102–130 / 94–123 | 4% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
+
+## Saturday, December 5
+
+| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7:30 PM | BOS @ DET | BOS 105, DET 103 | BOS 57% | BOS -130 / DET +130<br>posted BOS -148 / DET +124 | BOS -2.2 / BOS -2.5 (fav covers 50%) | 207.7 / 207.5 (over 49%) | 91–119 / 89–117 | 5% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
+| 10:00 PM | MEM @ POR | MEM 110, POR 114 | POR 62% | MEM +165 / POR -165<br>posted MEM +171 / POR -205 | POR -4.1 / POR -4.5 (fav covers 50%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–129 | 6% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
@@ -71,33 +72,33 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 |---|---|---|---|---|---|---|---|---|
 | 1 | SAS | +7.6 | +7.6 | +3.1 | +4.5 | 100.6 | +0.8 | 1704 |
 | 2 | HOU | +7.2 | +7.0 | +5.0 | +2.2 | 97.3 | -0.3 | 1647 |
-| 3 | BOS | +6.5 | +6.3 | +1.8 | +4.8 | 97.2 | +0.0 | 1638 |
+| 3 | BOS | +6.5 | +6.3 | +1.8 | +4.7 | 97.2 | +0.0 | 1638 |
 | 4 | LAL | +5.4 | +5.4 | +3.6 | +1.8 | 99.3 | +0.0 | 1608 |
 | 5 | MIN | +4.9 | +5.0 | +1.3 | +3.6 | 102.7 | -2.5 | 1631 |
 | 6 | DET | +4.3 | +4.2 | +1.3 | +3.0 | 97.3 | -0.9 | 1633 |
 | 7 | NYK | +3.3 | +3.2 | -0.1 | +3.4 | 96.0 | +0.1 | 1645 |
 | 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | -1.2 | 1600 |
 | 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.3 | -0.7 | 1593 |
-| 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.7 | +0.0 | 1578 |
+| 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.6 | +0.3 | 1578 |
 | 11 | TOR | +1.7 | +1.6 | +1.3 | +0.4 | 97.0 | -3.4 | 1501 |
-| 12 | PHI | +1.5 | +1.4 | +1.0 | +0.5 | 99.0 | -0.6 | 1570 |
+| 12 | PHI | +1.4 | +1.4 | +1.0 | +0.5 | 99.0 | -0.6 | 1570 |
 | 13 | DEN | +1.3 | +1.3 | +2.6 | -1.3 | 101.4 | +0.7 | 1546 |
 | 14 | ORL | +0.3 | +0.3 | -1.1 | +1.4 | 96.0 | +1.5 | 1515 |
 | 15 | GSW | -0.1 | -0.1 | -0.9 | +0.8 | 99.9 | -3.2 | 1463 |
-| 16 | PHX | -0.2 | -0.1 | +0.2 | -0.4 | 99.2 | +1.1 | 1493 |
+| 16 | PHX | -0.1 | -0.1 | +0.2 | -0.4 | 99.2 | +1.1 | 1493 |
 | 17 | CLE | -0.5 | -0.5 | +1.4 | -1.9 | 101.3 | -0.4 | 1508 |
-| 18 | MEM | -0.8 | -0.8 | +0.3 | -1.1 | 98.6 | +2.1 | 1504 |
-| 19 | ATL | -1.2 | -1.3 | -2.0 | +0.8 | 105.1 | +1.1 | 1594 |
+| 18 | MEM | -0.8 | -0.8 | +0.3 | -1.1 | 98.7 | +2.1 | 1504 |
+| 19 | ATL | -1.2 | -1.3 | -2.0 | +0.8 | 105.0 | +1.1 | 1594 |
 | 20 | IND | -1.4 | -1.4 | -0.5 | -0.9 | 103.1 | +0.4 | 1389 |
 | 21 | DAL | -1.8 | -1.8 | -1.2 | -0.5 | 101.8 | +1.2 | 1483 |
-| 22 | UTA | -2.1 | -2.1 | -1.7 | -0.4 | 101.0 | -4.4 | 1357 |
-| 23 | LAC | -3.5 | -3.5 | -2.0 | -1.5 | 99.0 | +0.5 | 1429 |
+| 22 | UTA | -2.1 | -2.1 | -1.7 | -0.4 | 101.0 | -3.5 | 1357 |
+| 23 | LAC | -3.5 | -3.5 | -1.9 | -1.5 | 99.0 | +0.5 | 1429 |
 | 24 | CHI | -3.9 | -4.1 | -1.3 | -2.7 | 104.1 | +0.6 | 1434 |
 | 25 | NOP | -4.8 | -4.9 | -1.9 | -2.9 | 102.9 | -0.2 | 1369 |
 | 26 | CHA | -4.8 | -4.5 | -3.4 | -1.4 | 93.8 | -0.2 | 1441 |
-| 27 | MIL | -5.3 | -5.5 | -1.8 | -3.6 | 102.8 | +0.3 | 1346 |
-| 28 | WAS | -5.5 | -5.4 | -2.3 | -3.2 | 99.3 | +0.0 | 1325 |
-| 29 | BKN | -7.0 | -6.9 | -1.8 | -5.2 | 98.3 | +0.9 | 1315 |
+| 27 | MIL | -5.3 | -5.5 | -1.7 | -3.6 | 102.7 | +0.3 | 1346 |
+| 28 | WAS | -5.4 | -5.4 | -2.3 | -3.2 | 99.3 | +0.0 | 1325 |
+| 29 | BKN | -7.0 | -6.9 | -1.8 | -5.1 | 98.3 | +0.9 | 1315 |
 | 30 | SAC | -8.6 | -8.7 | -4.3 | -4.4 | 100.7 | -0.6 | 1292 |
 
 ## Top players
@@ -121,19 +122,19 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 13 | Bam Adebayo | MIA | +2.4 | +1.6 | +0.8 | 36 |
 | 14 | Neemias Queta | BOS | +2.4 | +0.3 | +2.1 | 24 |
 | 15 | Franz Wagner | ORL | +2.3 | +1.4 | +0.9 | 35 |
-| 16 | Pascal Siakam | IND | +2.3 | +1.5 | +0.7 | 31 |
+| 16 | Pascal Siakam | IND | +2.2 | +1.5 | +0.7 | 31 |
 | 17 | Jimmy Butler III | GSW | +2.2 | +2.1 | +0.1 | 27 |
 | 18 | Ausar Thompson | DET | +2.2 | +0.3 | +1.9 | 31 |
 | 19 | Chet Holmgren | OKC | +2.2 | +0.0 | +2.1 | 30 |
 | 20 | Damian Lillard | POR | +2.0 | +2.1 | -0.1 | 32 |
 | 21 | LaMelo Ball | MIN | +2.0 | +3.5 | -1.5 | 30 |
-| 22 | Kevin Durant | HOU | +2.0 | +3.7 | -1.7 | 34 |
+| 22 | Kevin Durant | HOU | +1.9 | +3.7 | -1.7 | 34 |
 | 23 | Herbert Jones | NOP | +1.7 | -1.4 | +3.1 | 30 |
 | 24 | Marcus Smart | HOU | +1.7 | +0.2 | +1.5 | 24 |
 | 25 | Karl-Anthony Towns | NYK | +1.7 | +2.0 | -0.3 | 33 |
 | 26 | Paul George | BOS | +1.6 | +0.4 | +1.2 | 29 |
 | 27 | Ty Jerome | MEM | +1.5 | +2.0 | -0.5 | 27 |
-| 28 | Jrue Holiday | POR | +1.5 | +0.8 | +0.7 | 32 |
+| 28 | Jrue Holiday | POR | +1.5 | +0.7 | +0.7 | 32 |
 | 29 | Austin Reaves | LAL | +1.4 | +2.7 | -1.2 | 37 |
 | 30 | Anthony Davis | WAS | +1.4 | +0.5 | +0.9 | 36 |
 
