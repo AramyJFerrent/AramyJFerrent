@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Fri Dec 04, 2026 06:01 AM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Fri Dec 04, 2026 04:35 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,22 +12,22 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Fri 12/04 6:00 PM | Jacksonville State @ Liberty | Jacksonville State 17, Liberty 31 | Liberty 79% | Jacksonville State +375 / Liberty -375 | 19.5 – 31.5 | 7–32 / 17–47 | Liberty -12.3 / Liberty -12.0 | 51.9 / 50.8 | no edge | no edge | no edge |  |
-| Fri 12/04 7:00 PM | Louisiana Tech @ Georgia Southern | Louisiana Tech 24, Georgia Southern 27 | Georgia Southern 58% | Louisiana Tech +135 / Georgia Southern -135 | 24.1 – 26.9 | 10–38 / 14–41 | Georgia Southern -1.7 / Georgia Southern -3.0 | 48.8 / 51.5 | no edge | no edge | no edge |  |
-| Fri 12/04 8:00 PM | Texas Tech vs Utah | Texas Tech 28, Utah 31 | Utah 56% | Texas Tech +130 / Utah -130 | 28.6 – 31.1 | 14–43 / 17–45 | Utah -2.3 / Utah -2.5 | 52.4 / 61.2 | no edge | no edge | no edge | neutral site |
-| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 38 | Boise State 88% | San Diego State +715 / Boise State -715 | 19.9 – 37.3 | 7–34 / 23–52 | Boise State -16.2 / Boise State -17.5 | 56.4 / 57.5 | no edge | no edge | no edge |  |
-| Fri 12/04 9:00 PM | North Dakota State @ New Mexico | North Dakota State 17, New Mexico 24 | New Mexico 75% | North Dakota State +295 / New Mexico -295 | 15.2 – 24.6 | 3–27 / 10–38 | New Mexico -5.5 / New Mexico -9.8 | 41.1 / 39.5 | no edge | no edge | no edge |  |
+| Fri 12/04 6:00 PM | Jacksonville State @ Liberty | Jacksonville State 21, Liberty 31 | Liberty 78% | Jacksonville State +350 / Liberty -350 | 19.7 – 31.1 | 7–33 / 17–46 | Liberty -12.3 / Liberty -11.2 | 51.9 / 50.5 | no edge | no edge | no edge |  |
+| Fri 12/04 7:00 PM | Louisiana Tech @ Georgia Southern | Louisiana Tech 24, Georgia Southern 27 | Georgia Southern 59% | Louisiana Tech +145 / Georgia Southern -145 | 23.4 – 26.8 | 10–37 / 13–41 | Georgia Southern -1.7 / Georgia Southern -3.5 | 48.8 / 50.5 | no edge | no edge | no edge |  |
+| Fri 12/04 8:00 PM | Texas Tech vs Utah | Texas Tech 28, Utah 31 | Utah 54% | Texas Tech +115 / Utah -115 | 29.6 – 30.9 | 15–44 / 17–45 | Utah -2.3 / Utah -1.2 | 52.4 / 62.2 | no edge | no edge | no edge | neutral site |
+| Fri 12/04 8:00 PM | San Diego State @ Boise State | San Diego State 21, Boise State 38 | Boise State 87% | San Diego State +665 / Boise State -665 | 19.9 – 37.3 | 7–34 / 22–52 | Boise State -16.2 / Boise State -17.5 | 56.4 / 57.5 | no edge | no edge | no edge |  |
+| Fri 12/04 9:00 PM | North Dakota State @ New Mexico | North Dakota State 17, New Mexico 24 | New Mexico 76% | North Dakota State +310 / New Mexico -310 | 14.5 – 23.8 | 3–26 / 10–37 | New Mexico -5.5 / New Mexico -9.8 | 41.1 / 37.8 | no edge | no edge | no edge |  |
 | Sat 12/05 12:00 PM | Wake Forest vs Miami | Wake Forest 28, Miami 31 | Miami 57% | Wake Forest +135 / Miami -135 | 27.2 – 29.9 | 14–42 / 16–45 | Miami -0.8 / Miami -3.0 | 56.4 / 57.2 | no edge | no edge | no edge | neutral site |
-| Sat 12/05 12:00 PM | Toledo vs Buffalo | Toledo 28, Buffalo 21 | Toledo 70% | Toledo -235 / Buffalo +235 | 28.8 – 20.8 | 14–43 / 7–34 | Toledo -12.2 / Toledo -7.5 | 50.0 / 49.5 | no edge | no edge | no edge | neutral site |
-| Sat 12/05 4:00 PM | Texas vs Georgia | Texas 17, Georgia 24 | Georgia 71% | Texas +245 / Georgia -245 | 17.7 – 25.6 | 7–31 / 13–39 | Georgia -8.6 / Georgia -7.8 | 41.3 / 43.8 | no edge | no edge | no edge | neutral site |
-| Sat 12/05 8:00 PM | North Texas @ UTSA | North Texas 28, UTSA 31 | UTSA 63% | North Texas +170 / UTSA -170 | 26.5 – 31.3 | 13–41 / 17–45 | UTSA -6.0 / UTSA -4.8 | 62.8 / 56.8 | no edge | no edge | no edge |  |
-| Sat 12/05 8:00 PM | UCLA vs Indiana | UCLA 10, Indiana 24 | Indiana 84% | UCLA +525 / Indiana -525 | 12.9 – 26.1 | 3–24 / 13–41 | Indiana -6.6 / Indiana -14.0 | 42.3 / 38.2 | no edge | UCLA (+465): EV +5.9%, 19%, stake 0.3u | no edge | neutral site |
+| Sat 12/05 12:00 PM | Toledo vs Buffalo | Toledo 28, Buffalo 21 | Toledo 71% | Toledo -245 / Buffalo +245 | 28.9 – 20.7 | 14–43 / 7–34 | Toledo -12.2 / Toledo -7.8 | 50.0 / 49.5 | no edge | no edge | no edge | neutral site |
+| Sat 12/05 4:00 PM | Texas vs Georgia | Texas 17, Georgia 24 | Georgia 70% | Texas +235 / Georgia -235 | 17.7 – 25.6 | 7–31 / 13–39 | Georgia -8.6 / Georgia -7.8 | 41.3 / 43.8 | no edge | no edge | no edge | neutral site |
+| Sat 12/05 8:00 PM | North Texas @ UTSA | North Texas 28, UTSA 31 | UTSA 62% | North Texas +165 / UTSA -165 | 26.9 – 31.5 | 13–41 / 17–46 | UTSA -6.0 / UTSA -4.5 | 62.8 / 57.5 | no edge | no edge | no edge |  |
+| Sat 12/05 8:00 PM | UCLA vs Indiana | UCLA 13, Indiana 27 | Indiana 84% | UCLA +510 / Indiana -510 | 13.0 – 26.2 | 3–24 / 13–41 | Indiana -6.6 / Indiana -14.0 | 42.3 / 38.5 | no edge | UCLA (+465): EV +7.2%, 19%, stake 0.4u | no edge | neutral site |
 
 ## 2026 Week 15
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/12 3:00 PM | Navy vs Army | Navy 21, Army 24 | Army 53% | Navy +115 / Army -115 | 21.1 – 22.4 | 9–34 / 10–36 | Navy -1.2 / Army -1.5 | 57.5 / 40.5 | no edge | no edge | Over 40.5 (-110*): EV +11.1%, 58%, stake 3.0u | neutral site, * price not posted; assumed -110 |
+| Sat 12/12 3:00 PM | Navy vs Army | Navy 21, Army 24 | Army 53% | Navy +115 / Army -115 | 21.1 – 22.4 | 9–34 / 10–36 | Navy -1.2 / Army -1.5 | 57.5 / 40.5 | no edge | no edge | Over 40.5 (-110*): EV +11.7%, 58%, stake 3.0u | neutral site, * price not posted; assumed -110 |
 
 ## How the 2026 predictions have done
 

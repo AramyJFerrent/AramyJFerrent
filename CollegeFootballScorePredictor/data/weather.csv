@@ -8869,8 +8869,13 @@ game_id,wind,wind_source
 401856754,2.1,open-meteo archive
 401856755,7.4,open-meteo archive
 401856756,10.7,open-meteo archive
+401856758,5.7,open-meteo archive
 401856759,8.4,open-meteo archive
+401856760,7.3,open-meteo archive
+401856761,9.4,open-meteo archive
 401856762,9.7,open-meteo archive
+401856763,4.4,open-meteo archive
+401856764,11.2,open-meteo archive
 401856767,4.6,open-meteo archive
 401856768,11.1,open-meteo archive
 401856769,4.0,open-meteo archive
@@ -8973,6 +8978,9 @@ game_id,wind,wind_source
 401856870,2.2,open-meteo archive
 401856871,9.4,open-meteo archive
 401856872,7.0,open-meteo archive
+401856875,13.3,open-meteo archive
+401856876,8.3,open-meteo archive
+401856878,4.8,open-meteo archive
 401856879,6.0,open-meteo archive
 401856880,3.1,open-meteo archive
 401856881,7.3,open-meteo archive
@@ -9085,6 +9093,11 @@ game_id,wind,wind_source
 401858308,3.7,open-meteo archive
 401858309,2.0,open-meteo archive
 401858310,10.2,open-meteo archive
+401858311,3.2,open-meteo archive
+401858312,6.4,open-meteo archive
+401858313,8.0,open-meteo archive
+401858316,2.2,open-meteo archive
+401858317,9.8,open-meteo archive
 401858422,7.2,open-meteo archive
 401858423,4.0,open-meteo archive
 401858424,6.2,open-meteo archive
@@ -9195,6 +9208,10 @@ game_id,wind,wind_source
 401858534,1.9,open-meteo archive
 401858535,2.4,open-meteo archive
 401858536,8.2,open-meteo archive
+401858539,5.0,open-meteo archive
+401858540,10.4,open-meteo archive
+401858542,8.9,open-meteo archive
+401858543,2.9,open-meteo archive
 401858544,7.7,open-meteo archive
 401859184,5.6,open-meteo archive
 401860878,3.6,open-meteo archive
@@ -9251,6 +9268,7 @@ game_id,wind,wind_source
 401861966,3.2,open-meteo archive
 401861967,8.1,open-meteo archive
 401861968,2.8,open-meteo archive
+401861969,11.9,open-meteo archive
 401861970,5.6,open-meteo archive
 401862694,7.2,open-meteo archive
 401862695,3.3,open-meteo archive
@@ -9327,7 +9345,12 @@ game_id,wind,wind_source
 401862834,3.5,open-meteo archive
 401862835,5.1,open-meteo archive
 401862836,7.8,open-meteo archive
+401862837,8.3,open-meteo archive
 401862838,5.9,open-meteo archive
+401862839,1.5,open-meteo archive
+401862841,12.4,open-meteo archive
+401862842,7.8,open-meteo archive
+401862843,14.5,open-meteo archive
 401864424,6.3,open-meteo archive
 401864425,5.9,open-meteo archive
 401864432,6.8,open-meteo archive
@@ -9377,6 +9400,7 @@ game_id,wind,wind_source
 401864545,3.4,open-meteo archive
 401864546,7.4,open-meteo archive
 401864549,1.9,open-meteo archive
+401864550,7.1,open-meteo archive
 401864570,4.1,open-meteo archive
 401864571,7.2,open-meteo archive
 401864572,4.8,open-meteo archive
@@ -9451,6 +9475,8 @@ game_id,wind,wind_source
 401866471,4.4,open-meteo archive
 401866472,11.6,open-meteo archive
 401866473,12.8,open-meteo archive
+401866474,10.9,open-meteo archive
+401866475,10.4,open-meteo archive
 401866476,4.9,open-meteo archive
 401866477,8.6,open-meteo archive
 401866478,5.5,open-meteo archive
@@ -9491,6 +9517,7 @@ game_id,wind,wind_source
 401869936,5.2,open-meteo archive
 401869937,8.6,open-meteo archive
 401869938,6.7,open-meteo archive
+401869939,7.6,open-meteo archive
 401869940,6.2,open-meteo archive
 401869941,11.8,open-meteo archive
 401869942,3.5,open-meteo archive
@@ -9498,16 +9525,19 @@ game_id,wind,wind_source
 401869944,10.0,open-meteo archive
 401869945,6.8,open-meteo archive
 401869946,2.4,open-meteo archive
+401869947,7.3,open-meteo archive
 401869948,5.0,open-meteo archive
 401869949,9.3,open-meteo archive
 401869950,6.7,open-meteo archive
 401869951,2.7,open-meteo archive
 401869952,9.2,open-meteo archive
 401869953,8.8,open-meteo archive
+401869954,7.3,open-meteo archive
 401869955,2.9,open-meteo archive
 401869956,2.8,open-meteo archive
 401869957,16.1,open-meteo archive
 401869958,6.7,open-meteo archive
+401869959,6.8,open-meteo archive
 401869960,4.5,open-meteo archive
 401869961,13.4,open-meteo archive
 401869962,4.3,open-meteo archive
@@ -9527,6 +9557,7 @@ game_id,wind,wind_source
 401870790,3.7,open-meteo archive
 401870795,2.4,open-meteo archive
 401870796,5.7,open-meteo archive
+401870804,9.4,open-meteo archive
 401871045,1.4,open-meteo archive
 401871046,5.0,open-meteo archive
 401871047,8.9,open-meteo archive
@@ -9544,6 +9575,8 @@ game_id,wind,wind_source
 401871059,3.1,open-meteo archive
 401871060,8.1,open-meteo archive
 401871061,11.6,open-meteo archive
+401871062,8.7,open-meteo archive
+401871063,5.8,open-meteo archive
 401871066,2.6,open-meteo archive
 401871067,6.2,open-meteo archive
 401871068,9.9,open-meteo archive
@@ -9560,6 +9593,8 @@ game_id,wind,wind_source
 401871079,8.8,open-meteo archive
 401871080,6.4,open-meteo archive
 401871081,6.6,open-meteo archive
+401871082,4.2,open-meteo archive
+401871083,10.4,open-meteo archive
 401871089,5.8,open-meteo archive
 401871090,5.5,open-meteo archive
 401871091,7.6,open-meteo archive
@@ -9573,3 +9608,5 @@ game_id,wind,wind_source
 401871099,5.9,open-meteo archive
 401871100,4.9,open-meteo archive
 401871101,6.3,open-meteo archive
+401871102,9.2,open-meteo archive
+401871103,10.0,open-meteo archive
