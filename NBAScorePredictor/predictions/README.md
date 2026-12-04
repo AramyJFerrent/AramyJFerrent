@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 04, 2026 05:45 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 04, 2026 04:34 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,15 +14,15 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 53% | PHI -115 / ATL +115<br>posted PHI -117 / ATL -101 | PHI -0.9 / PHI -1.5 (fav covers 51%) | 226.5 / 226.5 (over 49%) | 99–128 / 99–127 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
-| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 73% | SAS -275 / DAL +275<br>posted SAS -345 / DAL +276 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 224.5 / 224.5 (over 49%) | 102–130 / 94–123 | 4% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
+| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 53% | PHI -115 / ATL +115<br>posted PHI -110 / ATL -108 | PHI -0.9 / PHI -1.5 (fav covers 51%) | 226.5 / 226.5 (over 49%) | 99–128 / 99–127 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 73% | SAS -275 / DAL +275<br>posted SAS -327 / DAL +263 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 224.5 / 224.5 (over 49%) | 102–130 / 94–123 | 4% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
 
 ## Saturday, December 5
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 7:30 PM | BOS @ DET | BOS 105, DET 103 | BOS 57% | BOS -130 / DET +130<br>posted BOS -148 / DET +124 | BOS -2.2 / BOS -2.5 (fav covers 50%) | 207.7 / 207.5 (over 49%) | 91–119 / 89–117 | 5% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
-| 10:00 PM | MEM @ POR | MEM 110, POR 114 | POR 62% | MEM +165 / POR -165<br>posted MEM +171 / POR -205 | POR -4.1 / POR -4.5 (fav covers 50%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–129 | 6% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
+| 10:00 PM | MEM @ POR | MEM 110, POR 115 | POR 65% | MEM +185 / POR -185<br>posted MEM +171 / POR -205 | POR -4.9 / POR -5.5 (fav covers 49%) | 224.6 / 224.5 (over 49%) | 95–125 / 100–129 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
@@ -71,7 +71,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | # | Team | Net per 100 | Net per game | Offense | Defense | Pace | Injury effect now | Elo |
 |---|---|---|---|---|---|---|---|---|
 | 1 | SAS | +7.6 | +7.6 | +3.1 | +4.5 | 100.6 | +0.8 | 1704 |
-| 2 | HOU | +7.2 | +7.0 | +5.0 | +2.2 | 97.3 | -0.3 | 1647 |
+| 2 | HOU | +7.2 | +7.0 | +5.0 | +2.2 | 97.3 | +0.0 | 1647 |
 | 3 | BOS | +6.5 | +6.3 | +1.8 | +4.7 | 97.2 | +0.0 | 1638 |
 | 4 | LAL | +5.4 | +5.4 | +3.6 | +1.8 | 99.3 | +0.0 | 1608 |
 | 5 | MIN | +4.9 | +5.0 | +1.3 | +3.6 | 102.7 | -2.5 | 1631 |
