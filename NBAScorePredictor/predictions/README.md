@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Thu Dec 03, 2026 05:07 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Thu Dec 03, 2026 08:42 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,16 +14,14 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:30 PM | WAS @ MIA | WAS 110, MIA 121 | MIA 78% | WAS +350 / MIA -350<br>posted WAS +348 / MIA -449 | MIA -10.4 / MIA -10.5 (fav covers 49%) | 231.3 / 231.5 (over 49%) | 96–125 / 107–135 | 4% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.0) | no edge | no edge | no edge |
-| 8:00 PM | CLE @ CHI | CLE 120, CHI 116 | CLE 61% | CLE -155 / CHI +155<br>posted CLE -179 / CHI +150 | CLE -3.7 / CLE -4.5 (fav covers 50%) | 235.7 / 235.5 (over 49%) | 105–135 / 101–131 | 5% | CLE: James Harden (day-to-day); Evan Mobley (out) (-0.3)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.6) | no edge | no edge | no edge |
-| 10:00 PM | UTA @ POR | UTA 107, POR 118 | POR 78% | UTA +365 / POR -365<br>posted UTA +331 / POR -423 | POR -10.6 / POR -10.5 (fav covers 49%) | 225.2 / 225.5 (over 49%) | 93–122 / 104–132 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.4)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
+| 10:00 PM | UTA @ POR | UTA 108, POR 118 | POR 78% | UTA +350 / POR -350<br>posted UTA +331 / POR -423 | POR -10.6 / POR -10.5 (fav covers 49%) | 226.4 / 226.5 (over 49%) | 93–123 / 104–133 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.4)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
 
 ## Friday, December 4
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | PHI @ ATL | PHI 115, ATL 113 | PHI 55% | PHI -125 / ATL +125<br>posted PHI -125 / ATL +106 | PHI -1.7 / PHI -2.5 (fav covers 49%) | 227.7 / 227.5 (over 49%) | 100–130 / 98–128 | 6% | PHI: LeBron James (day-to-day); Joel Embiid (day-to-day); Dean Wade (out); Jaylen Brown (out); Dominick Barlow (day-to-day) (-1.6)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
-| 9:30 PM | SAS @ DAL | SAS 117, DAL 109 | SAS 70% | SAS -240 / DAL +240 | SAS -7.3 | 226.1 | 102–131 / 95–124 | 4% | SAS: Stephon Castle (day-to-day); Tobias Harris (out) (+1.1)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no line yet | no line yet | no line yet |
+| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 52% | PHI -110 / ATL +110<br>posted PHI -117 / ATL -101 | PHI -0.9 / PHI -1.5 (fav covers 50%) | 227.6 / 227.5 (over 50%) | 100–129 / 99–128 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ DAL | SAS 115, DAL 107 | SAS 73% | SAS -270 / DAL +270<br>posted SAS -345 / DAL +276 | SAS -8.1 / SAS -8.5 (fav covers 49%) | 222.5 / 222.5 (over 50%) | 101–129 / 93–122 | 5% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
@@ -71,7 +69,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 
 | # | Team | Net per 100 | Net per game | Offense | Defense | Pace | Injury effect now | Elo |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SAS | +7.6 | +7.6 | +3.1 | +4.5 | 100.6 | +1.1 | 1704 |
+| 1 | SAS | +7.6 | +7.6 | +3.1 | +4.5 | 100.6 | +0.8 | 1704 |
 | 2 | HOU | +7.2 | +7.0 | +5.0 | +2.2 | 97.3 | -0.3 | 1647 |
 | 3 | BOS | +6.5 | +6.3 | +1.8 | +4.8 | 97.2 | +0.0 | 1638 |
 | 4 | LAL | +5.4 | +5.4 | +3.6 | +1.8 | 99.3 | +0.0 | 1608 |
@@ -82,12 +80,12 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.3 | -0.7 | 1593 |
 | 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.7 | +0.0 | 1578 |
 | 11 | TOR | +1.7 | +1.6 | +1.3 | +0.4 | 97.0 | -3.4 | 1501 |
-| 12 | PHI | +1.5 | +1.4 | +1.0 | +0.5 | 99.0 | -1.6 | 1570 |
+| 12 | PHI | +1.5 | +1.4 | +1.0 | +0.5 | 99.0 | -0.6 | 1570 |
 | 13 | DEN | +1.3 | +1.3 | +2.6 | -1.3 | 101.4 | +0.7 | 1546 |
 | 14 | ORL | +0.3 | +0.3 | -1.1 | +1.4 | 96.0 | +1.5 | 1515 |
 | 15 | GSW | -0.1 | -0.1 | -0.9 | +0.8 | 99.9 | -3.2 | 1463 |
 | 16 | PHX | -0.2 | -0.1 | +0.2 | -0.4 | 99.2 | +1.1 | 1493 |
-| 17 | CLE | -0.5 | -0.5 | +1.4 | -1.9 | 101.3 | -0.3 | 1508 |
+| 17 | CLE | -0.5 | -0.5 | +1.4 | -1.9 | 101.3 | -0.4 | 1508 |
 | 18 | MEM | -0.8 | -0.8 | +0.3 | -1.1 | 98.6 | +2.1 | 1504 |
 | 19 | ATL | -1.2 | -1.3 | -2.0 | +0.8 | 105.1 | +1.1 | 1594 |
 | 20 | IND | -1.4 | -1.4 | -0.5 | -0.9 | 103.1 | +0.4 | 1389 |
