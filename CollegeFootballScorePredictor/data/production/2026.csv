@@ -675,22 +675,23 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5443067,Bethune-Cookman,0,46,0,0
 5443070,Bethune-Cookman,0,48,0,0
 4685474,Boise State,0,0,0,4
-4714341,Boise State,0,217,0,0
-4870513,Boise State,2679,6,186,0
+4714341,Boise State,0,223,0,0
+4870513,Boise State,2860,6,222,0
 4878545,Boise State,0,0,0,3
 4923038,Boise State,0,0,0,1
 5080888,Boise State,0,446,0,0
-5091748,Boise State,0,0,0,2
+5091748,Boise State,0,0,0,3
 5102758,Boise State,0,0,0,4
-5120669,Boise State,0,481,0,0
+5120669,Boise State,0,509,0,0
 5124975,Boise State,0,5,107,0
 5126514,Boise State,0,0,111,0
-5146712,Boise State,0,361,1447,0
-5147379,Boise State,0,121,609,0
+5146712,Boise State,0,369,1490,0
+5147379,Boise State,0,123,714,0
 5147509,Boise State,0,0,0,9
 5149074,Boise State,0,0,0,1
-5152111,Boise State,0,0,0,5
-5154222,Boise State,0,0,0,9
+5152111,Boise State,0,0,0,6
+5154222,Boise State,0,0,0,10
+5155049,Boise State,0,0,0,1
 5157187,Boise State,0,120,0,0
 5160730,Boise State,448,0,1,0
 5160733,Boise State,0,0,0,5
@@ -700,14 +701,14 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5239145,Boise State,0,0,0,1
 5239556,Boise State,39,0,0,0
 5243947,Boise State,0,0,0,2
-5252200,Boise State,0,40,0,0
+5252200,Boise State,0,78,0,0
 5263666,Boise State,0,150,32,0
-5290573,Boise State,0,1060,61,0
+5290573,Boise State,0,1134,64,0
 5295048,Boise State,0,0,0,11
-5302868,Boise State,0,33,0,0
-5382282,Boise State,0,0,0,4
+5302868,Boise State,0,56,0,0
+5382282,Boise State,0,0,0,5
 5382283,Boise State,0,0,0,1
-5382290,Boise State,0,84,0,0
+5382290,Boise State,0,92,0,0
 4871001,Boston College,0,107,5,0
 4917944,Boston College,0,0,0,1
 4921316,Boston College,0,4,42,0
@@ -2403,16 +2404,16 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5263766,Georgia,0,385,0,0
 5291727,Georgia,0,0,0,1
 4685348,Georgia Southern,0,84,84,0
-4685364,Georgia Southern,0,330,0,0
-4685740,Georgia Southern,2870,0,107,0
-4698179,Georgia Southern,0,447,0,0
-4838527,Georgia Southern,0,548,20,0
-4838553,Georgia Southern,0,0,0,5
+4685364,Georgia Southern,0,336,0,0
+4685740,Georgia Southern,3179,0,119,0
+4698179,Georgia Southern,0,507,0,0
+4838527,Georgia Southern,0,680,20,0
+4838553,Georgia Southern,0,0,0,6
 4869962,Georgia Southern,0,202,0,0
-4876754,Georgia Southern,0,0,0,11
+4876754,Georgia Southern,0,0,0,12
 4879816,Georgia Southern,0,0,0,1
 4912238,Georgia Southern,211,0,2,0
-5079736,Georgia Southern,26,741,0,0
+5079736,Georgia Southern,26,832,0,0
 5081203,Georgia Southern,0,0,0,1
 5083242,Georgia Southern,0,0,0,4
 5085349,Georgia Southern,0,0,0,1
@@ -2422,23 +2423,23 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5102931,Georgia Southern,0,0,0,7
 5123988,Georgia Southern,32,50,3,0
 5146901,Georgia Southern,0,0,0,2
-5148358,Georgia Southern,0,0,0,3
+5148358,Georgia Southern,0,0,0,4
 5151111,Georgia Southern,0,22,70,0
-5151112,Georgia Southern,0,158,358,0
-5153807,Georgia Southern,0,0,0,2
-5155780,Georgia Southern,0,155,200,0
+5151112,Georgia Southern,0,158,372,0
+5153807,Georgia Southern,0,0,0,3
+5155780,Georgia Southern,0,174,207,0
 5209398,Georgia Southern,0,0,0,5
-5212641,Georgia Southern,124,0,352,0
+5212641,Georgia Southern,145,0,374,0
 5223093,Georgia Southern,0,385,0,0
 5224703,Georgia Southern,0,0,0,4
 5258304,Georgia Southern,0,0,0,2
 5258306,Georgia Southern,0,0,0,2
-5291806,Georgia Southern,0,5,45,0
+5291806,Georgia Southern,0,20,45,0
 5301238,Georgia Southern,0,0,0,4
 5303239,Georgia Southern,0,31,0,0
-5327280,Georgia Southern,0,0,0,1
+5327280,Georgia Southern,0,0,0,2
 5390042,Georgia Southern,0,0,0,2
-5390044,Georgia Southern,0,74,235,0
+5390044,Georgia Southern,0,81,310,0
 4611768,Georgia State,0,0,0,1
 4812474,Georgia State,50,372,0,0
 4888163,Georgia State,0,47,0,0
@@ -3104,35 +3105,36 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4685351,Jacksonville State,0,0,0,2
 4685505,Jacksonville State,0,0,0,1
 4920148,Jacksonville State,0,0,0,3
-5069231,Jacksonville State,0,687,0,0
+5069231,Jacksonville State,0,715,0,0
 5081443,Jacksonville State,0,10,0,6
-5086474,Jacksonville State,0,0,0,4
-5087930,Jacksonville State,14,400,12,0
-5122157,Jacksonville State,2636,14,958,0
+5086474,Jacksonville State,0,0,0,5
+5087930,Jacksonville State,14,435,12,0
+5122157,Jacksonville State,2828,14,1027,0
 5150914,Jacksonville State,0,0,0,2
 5150919,Jacksonville State,0,0,0,5
-5153432,Jacksonville State,0,0,0,1
-5160197,Jacksonville State,0,356,0,0
+5153432,Jacksonville State,0,0,0,2
+5160197,Jacksonville State,0,398,-5,0
 5161162,Jacksonville State,0,234,0,0
-5176911,Jacksonville State,0,37,114,0
+5176911,Jacksonville State,0,44,173,0
 5180148,Jacksonville State,0,0,0,3
 5192753,Jacksonville State,0,0,0,1
 5200104,Jacksonville State,0,0,0,1
 5216500,Jacksonville State,0,0,0,1
 5219036,Jacksonville State,0,56,0,0
-5226550,Jacksonville State,0,68,184,1
-5226551,Jacksonville State,0,55,302,0
+5226550,Jacksonville State,0,73,209,1
+5226551,Jacksonville State,0,55,306,0
 5226555,Jacksonville State,0,0,0,1
 5226568,Jacksonville State,0,0,0,3
 5257214,Jacksonville State,0,78,182,0
 5258012,Jacksonville State,0,0,0,5
-5265478,Jacksonville State,0,507,0,0
+5265478,Jacksonville State,0,571,0,0
 5265483,Jacksonville State,0,0,0,1
 5265499,Jacksonville State,0,94,8,0
 5270806,Jacksonville State,0,0,0,1
-5272710,Jacksonville State,0,0,0,3
+5272710,Jacksonville State,0,0,0,4
 5294241,Jacksonville State,0,19,37,0
-5303415,Jacksonville State,0,0,0,6
+5303415,Jacksonville State,0,0,0,7
+5327020,Jacksonville State,0,20,0,0
 5327503,Jacksonville State,0,0,0,2
 5327515,Jacksonville State,0,0,0,1
 5327519,Jacksonville State,0,0,0,1
@@ -3464,41 +3466,41 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5402247,Lehigh,0,27,153,0
 4602923,Liberty,101,0,13,0
 4683645,Liberty,0,0,0,3
-4702826,Liberty,0,139,0,0
+4702826,Liberty,0,142,0,0
 4808746,Liberty,0,0,0,1
-4812377,Liberty,0,0,0,4
+4812377,Liberty,0,0,0,5
 4816091,Liberty,0,0,0,4
 4816111,Liberty,0,0,0,2
-4832918,Liberty,6,0,28,0
+4832918,Liberty,6,0,35,0
 4837159,Liberty,0,0,0,3
 4838682,Liberty,0,0,0,6
 4869971,Liberty,0,0,0,3
 4871014,Liberty,0,0,0,2
-4880964,Liberty,0,30,305,0
+4880964,Liberty,0,30,318,0
 4896491,Liberty,0,0,0,2
 4906884,Liberty,0,0,0,2
 4918432,Liberty,0,0,0,1
 4923298,Liberty,0,16,352,0
 5076101,Liberty,0,0,0,6
-5079364,Liberty,0,9,891,0
+5079364,Liberty,0,9,993,0
 5081710,Liberty,0,1,36,0
-5088336,Liberty,0,794,0,0
+5088336,Liberty,0,797,0,0
 5091845,Liberty,0,123,0,0
-5117836,Liberty,0,475,0,0
-5138131,Liberty,2370,0,390,0
+5117836,Liberty,0,505,0,0
+5138131,Liberty,2482,0,430,0
 5147185,Liberty,0,0,0,2
 5147366,Liberty,0,0,0,5
 5148316,Liberty,0,0,0,1
 5148600,Liberty,0,0,0,1
 5150313,Liberty,0,0,54,0
 5161905,Liberty,0,0,0,1
-5162399,Liberty,0,372,41,0
+5162399,Liberty,0,431,46,0
 5162413,Liberty,0,0,0,3
 5200107,Liberty,0,0,0,3
 5215242,Liberty,0,98,8,0
 5216574,Liberty,0,0,0,1
-5224354,Liberty,0,215,0,0
-5296294,Liberty,0,186,381,0
+5224354,Liberty,0,223,0,0
+5296294,Liberty,0,195,381,0
 5296296,Liberty,0,0,0,4
 5303437,Liberty,0,0,0,2
 5382935,Liberty,0,0,0,1
@@ -3594,34 +3596,34 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5327540,Louisiana,0,0,0,2
 4431484,Louisiana Tech,0,105,0,0
 4611385,Louisiana Tech,0,0,0,6
-4685517,Louisiana Tech,0,298,52,0
+4685517,Louisiana Tech,0,322,52,0
 4870720,Louisiana Tech,0,0,0,3
 4884299,Louisiana Tech,0,0,0,3
-4919037,Louisiana Tech,2,0,88,0
+4919037,Louisiana Tech,2,0,89,0
 5083640,Louisiana Tech,0,0,0,1
-5121453,Louisiana Tech,0,722,1,0
+5121453,Louisiana Tech,0,741,1,0
 5147150,Louisiana Tech,0,0,0,2
-5150998,Louisiana Tech,1848,2,201,0
+5150998,Louisiana Tech,2041,4,227,0
 5159128,Louisiana Tech,0,0,0,1
 5197102,Louisiana Tech,0,0,0,11
-5218381,Louisiana Tech,0,616,85,0
-5222250,Louisiana Tech,0,0,0,2
-5224217,Louisiana Tech,137,474,68,0
+5218381,Louisiana Tech,0,682,85,0
+5222250,Louisiana Tech,0,0,0,3
+5224217,Louisiana Tech,137,514,68,0
 5230113,Louisiana Tech,0,0,0,1
 5231369,Louisiana Tech,0,0,0,1
-5265463,Louisiana Tech,0,20,-6,0
-5296374,Louisiana Tech,0,36,337,0
+5265463,Louisiana Tech,0,22,-6,0
+5296374,Louisiana Tech,0,62,348,0
 5296375,Louisiana Tech,0,0,0,3
-5296376,Louisiana Tech,587,37,224,0
+5296376,Louisiana Tech,606,40,244,0
 5296377,Louisiana Tech,0,0,0,3
 5296381,Louisiana Tech,0,0,0,7
-5296386,Louisiana Tech,19,112,209,0
+5296386,Louisiana Tech,19,130,215,0
 5296404,Louisiana Tech,0,0,0,3
 5299909,Louisiana Tech,0,0,0,2
 5382987,Louisiana Tech,0,6,44,0
-5382988,Louisiana Tech,0,0,0,10
-5382990,Louisiana Tech,0,0,0,5
-5382992,Louisiana Tech,0,168,150,0
+5382988,Louisiana Tech,0,0,0,11
+5382990,Louisiana Tech,0,0,0,6
+5382992,Louisiana Tech,0,180,173,0
 4683149,Louisville,0,0,0,6
 4685387,Louisville,0,0,0,8
 4685560,Louisville,0,364,0,0
@@ -4687,25 +4689,27 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5440673,New Haven,0,0,0,1
 5440675,New Haven,0,0,0,1
 4430827,New Mexico,0,112,0,0
-4612991,New Mexico,0,0,0,5
+4612991,New Mexico,0,0,0,6
 4807124,New Mexico,0,0,0,6
-5083172,New Mexico,0,0,0,5
-5083183,New Mexico,0,0,0,3
+5083172,New Mexico,0,0,0,6
+5083183,New Mexico,0,0,-2,4
 5083308,New Mexico,0,0,0,6
-5084027,New Mexico,0,65,0,0
+5084027,New Mexico,0,157,0,0
+5088352,New Mexico,0,0,0,1
 5095820,New Mexico,0,0,0,1
-5096990,New Mexico,0,0,0,3
-5122887,New Mexico,688,0,19,0
-5146726,New Mexico,0,152,746,0
+5096990,New Mexico,0,0,0,4
+5122887,New Mexico,927,8,30,0
+5146726,New Mexico,3,166,793,0
 5149264,New Mexico,0,0,0,2
-5150694,New Mexico,0,53,1,0
+5150694,New Mexico,0,76,1,0
+5151022,New Mexico,0,0,0,1
 5165108,New Mexico,0,0,0,1
-5165109,New Mexico,0,18,171,0
-5166161,New Mexico,0,19,668,0
+5165109,New Mexico,0,18,174,0
+5166161,New Mexico,0,19,672,0
 5181311,New Mexico,0,104,4,0
 5209307,New Mexico,0,0,0,9
-5219572,New Mexico,0,460,0,0
-5220449,New Mexico,0,0,0,5
+5219572,New Mexico,0,511,0,0
+5220449,New Mexico,0,0,0,7
 5228804,New Mexico,0,0,76,0
 5228812,New Mexico,0,0,0,6
 5229948,New Mexico,0,0,0,4
@@ -4713,7 +4717,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5265515,New Mexico,0,0,0,7
 5282659,New Mexico,0,280,10,0
 5296587,New Mexico,0,71,0,0
-5326947,New Mexico,100,482,-6,0
+5326947,New Mexico,108,543,-6,0
 5388845,New Mexico,0,0,0,1
 4430706,New Mexico State,0,0,0,9
 4869443,New Mexico State,0,310,-11,0
@@ -4981,42 +4985,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5301483,North Dakota,0,0,0,10
 5301497,North Dakota,0,107,0,0
 5438812,North Dakota,0,0,0,1
-4832952,North Dakota State,0,314,0,0
+4832952,North Dakota State,0,472,0,0
 4912254,North Dakota State,0,118,0,0
-5087156,North Dakota State,2025,0,301,0
+5087156,North Dakota State,2247,0,396,0
 5087157,North Dakota State,0,0,0,1
 5087159,North Dakota State,0,0,0,2
 5087169,North Dakota State,0,24,0,0
-5087181,North Dakota State,0,0,0,5
+5087181,North Dakota State,0,0,0,6
 5087183,North Dakota State,0,0,0,8
 5150705,North Dakota State,0,0,0,1
 5154224,North Dakota State,0,76,522,0
 5157010,North Dakota State,0,0,0,4
 5157011,North Dakota State,0,13,51,0
-5157021,North Dakota State,0,0,0,2
-5157399,North Dakota State,0,9,220,0
+5157021,North Dakota State,0,1,0,3
+5157399,North Dakota State,0,9,218,0
 5219140,North Dakota State,0,20,0,0
 5225023,North Dakota State,0,0,0,1
-5228002,North Dakota State,0,846,79,0
-5228007,North Dakota State,0,0,0,5
-5228008,North Dakota State,0,0,0,6
+5228002,North Dakota State,0,856,82,0
+5228007,North Dakota State,0,0,0,6
+5228008,North Dakota State,0,0,0,7
 5228009,North Dakota State,0,0,0,1
 5228014,North Dakota State,0,0,0,1
-5228015,North Dakota State,0,327,0,0
-5228017,North Dakota State,0,0,0,5
-5228018,North Dakota State,0,0,0,9
+5228015,North Dakota State,0,341,0,0
+5228017,North Dakota State,0,0,0,6
+5228018,North Dakota State,0,0,0,10
 5228026,North Dakota State,0,72,0,0
 5228027,North Dakota State,0,50,0,0
 5297927,North Dakota State,259,0,88,0
-5297929,North Dakota State,0,194,9,0
-5297931,North Dakota State,0,17,409,0
+5297929,North Dakota State,0,217,9,0
+5297931,North Dakota State,0,21,473,0
 5297933,North Dakota State,0,0,0,1
-5297934,North Dakota State,0,0,0,2
-5297938,North Dakota State,0,0,0,10
-5297944,North Dakota State,0,0,0,7
+5297934,North Dakota State,0,0,0,3
+5297938,North Dakota State,0,0,0,11
+5297944,North Dakota State,0,0,0,9
 5297953,North Dakota State,0,0,0,1
 5307010,North Dakota State,0,0,0,2
-5310992,North Dakota State,0,24,131,0
+5310992,North Dakota State,0,31,149,0
 5388948,North Dakota State,0,0,0,3
 5388965,North Dakota State,0,0,0,1
 4603750,North Texas,0,0,0,4
@@ -6209,29 +6213,29 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4911953,San Diego State,0,0,0,3
 4912135,San Diego State,0,46,0,0
 4912252,San Diego State,0,0,0,2
-4912453,San Diego State,0,15,704,0
+4912453,San Diego State,51,18,711,0
 4916888,San Diego State,0,190,0,0
-4918108,San Diego State,11,193,31,0
+4918108,San Diego State,11,199,41,0
 4921444,San Diego State,0,0,0,3
-5082315,San Diego State,0,405,14,0
+5082315,San Diego State,0,470,27,0
 5086011,San Diego State,0,0,0,2
 5092260,San Diego State,0,0,0,1
 5121452,San Diego State,0,0,0,6
-5121567,San Diego State,0,0,0,1
-5141664,San Diego State,1062,0,48,0
+5121567,San Diego State,0,0,0,2
+5141664,San Diego State,1151,0,65,0
 5143596,San Diego State,0,89,0,0
 5150322,San Diego State,0,0,0,1
 5152190,San Diego State,0,20,0,6
 5164340,San Diego State,0,7,18,0
 5171015,San Diego State,0,0,0,3
 5175719,San Diego State,0,47,0,0
-5216639,San Diego State,0,488,3,0
+5216639,San Diego State,0,539,3,0
 5217851,San Diego State,0,0,0,2
 5220414,San Diego State,0,0,0,2
-5224059,San Diego State,0,0,0,10
+5224059,San Diego State,0,0,0,11
 5225591,San Diego State,0,0,0,2
 5245054,San Diego State,0,33,119,0
-5254150,San Diego State,0,184,778,0
+5254150,San Diego State,0,193,876,0
 5269118,San Diego State,0,0,0,2
 5298298,San Diego State,0,0,0,5
 5302266,San Diego State,0,97,0,0
@@ -7189,37 +7193,39 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5295875,Texas State,0,0,0,6
 4683630,Texas Tech,0,0,0,1
 4695195,Texas Tech,0,110,0,0
-4702828,Texas Tech,0,0,0,8
-4773919,Texas Tech,1282,6,437,0
+4702828,Texas Tech,0,0,0,10
+4773919,Texas Tech,1495,6,529,0
 4819260,Texas Tech,0,0,0,3
-4833626,Texas Tech,0,0,0,9
-4867887,Texas Tech,0,334,5,0
-4870867,Texas Tech,0,0,0,2
+4833626,Texas Tech,0,0,0,11
+4867887,Texas Tech,0,338,5,0
+4870867,Texas Tech,0,0,0,3
 4898201,Texas Tech,0,0,0,5
-4908551,Texas Tech,0,0,0,9
-4916941,Texas Tech,0,291,0,0
+4908551,Texas Tech,0,0,0,11
+4916941,Texas Tech,0,345,0,0
 4917949,Texas Tech,0,38,232,0
-4923295,Texas Tech,0,717,0,0
-4940237,Texas Tech,0,0,0,2
+4918424,Texas Tech,0,0,0,1
+4923295,Texas Tech,0,802,0,0
+4940237,Texas Tech,0,7,0,2
 5075540,Texas Tech,0,0,0,8
-5079492,Texas Tech,0,353,0,0
-5079691,Texas Tech,0,218,21,0
+5079492,Texas Tech,0,373,0,0
+5079691,Texas Tech,0,221,25,0
 5084891,Texas Tech,0,0,0,4
-5085390,Texas Tech,0,0,0,4
+5085390,Texas Tech,0,0,0,5
 5086180,Texas Tech,0,0,0,3
-5086393,Texas Tech,6,330,1152,0
-5088887,Texas Tech,0,0,0,7
-5110451,Texas Tech,0,0,0,5
+5086393,Texas Tech,6,365,1188,0
+5088887,Texas Tech,0,0,0,9
+5110451,Texas Tech,0,0,0,6
 5126468,Texas Tech,1522,0,177,0
 5147221,Texas Tech,0,0,0,3
-5193580,Texas Tech,0,115,311,0
+5147841,Texas Tech,0,0,0,1
+5193580,Texas Tech,0,115,333,0
 5195409,Texas Tech,0,48,0,0
-5209381,Texas Tech,0,60,0,0
+5209381,Texas Tech,0,65,0,0
 5217186,Texas Tech,0,71,4,0
 5219124,Texas Tech,0,0,0,2
 5227057,Texas Tech,0,32,0,0
-5280093,Texas Tech,0,0,0,3
-5295191,Texas Tech,0,0,0,2
+5280093,Texas Tech,0,0,0,4
+5295191,Texas Tech,0,0,0,3
 4683911,The Citadel,0,246,0,0
 4695602,The Citadel,528,0,416,0
 4695743,The Citadel,0,74,181,0
@@ -7861,32 +7867,32 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4597311,Utah,0,0,0,4
 4685704,Utah,0,227,0,0
 4808760,Utah,0,0,0,7
-4816097,Utah,0,0,0,4
-4869422,Utah,0,755,12,1
-4871040,Utah,29,434,0,0
+4816097,Utah,0,0,0,5
+4869422,Utah,0,974,12,1
+4871040,Utah,29,511,0,0
 4878108,Utah,0,0,0,1
-4900351,Utah,0,326,0,0
-4903471,Utah,0,0,0,6
+4900351,Utah,0,355,0,0
+4903471,Utah,0,0,0,7
 5078818,Utah,0,0,0,5
 5104280,Utah,0,0,0,2
-5105849,Utah,2695,29,696,0
+5105849,Utah,3071,29,825,0
 5114312,Utah,0,28,0,0
 5132652,Utah,0,286,0,0
 5141570,Utah,0,0,0,1
 5147164,Utah,0,0,0,7
 5148821,Utah,0,166,47,0
-5152199,Utah,0,0,0,2
+5152199,Utah,0,0,0,3
 5167189,Utah,0,0,0,6
 5167750,Utah,0,0,0,3
-5173431,Utah,0,287,725,0
+5173431,Utah,0,313,761,0
 5193707,Utah,0,0,0,5
-5203476,Utah,0,146,526,0
+5203476,Utah,0,171,528,0
 5215636,Utah,0,0,0,2
-5219991,Utah,0,0,0,10
+5219991,Utah,0,0,0,11
 5219993,Utah,0,0,0,7
 5220596,Utah,0,45,0,0
 5258445,Utah,0,0,0,1
-5294263,Utah,56,50,81,0
+5294263,Utah,56,50,83,0
 4613165,Utah State,0,268,1,0
 4694500,Utah State,0,0,0,3
 4816099,Utah State,0,150,590,0
