@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 04, 2026 04:34 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 04, 2026 07:13 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,15 +14,14 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | PHI @ ATL | PHI 114, ATL 113 | PHI 53% | PHI -115 / ATL +115<br>posted PHI -110 / ATL -108 | PHI -0.9 / PHI -1.5 (fav covers 51%) | 226.5 / 226.5 (over 49%) | 99–128 / 99–127 | 5% | PHI: Dean Wade (out); Jaylen Brown (out) (-0.7)<br>ATL: CJ McCollum (out) (+1.1) | no edge | no edge | no edge |
-| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 73% | SAS -275 / DAL +275<br>posted SAS -327 / DAL +263 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 224.5 / 224.5 (over 49%) | 102–130 / 94–123 | 4% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 72% | SAS -260 / DAL +260<br>posted SAS -327 / DAL +263 | SAS -8.1 / SAS -8.5 (fav covers 49%) | 224.6 / 224.5 (over 49%) | 102–131 / 94–123 | 5% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
 
 ## Saturday, December 5
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:30 PM | BOS @ DET | BOS 105, DET 103 | BOS 57% | BOS -130 / DET +130<br>posted BOS -148 / DET +124 | BOS -2.2 / BOS -2.5 (fav covers 50%) | 207.7 / 207.5 (over 49%) | 91–119 / 89–117 | 5% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
-| 10:00 PM | MEM @ POR | MEM 110, POR 115 | POR 65% | MEM +185 / POR -185<br>posted MEM +171 / POR -205 | POR -4.9 / POR -5.5 (fav covers 49%) | 224.6 / 224.5 (over 49%) | 95–125 / 100–129 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
+| 7:30 PM | BOS @ DET | BOS 105, DET 101 | BOS 61% | BOS -155 / DET +155<br>posted BOS -185 / DET +155 | BOS -3.7 / BOS -4.5 (fav covers 49%) | 206.7 / 206.5 (over 50%) | 92–119 / 88–115 | 6% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
+| 10:00 PM | MEM @ POR | MEM 110, POR 115 | POR 64% | MEM +180 / POR -180<br>posted MEM +171 / POR -205 | POR -5 / POR -5.5 (fav covers 50%) | 224.6 / 224.5 (over 50%) | 96–124 / 101–129 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
