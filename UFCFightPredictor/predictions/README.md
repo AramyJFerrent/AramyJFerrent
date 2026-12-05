@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Fri Dec 04, 2026 04:37 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Fri Dec 04, 2026 09:05 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -16,7 +16,7 @@ Saturday, December 05, 2026 · first bout locks Sat Dec 5, 10:00 AM ET
 
 | Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Israel Adesanya** vs. **Roman Kopylov**<br>MW, 5 rds | Adesanya 64% – 36% Kopylov | -175 / +175 | Adesanya 62% (-180 / +150) | Adesanya 57% (-130) | Adesanya 34% / 6% / 23%<br>Kopylov 24% / 3% / 10% | 33% | Adesanya by KO/TKO (34%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Adesanya +195 / +1490 / +325<br>Kopylov +325 / +2945 / +935 |
+| **Israel Adesanya** vs. **Roman Kopylov**<br>MW, 5 rds | Adesanya 63% – 37% Kopylov | -170 / +170 | Adesanya 61% (-175 / +145) | Adesanya 57% (-130) | Adesanya 33% / 6% / 23%<br>Kopylov 24% / 3% / 10% | 33% | Adesanya by KO/TKO (33%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Adesanya +200 / +1510 / +330<br>Kopylov +315 / +2880 / +915 |
 | **Ian Machado Garry** vs. **Yaroslav Amosov**<br>WW, 5 rds | Garry 55% – 45% Amosov | -125 / +125 | Garry 57% (-148 / +124) | Garry 42% (+140) | Garry 23% / 6% / 26%<br>Amosov 6% / 24% / 14% | 41% | Garry by decision (26%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Garry +335 / +1600 / +280<br>Amosov +1465 / +315 / +600 |
 | **Luke Riley** vs. **Gabriel Santos**<br>FW, 3 rds | Riley 56% – 44% Santos | -130 / +130 | Riley 53% (-122 / +102) | Riley 64% (-180) | Riley 25% / 3% / 28%<br>Santos 11% / 8% / 25% | 53% | Riley by decision (28%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Riley +305 / +2900 / +255<br>Santos +845 / +1100 / +300 |
 | **Levan Chokheli** vs. **Islam Dulatov**<br>WW, 3 rds | Chokheli 41% – 59% Dulatov | +145 / -145 | Chokheli 42% (+130 / -155) | Chokheli 47% (+110) | Chokheli 21% / 3% / 17%<br>Dulatov 27% / 6% / 26% | 43% | Dulatov by KO/TKO (27%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Chokheli +380 / +3300 / +485<br>Dulatov +270 / +1600 / +280 |
@@ -160,7 +160,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Khamzat Chimaev | 2255 | 278 | 9-1 | 2026-05-09 |
 |  | 3 | Kamaru Usman | 2181 | 241 | 16-4 | 2026-07-18 |
 |  | 4 | Nassourdine Imavov | 2173 | 278 | 9-2 | 2025-09-06 |
-|  | 5 | Brendan Allen | 2123 | 229 | 16-4 | 2026-10-10 |
+|  | 5 | Brendan Allen | 2123 | 230 | 16-4 | 2026-10-10 |
 | Light Heavyweight | 1 | Magomed Ankalaev | 2188 | 242 | 13-2-1 | 2026-07-25 |
 |  | 2 | Robert Whittaker | 2156 | 231 | 18-7 | 2026-07-11 |
 |  | 3 | Carlos Ulberg | 2126 | 274 | 10-1 | 2026-04-11 |
