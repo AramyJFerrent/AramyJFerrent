@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sat Dec 05, 2026 04:26 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Sat Dec 05, 2026 05:29 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,14 +12,14 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/05 8:00 PM | North Texas @ UTSA | North Texas 28, UTSA 31 | UTSA 62% | North Texas +165 / UTSA -165 | 27.0 – 31.6 | 13–41 / 17–46 | UTSA -5.5 / UTSA -4.5 | 62.9 / 57.8 | no edge | no edge | no edge |  |
-| Sat 12/05 8:00 PM | UCLA vs Indiana | UCLA 13, Indiana 27 | Indiana 83% | UCLA +500 / Indiana -500 | 13.3 – 26.8 | 3–24 / 13–41 | Indiana -6.3 / Indiana -14.2 | 42.2 / 39.8 | no edge | UCLA (+465): EV +8.2%, 19%, stake 0.4u | no edge | neutral site |
+| Sat 12/05 8:00 PM | North Texas @ UTSA | North Texas 28, UTSA 31 | UTSA 62% | North Texas +160 / UTSA -160 | 27.3 – 31.7 | 14–41 / 17–46 | UTSA -5.5 / UTSA -4.2 | 62.9 / 58.2 | no edge | no edge | no edge |  |
+| Sat 12/05 8:00 PM | UCLA vs Indiana | UCLA 14, Indiana 28 | Indiana 84% | UCLA +505 / Indiana -505 | 13.8 – 27.2 | 3–24 / 13–42 | Indiana -6.3 / Indiana -14.2 | 42.2 / 40.8 | no edge | UCLA (+465): EV +3.7%, 18%, stake 0.2u | no edge | neutral site |
 
 ## 2026 Week 15
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/12 3:00 PM | Navy vs Army | Navy 21, Army 24 | Army 54% | Navy +115 / Army -115 | 20.3 – 21.5 | 7–34 / 10–35 | Navy -2.1 / Army -1.5 | 57.8 / 38.5 | no edge | no edge | Over 38.5 (-110*): EV +14.4%, 60%, stake 3.0u | neutral site, * price not posted; assumed -110 |
+| Sat 12/12 3:00 PM | Navy vs Army | Navy 17, Army 20 | Army 53% | Navy +115 / Army -115 | 20.3 – 21.5 | 7–34 / 10–35 | Navy -2.1 / Army -1.5 | 57.8 / 38.5 | no edge | no edge | Over 38.5 (-110*): EV +13.1%, 59%, stake 3.0u | neutral site, * price not posted; assumed -110 |
 
 ## How the 2026 predictions have done
 
