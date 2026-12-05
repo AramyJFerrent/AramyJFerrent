@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 04, 2026 07:13 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 04, 2026 10:00 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -10,18 +10,24 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns check every side of the spread, the moneyline and the total for expected value: the profit per $1 bet at the posted price, using the final prediction's chances (the model blended with the line, simulated against the posted lines, pushes returning the stake, and anchored to the market's own chances so only what the blend moves off the line counts). The model's own spread and total are shown alongside, but the blend keeps only the share of that disagreement the model has earned in past seasons, so edges are rare. A side is an edge when its EV is 3% or more; the best such side is shown with its price, its EV, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll, with at most 3 units on one game. Where a spread or total price is not posted it is assumed to be -110 (marked \*); a moneyline is never assumed. Edges are logged with each prediction, locked at tip-off and graded below. Treat them as an experiment, not betting advice; see the backtest for how they have done on past seasons.
 
-## Friday, December 4
-
-| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 9:30 PM | SAS @ DAL | SAS 116, DAL 108 | SAS 72% | SAS -260 / DAL +260<br>posted SAS -327 / DAL +263 | SAS -8.1 / SAS -8.5 (fav covers 49%) | 224.6 / 224.5 (over 49%) | 102–131 / 94–123 | 5% | SAS: Tobias Harris (out) (+0.8)<br>DAL: Caleb Martin (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+1.2) | no edge | no edge | no edge |
-
 ## Saturday, December 5
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:30 PM | BOS @ DET | BOS 105, DET 101 | BOS 61% | BOS -155 / DET +155<br>posted BOS -185 / DET +155 | BOS -3.7 / BOS -4.5 (fav covers 49%) | 206.7 / 206.5 (over 50%) | 92–119 / 88–115 | 6% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
-| 10:00 PM | MEM @ POR | MEM 110, POR 115 | POR 64% | MEM +180 / POR -180<br>posted MEM +171 / POR -205 | POR -5 / POR -5.5 (fav covers 50%) | 224.6 / 224.5 (over 50%) | 96–124 / 101–129 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Robert Williams III (out) (-1.2) | no edge | no edge | no edge |
+| 7:30 PM | BOS @ DET | BOS 105, DET 101 | BOS 62% | BOS -165 / DET +165<br>posted BOS -185 / DET +155 | BOS -3.8 / BOS -4.5 (fav covers 50%) | 206.6 / 206.5 (over 49%) | 92–119 / 88–115 | 5% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
+| 10:00 PM | MEM @ POR | MEM 111, POR 114 | POR 60% | MEM +145 / POR -145<br>posted MEM +145 / POR -173 | POR -3.3 / POR -3.5 (fav covers 51%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–128 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Jrue Holiday (day-to-day); Robert Williams III (out) (-1.7) | no edge | no edge | no edge |
+
+## Sunday, December 6
+
+| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3:30 PM | PHX @ HOU | PHX 106, HOU 114 | HOU 74% | PHX +280 / HOU -280<br>posted PHX +300 / HOU -378 | HOU -8.4 / HOU -8.5 (fav covers 50%) | 220.4 / 220.5 (over 49%) | 92–121 / 101–128 | 4% | PHX: Dejounte Murray (out); Mark Williams (out) (+1.1) | no edge | no edge | no edge |
+| 5:00 PM | MIL @ UTA | MIL 115, UTA 116 | UTA 54% | MIL +115 / UTA -115 | UTA -1.3 | 231.4 | 100–130 / 102–131 | 6% | MIL: Myles Turner (out); Cormac Ryan (day-to-day); Kasparas Jakucionis (out) (+0.3)<br>UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (day-to-day) (-3.6) | no line yet | no line yet | no line yet |
+| 6:00 PM | ORL @ CLE | ORL 109, CLE 112 | CLE 58% | ORL +140 / CLE -140<br>posted ORL +125 / CLE -148 | CLE -2.7 / CLE -3.5 (fav covers 49%) | 221.5 / 221.5 (over 49%) | 95–124 / 98–126 | 6% | ORL: Paolo Banchero (out) (+1.6)<br>CLE: Evan Mobley (out) (-0.3) | no edge | no edge | no edge |
+| 6:00 PM | WAS @ NYK | WAS 103, NYK 114 | NYK 79% | WAS +375 / NYK -375 | NYK -10.6 | 217.1 | 89–118 / 100–128 | 4% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.0)<br>NYK: Karl-Anthony Towns (day-to-day); Andre Drummond (out) (+0.1) | no line yet | no line yet | no line yet |
+| 7:00 PM | LAC @ MIN | LAC 106, MIN 113 | MIN 71% | LAC +245 / MIN -245 | MIN -7.3 | 219.5 | 92–121 / 99–127 | 5% | LAC: Rui Hachimura (day-to-day); Darius Garland (day-to-day); Brandon Ingram (day-to-day); Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.6)<br>MIN: Anthony Edwards (out); LaMelo Ball (out); Rudy Gobert (day-to-day); Donte DiVincenzo (out); Jaylen Clark (out) (-2.5) | no line yet | no line yet | no line yet |
+| 7:00 PM | LAL @ OKC | LAL 113, OKC 111 | LAL 57% | LAL -130 / OKC +130<br>posted LAL -136 / OKC +115 | LAL -2.3 / LAL -2.5 (fav covers 51%) | 223.6 / 223.5 (over 49%) | 99–127 / 96–125 | 5% | LAL: Matisse Thybulle (day-to-day) (+0.0)<br>OKC: Ajay Mitchell (day-to-day); Chet Holmgren (out); Jalen Williams (out); Cason Wallace (out); Jaylin Williams (out) (-0.7) | no edge | no edge | no edge |
+| 9:00 PM | SAC @ DEN | SAC 109, DEN 122 | DEN 84% | SAC +520 / DEN -520 | DEN -13.5 | 231.2 | 94–124 / 108–137 | 3% | SAC: Zach LaVine (out) (-0.7)<br>DEN: Spencer Jones (out) (+0.7) | no line yet | no line yet | no line yet |
 
 ## How the 2026-27 predictions have done
 
@@ -76,7 +82,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 5 | MIN | +4.9 | +5.0 | +1.3 | +3.6 | 102.7 | -2.5 | 1631 |
 | 6 | DET | +4.3 | +4.2 | +1.3 | +3.0 | 97.3 | -0.9 | 1633 |
 | 7 | NYK | +3.3 | +3.2 | -0.1 | +3.4 | 96.0 | +0.1 | 1645 |
-| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | -1.2 | 1600 |
+| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | -1.7 | 1600 |
 | 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.3 | -0.7 | 1593 |
 | 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.6 | +0.3 | 1578 |
 | 11 | TOR | +1.7 | +1.6 | +1.3 | +0.4 | 97.0 | -3.4 | 1501 |
@@ -89,7 +95,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 18 | MEM | -0.8 | -0.8 | +0.3 | -1.1 | 98.7 | +2.1 | 1504 |
 | 19 | ATL | -1.2 | -1.3 | -2.0 | +0.8 | 105.0 | +1.1 | 1594 |
 | 20 | IND | -1.4 | -1.4 | -0.5 | -0.9 | 103.1 | +0.4 | 1389 |
-| 21 | DAL | -1.8 | -1.8 | -1.2 | -0.5 | 101.8 | +1.2 | 1483 |
+| 21 | DAL | -1.8 | -1.8 | -1.2 | -0.5 | 101.8 | +1.1 | 1483 |
 | 22 | UTA | -2.1 | -2.1 | -1.7 | -0.4 | 101.0 | -3.5 | 1357 |
 | 23 | LAC | -3.5 | -3.5 | -1.9 | -1.5 | 99.0 | +0.5 | 1429 |
 | 24 | CHI | -3.9 | -4.1 | -1.3 | -2.7 | 104.1 | +0.6 | 1434 |
