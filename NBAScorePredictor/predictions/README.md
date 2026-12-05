@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 04, 2026 11:22 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Sat Dec 05, 2026 03:45 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -22,12 +22,12 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 3:30 PM | PHX @ HOU | PHX 106, HOU 114 | HOU 74% | PHX +280 / HOU -280<br>posted PHX +300 / HOU -378 | HOU -8.4 / HOU -8.5 (fav covers 50%) | 220.4 / 220.5 (over 49%) | 92–121 / 101–128 | 4% | PHX: Dejounte Murray (out); Mark Williams (out) (+1.1) | no edge | no edge | no edge |
-| 5:00 PM | MIL @ UTA | MIL 115, UTA 116 | UTA 54% | MIL +115 / UTA -115 | UTA -1.3 | 231.4 | 100–130 / 102–131 | 6% | MIL: Myles Turner (out); Cormac Ryan (day-to-day); Kasparas Jakucionis (out) (+0.3)<br>UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (day-to-day) (-3.6) | no line yet | no line yet | no line yet |
+| 5:00 PM | MIL @ UTA | MIL 115, UTA 117 | UTA 56% | MIL +130 / UTA -130<br>posted MIL +119 / UTA -142 | UTA -2.1 / UTA -2.5 (fav covers 50%) | 232.7 / 232.5 (over 49%) | 100–130 / 103–132 | 5% | MIL: Myles Turner (out); Cormac Ryan (day-to-day); Kasparas Jakucionis (out) (+0.3)<br>UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (day-to-day) (-3.6) | no edge | no edge | no edge |
 | 6:00 PM | ORL @ CLE | ORL 109, CLE 112 | CLE 58% | ORL +140 / CLE -140<br>posted ORL +125 / CLE -148 | CLE -2.7 / CLE -3.5 (fav covers 49%) | 221.5 / 221.5 (over 49%) | 95–124 / 98–126 | 6% | ORL: Paolo Banchero (out) (+1.6)<br>CLE: Evan Mobley (out) (-0.3) | no edge | no edge | no edge |
-| 6:00 PM | WAS @ NYK | WAS 103, NYK 114 | NYK 79% | WAS +375 / NYK -375 | NYK -10.6 | 217.1 | 89–118 / 100–128 | 4% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.0)<br>NYK: Karl-Anthony Towns (day-to-day); Andre Drummond (out) (+0.1) | no line yet | no line yet | no line yet |
+| 6:00 PM | WAS @ NYK | WAS 102, NYK 114 | NYK 82% | WAS +460 / NYK -460<br>posted WAS +412 / NYK -546 | NYK -12.1 / NYK -12.5 (fav covers 47%) | 215.3 / 215.5 (over 49%) | 87–116 / 100–127 | 4% | WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.0)<br>NYK: Karl-Anthony Towns (day-to-day); Andre Drummond (out) (+0.1) | no edge | no edge | no edge |
 | 7:00 PM | LAC @ MIN | LAC 106, MIN 113 | MIN 71% | LAC +245 / MIN -245 | MIN -7.3 | 219.5 | 92–121 / 99–127 | 5% | LAC: Rui Hachimura (day-to-day); Darius Garland (day-to-day); Brandon Ingram (day-to-day); Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.6)<br>MIN: Anthony Edwards (out); LaMelo Ball (out); Rudy Gobert (day-to-day); Donte DiVincenzo (out); Jaylen Clark (out) (-2.5) | no line yet | no line yet | no line yet |
 | 7:00 PM | LAL @ OKC | LAL 113, OKC 111 | LAL 57% | LAL -130 / OKC +130<br>posted LAL -136 / OKC +115 | LAL -2.3 / LAL -2.5 (fav covers 51%) | 223.6 / 223.5 (over 49%) | 99–127 / 96–125 | 5% | LAL: Matisse Thybulle (day-to-day) (+0.0)<br>OKC: Ajay Mitchell (day-to-day); Chet Holmgren (out); Jalen Williams (out); Cason Wallace (out); Jaylin Williams (out) (-0.7) | no edge | no edge | no edge |
-| 9:00 PM | SAC @ DEN | SAC 109, DEN 122 | DEN 84% | SAC +520 / DEN -520 | DEN -13.5 | 231.2 | 94–124 / 108–137 | 3% | SAC: Zach LaVine (out) (-0.7)<br>DEN: Spencer Jones (out) (+0.7) | no line yet | no line yet | no line yet |
+| 9:00 PM | SAC @ DEN | SAC 109, DEN 122 | DEN 84% | SAC +520 / DEN -520 | DEN -13.5 | 231.1 | 94–124 / 108–137 | 3% | SAC: Zach LaVine (out) (-0.7)<br>DEN: Spencer Jones (out) (+0.7) | no line yet | no line yet | no line yet |
 
 ## How the 2026-27 predictions have done
 
@@ -76,35 +76,35 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | # | Team | Net per 100 | Net per game | Offense | Defense | Pace | Injury effect now | Elo |
 |---|---|---|---|---|---|---|---|---|
 | 1 | SAS | +7.6 | +7.6 | +3.1 | +4.5 | 100.6 | +0.8 | 1704 |
-| 2 | HOU | +7.2 | +7.0 | +5.0 | +2.2 | 97.3 | +0.0 | 1647 |
+| 2 | HOU | +7.2 | +7.0 | +4.9 | +2.2 | 97.3 | +0.0 | 1647 |
 | 3 | BOS | +6.5 | +6.3 | +1.8 | +4.7 | 97.2 | +0.0 | 1638 |
 | 4 | LAL | +5.4 | +5.4 | +3.6 | +1.8 | 99.3 | +0.0 | 1608 |
 | 5 | MIN | +4.9 | +5.0 | +1.3 | +3.6 | 102.7 | -2.5 | 1631 |
 | 6 | DET | +4.3 | +4.2 | +1.3 | +3.0 | 97.3 | -0.9 | 1633 |
 | 7 | NYK | +3.3 | +3.2 | -0.1 | +3.4 | 96.0 | +0.1 | 1645 |
-| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.8 | -1.7 | 1600 |
-| 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.3 | -0.7 | 1593 |
+| 8 | POR | +3.1 | +3.2 | +1.2 | +1.9 | 102.7 | -1.7 | 1600 |
+| 9 | OKC | +2.3 | +2.3 | -0.3 | +2.6 | 99.4 | -0.7 | 1593 |
 | 10 | MIA | +2.1 | +2.2 | +2.5 | -0.4 | 103.6 | +0.3 | 1578 |
 | 11 | TOR | +1.7 | +1.6 | +1.3 | +0.4 | 97.0 | -3.4 | 1501 |
 | 12 | PHI | +1.4 | +1.4 | +1.0 | +0.5 | 99.0 | -0.6 | 1570 |
 | 13 | DEN | +1.3 | +1.3 | +2.6 | -1.3 | 101.4 | +0.7 | 1546 |
-| 14 | ORL | +0.3 | +0.3 | -1.1 | +1.4 | 96.0 | +1.5 | 1515 |
+| 14 | ORL | +0.3 | +0.3 | -1.1 | +1.4 | 96.1 | +1.5 | 1515 |
 | 15 | GSW | -0.1 | -0.1 | -0.9 | +0.8 | 99.9 | -3.2 | 1463 |
 | 16 | PHX | -0.1 | -0.1 | +0.2 | -0.4 | 99.2 | +1.1 | 1493 |
-| 17 | CLE | -0.5 | -0.5 | +1.4 | -1.9 | 101.3 | -0.4 | 1508 |
-| 18 | MEM | -0.8 | -0.8 | +0.3 | -1.1 | 98.7 | +2.1 | 1504 |
+| 17 | CLE | -0.5 | -0.5 | +1.4 | -1.9 | 101.2 | -0.4 | 1508 |
+| 18 | MEM | -0.9 | -0.8 | +0.3 | -1.1 | 98.7 | +2.1 | 1504 |
 | 19 | ATL | -1.2 | -1.3 | -2.0 | +0.8 | 105.0 | +1.1 | 1594 |
-| 20 | IND | -1.4 | -1.4 | -0.5 | -0.9 | 103.1 | +0.4 | 1389 |
+| 20 | IND | -1.4 | -1.4 | -0.4 | -0.9 | 103.1 | +0.4 | 1389 |
 | 21 | DAL | -1.8 | -1.8 | -1.2 | -0.5 | 101.8 | +1.1 | 1483 |
-| 22 | UTA | -2.1 | -2.1 | -1.7 | -0.4 | 101.0 | -3.5 | 1357 |
-| 23 | LAC | -3.5 | -3.5 | -1.9 | -1.5 | 99.0 | +0.5 | 1429 |
+| 22 | UTA | -2.1 | -2.1 | -1.7 | -0.4 | 101.1 | -3.5 | 1357 |
+| 23 | LAC | -3.5 | -3.4 | -1.9 | -1.5 | 99.0 | +0.5 | 1429 |
 | 24 | CHI | -3.9 | -4.1 | -1.3 | -2.7 | 104.1 | +0.6 | 1434 |
-| 25 | NOP | -4.8 | -4.9 | -1.9 | -2.9 | 102.9 | -0.2 | 1369 |
-| 26 | CHA | -4.8 | -4.5 | -3.4 | -1.4 | 93.8 | -0.2 | 1441 |
+| 25 | NOP | -4.8 | -4.9 | -1.9 | -2.9 | 102.8 | -0.2 | 1369 |
+| 26 | CHA | -4.8 | -4.5 | -3.4 | -1.4 | 93.9 | -0.2 | 1441 |
 | 27 | MIL | -5.3 | -5.5 | -1.7 | -3.6 | 102.7 | +0.3 | 1346 |
-| 28 | WAS | -5.4 | -5.4 | -2.3 | -3.2 | 99.3 | +0.0 | 1325 |
+| 28 | WAS | -5.4 | -5.4 | -2.3 | -3.2 | 99.4 | +0.0 | 1325 |
 | 29 | BKN | -7.0 | -6.9 | -1.8 | -5.1 | 98.3 | +0.9 | 1315 |
-| 30 | SAC | -8.6 | -8.7 | -4.3 | -4.4 | 100.7 | -0.6 | 1292 |
+| 30 | SAC | -8.6 | -8.7 | -4.3 | -4.3 | 100.7 | -0.6 | 1292 |
 
 ## Top players
 
@@ -133,7 +133,7 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 19 | Chet Holmgren | OKC | +2.2 | +0.0 | +2.1 | 30 |
 | 20 | Damian Lillard | POR | +2.0 | +2.1 | -0.1 | 32 |
 | 21 | LaMelo Ball | MIN | +2.0 | +3.5 | -1.5 | 30 |
-| 22 | Kevin Durant | HOU | +1.9 | +3.7 | -1.7 | 34 |
+| 22 | Kevin Durant | HOU | +1.9 | +3.6 | -1.7 | 34 |
 | 23 | Herbert Jones | NOP | +1.7 | -1.4 | +3.1 | 30 |
 | 24 | Marcus Smart | HOU | +1.7 | +0.2 | +1.5 | 24 |
 | 25 | Karl-Anthony Towns | NYK | +1.7 | +2.0 | -0.3 | 33 |
