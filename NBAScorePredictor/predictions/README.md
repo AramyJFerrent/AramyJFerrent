@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 04, 2026 10:00 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 04, 2026 11:22 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -15,7 +15,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 7:30 PM | BOS @ DET | BOS 105, DET 101 | BOS 62% | BOS -165 / DET +165<br>posted BOS -185 / DET +155 | BOS -3.8 / BOS -4.5 (fav covers 50%) | 206.6 / 206.5 (over 49%) | 92–119 / 88–115 | 5% | DET: Cade Cunningham (out); Jalen Duren (out) (-0.9) | no edge | no edge | no edge |
-| 10:00 PM | MEM @ POR | MEM 111, POR 114 | POR 60% | MEM +145 / POR -145<br>posted MEM +145 / POR -173 | POR -3.3 / POR -3.5 (fav covers 51%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–128 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Jrue Holiday (day-to-day); Robert Williams III (out) (-1.7) | no edge | no edge | no edge |
+| 10:00 PM | MEM @ POR | MEM 111, POR 114 | POR 60% | MEM +145 / POR -145<br>posted MEM +136 / POR -162 | POR -3.3 / POR -3.5 (fav covers 51%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–128 | 5% | MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.2)<br>POR: Damian Lillard (out); Jrue Holiday (day-to-day); Robert Williams III (out) (-1.7) | no edge | no edge | no edge |
 
 ## Sunday, December 6
 
