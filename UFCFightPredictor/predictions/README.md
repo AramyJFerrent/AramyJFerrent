@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sat Dec 05, 2026 04:28 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Sat Dec 05, 2026 05:42 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -16,7 +16,7 @@ Saturday, December 12, 2026 · first bout locks Sat Dec 12, 5:00 PM ET
 
 | Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Charles Oliveira** vs. **Diego Lopes**<br>LW, 5 rds | Oliveira 55% – 45% Lopes | -120 / +120 | Oliveira 56% (-142 / +120) | Oliveira 42% (+135) | Oliveira 15% / 23% / 17%<br>Lopes 24% / 7% / 14% | 32% | Lopes by KO/TKO (24%) | no edge | no price yet; fair Over 2.5 +105, Under -105 | no prices yet; fair KO / Sub / Dec<br>Oliveira +570 / +345 / +480<br>Lopes +320 / +1270 / +595 |
+| **Charles Oliveira** vs. **Diego Lopes**<br>LW, 5 rds | Oliveira 53% – 47% Lopes | -115 / +115 | Oliveira 55% (-135 / +114) | Oliveira 42% (+135) | Oliveira 15% / 22% / 17%<br>Lopes 24% / 8% / 15% | 32% | Lopes by KO/TKO (24%) | no edge | no price yet; fair Over 2.5 +105, Under -105 | no prices yet; fair KO / Sub / Dec<br>Oliveira +585 / +355 / +495<br>Lopes +310 / +1230 / +580 |
 | **Alex Pereira** vs. **Sergei Pavlovich**<br>HW, 5 rds | Pereira 31% – 69% Pavlovich | +225 / -225 | Pereira 34% (+180 / -218) | Pereira 35% (+185) | Pereira 22% / 1% / 7%<br>Pavlovich 50% / 3% / 17% | 24% | Pavlovich by KO/TKO (50%) | no edge | no price yet; fair Over 1.5 -140, Under +140 | no prices yet; fair KO / Sub / Dec<br>Pereira +355 / +6615 / +1295<br>Pavlovich +100 / +3195 / +500 |
 | **Brandon Moreno** vs. **Charles Johnson**<br>FLW, 3 rds | Moreno 71% – 29% Johnson | -240 / +240 | Moreno 66% (-218 / +180) | Moreno 70% (-230) | Moreno 17% / 12% / 41%<br>Johnson 8% / 4% / 18% | 60% | Moreno by decision (41%) | no edge | no price yet; fair Over 2.5 -170, Under +170 | no prices yet; fair KO / Sub / Dec<br>Moreno +470 / +755 / +140<br>Johnson +1220 / +2555 / +455 |
 | **Damian Pinas** vs. **Chris Ewert**<br>MW, 3 rds, UFC debut: Ewert | Pinas 73% – 27% Ewert | -270 / +270 | no line yet | Pinas 73% (-270) | Pinas 57% / 2% / 13%<br>Ewert 10% / 4% / 13% | 26% | Pinas by KO/TKO (57%) | no line yet | no price yet; fair Over 1.5 +115, Under -115 | no prices yet; fair KO / Sub / Dec<br>Pinas -135 / +4610 / +645<br>Ewert +890 / +2305 / +680 |
