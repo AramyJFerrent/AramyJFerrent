@@ -8869,6 +8869,7 @@ game_id,wind,wind_source
 401856754,2.1,open-meteo archive
 401856755,7.4,open-meteo archive
 401856756,10.7,open-meteo archive
+401856757,7.7,open-meteo archive
 401856758,5.7,open-meteo archive
 401856759,8.4,open-meteo archive
 401856760,7.3,open-meteo archive
@@ -8876,6 +8877,7 @@ game_id,wind,wind_source
 401856762,9.7,open-meteo archive
 401856763,4.4,open-meteo archive
 401856764,11.2,open-meteo archive
+401856765,7.3,open-meteo archive
 401856767,4.6,open-meteo archive
 401856768,11.1,open-meteo archive
 401856769,4.0,open-meteo archive
@@ -8978,8 +8980,11 @@ game_id,wind,wind_source
 401856870,2.2,open-meteo archive
 401856871,9.4,open-meteo archive
 401856872,7.0,open-meteo archive
+401856873,0.7,open-meteo archive
+401856874,10.7,open-meteo archive
 401856875,13.3,open-meteo archive
 401856876,8.3,open-meteo archive
+401856877,11.8,open-meteo archive
 401856878,4.8,open-meteo archive
 401856879,6.0,open-meteo archive
 401856880,3.1,open-meteo archive
@@ -9096,6 +9101,7 @@ game_id,wind,wind_source
 401858311,3.2,open-meteo archive
 401858312,6.4,open-meteo archive
 401858313,8.0,open-meteo archive
+401858315,4.7,open-meteo archive
 401858316,2.2,open-meteo archive
 401858317,9.8,open-meteo archive
 401858422,7.2,open-meteo archive
@@ -9208,8 +9214,10 @@ game_id,wind,wind_source
 401858534,1.9,open-meteo archive
 401858535,2.4,open-meteo archive
 401858536,8.2,open-meteo archive
+401858538,7.2,open-meteo archive
 401858539,5.0,open-meteo archive
 401858540,10.4,open-meteo archive
+401858541,4.0,open-meteo archive
 401858542,8.9,open-meteo archive
 401858543,2.9,open-meteo archive
 401858544,7.7,open-meteo archive
@@ -9261,6 +9269,10 @@ game_id,wind,wind_source
 401860923,6.5,open-meteo archive
 401860924,2.2,open-meteo archive
 401860925,3.9,open-meteo archive
+401860926,14.4,open-meteo archive
+401860927,3.1,open-meteo archive
+401860928,1.7,open-meteo archive
+401860929,5.8,open-meteo archive
 401861962,6.5,open-meteo archive
 401861963,2.2,open-meteo archive
 401861964,3.7,open-meteo archive
