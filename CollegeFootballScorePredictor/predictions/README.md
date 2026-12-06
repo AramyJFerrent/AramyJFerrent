@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sat Dec 05, 2026 07:33 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Sat Dec 05, 2026 10:12 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -8,26 +8,19 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns judge each bet by its expected value per $1 staked at the posted price, using the final prediction: the model blended with the line, run through the score simulator, pushes included, and anchored to the market's own chances so that only what the blend moves off the line counts. The model's own spread and total (shown alongside) sit several points from the line in most games, but the blend keeps only the share of that disagreement the model has earned in past seasons, so edges are rare. The side with the higher value is shown when it reaches 3% (+3 cents per $1), as the team or side, the price, the expected value, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll with at most 3 units on one game; anything short is no edge. Where a book posts no price for a spread or total it is assumed to be -110 and marked -110*; moneylines are never assumed. In the walk-forward backtest against closing lines, edges returned spread -100.0% on 1 bets (posted prices, 2016–2019); spread -3.9% on 156 bets (assumed -110 prices, 2016–2025); moneyline +13.7% on 575 bets (posted prices, 2016–2025); total +2.6% on 367 bets (posted prices, 2016–2019); total -5.7% on 172 bets (assumed -110 prices, 2016–2025). None of these is clearly above zero, so treat these edges as an experiment, not a betting system. The live record is tracked below, graded at the price logged with the last prediction before kickoff.
 
-## 2026 Week 14
-
-| Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/05 8:00 PM | North Texas @ UTSA | North Texas 28, UTSA 31 | UTSA 61% | North Texas +160 / UTSA -160 | 27.2 – 31.4 | 13–41 / 17–46 | UTSA -5.5 / UTSA -4.0 | 62.8 / 57.8 | no edge | no edge | no edge |  |
-| Sat 12/05 8:00 PM | UCLA vs Indiana | UCLA 14, Indiana 28 | Indiana 83% | UCLA +485 / Indiana -485 | 13.9 – 27.1 | 3–24 / 13–42 | Indiana -6.3 / Indiana -14.0 | 42.2 / 40.8 | no edge | UCLA (+465): EV +5.5%, 19%, stake 0.3u | no edge | neutral site |
-
 ## 2026 Week 15
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/12 3:00 PM | Navy vs Army | Navy 17, Army 20 | Army 54% | Navy +115 / Army -115 | 20.3 – 21.5 | 7–34 / 10–35 | Navy -2.0 / Army -1.5 | 57.8 / 38.5 | no edge | no edge | Over 38.5 (-110*): EV +16.5%, 61%, stake 3.0u | neutral site, * price not posted; assumed -110 |
+| Sat 12/12 3:00 PM | Navy vs Army | Navy 21, Army 24 | Army 54% | Navy +115 / Army -115 | 20.3 – 21.5 | 7–34 / 10–35 | Navy -2.0 / Army -1.5 | 57.7 / 38.5 | no edge | no edge | Over 38.5 (-110*): EV +12.4%, 59%, stake 3.0u | neutral site, * price not posted; assumed -110 |
 
 ## How the 2026 predictions have done
 
 | Predictor | Games | Margin MAE | Total MAE | Team-score MAE | Winners | Brier | 80% range hit |
 |---|---|---|---|---|---|---|---|
-| Final prediction | 898 | 11.74 | 12.14 | 8.49 | 77.8% | 0.153 | 81.8% |
-| Model only (before blending) | 898 | 12.34 | 12.52 | 8.75 | 75.5% | – | – |
-| Betting line when predicted | 896 | 11.73 | 12.09 | 8.48 | 77.9% | – | – |
+| Final prediction | 899 | 11.74 | 12.13 | 8.49 | 77.9% | 0.153 | 81.9% |
+| Model only (before blending) | 899 | 12.33 | 12.52 | 8.74 | 75.5% | – | – |
+| Betting line when predicted | 897 | 11.73 | 12.08 | 8.48 | 77.9% | – | – |
 
 MAE is mean absolute error in points (lower is better). Brier scores the win chances (lower is better, 0.25 is a coin flip). Even the closing betting line misses the final margin of an FBS game by about 12.5 points.
 
@@ -56,6 +49,7 @@ Every edge logged before kickoff at the stake and price logged with it (backfill
 | North Dakota State @ New Mexico | 17–24 | 27–30 | 76% | no |
 | Wake Forest vs Miami | 28–31 | 34–31 | 43% | yes |
 | Toledo vs Buffalo | 27–20 | 17–16 | 71% | yes |
+| Texas vs Georgia | 17–24 | 17–34 | 71% | yes |
 
 ## FBS power ratings
 
@@ -63,16 +57,16 @@ Points per game better than an average FBS team on a neutral field, from opponen
 
 | # | Team | Conference | Net | Offense | Defense | Special teams | Results (Elo) | Elo rating |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Georgia | SEC | +29.3 | +10.0 | +12.3 | +1.1 | +5.9 | 1962 |
+| 1 | Georgia | SEC | +29.9 | +10.0 | +12.5 | +1.1 | +6.3 | 1993 |
 | 2 | Notre Dame | FBS Independents | +26.1 | +9.7 | +10.1 | +1.1 | +5.2 | 1910 |
-| 3 | Ohio State | Big Ten | +24.3 | +11.8 | +8.2 | +0.4 | +3.8 | 1806 |
+| 3 | Ohio State | Big Ten | +24.2 | +11.8 | +8.2 | +0.4 | +3.8 | 1806 |
 | 4 | Utah | Big 12 | +24.1 | +12.6 | +6.1 | +0.3 | +5.1 | 1900 |
 | 5 | Wake Forest | ACC | +23.3 | +9.1 | +9.1 | +0.9 | +4.3 | 1838 |
 | 6 | LSU | SEC | +22.9 | +7.5 | +13.1 | -0.2 | +2.5 | 1701 |
 | 7 | Miami | ACC | +22.7 | +14.8 | +3.2 | +0.1 | +4.6 | 1864 |
-| 8 | Texas | SEC | +21.5 | +2.6 | +12.8 | +1.3 | +4.8 | 1876 |
-| 9 | Indiana | Big Ten | +21.3 | +5.1 | +10.1 | +0.8 | +5.3 | 1918 |
-| 10 | Oregon | Big Ten | +20.8 | +6.9 | +9.4 | +0.8 | +3.6 | 1787 |
+| 8 | Indiana | Big Ten | +21.3 | +5.1 | +10.1 | +0.7 | +5.3 | 1918 |
+| 9 | Texas | SEC | +20.8 | +2.3 | +12.8 | +1.3 | +4.3 | 1845 |
+| 10 | Oregon | Big Ten | +20.7 | +6.9 | +9.4 | +0.8 | +3.6 | 1787 |
 | 11 | Alabama | SEC | +20.6 | +8.1 | +8.4 | +0.5 | +3.5 | 1782 |
 | 12 | Texas Tech | Big 12 | +20.2 | +3.2 | +10.9 | +2.1 | +4.0 | 1819 |
 | 13 | Tennessee | SEC | +19.6 | +1.9 | +12.0 | +1.6 | +4.0 | 1822 |
@@ -82,7 +76,7 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 17 | Louisville | ACC | +16.4 | +8.1 | +5.3 | +0.5 | +2.5 | 1702 |
 | 18 | USC | Big Ten | +16.2 | +11.2 | +1.3 | +0.2 | +3.6 | 1790 |
 | 19 | Auburn | SEC | +15.7 | +6.8 | +6.3 | +0.6 | +2.0 | 1665 |
-| 20 | UCLA | Big Ten | +14.9 | +3.3 | +9.1 | +0.8 | +1.8 | 1649 |
+| 20 | UCLA | Big Ten | +14.9 | +3.3 | +9.1 | +0.7 | +1.8 | 1649 |
 | 21 | BYU | Big 12 | +13.6 | +4.7 | +4.6 | +0.7 | +3.6 | 1785 |
 | 22 | Missouri | SEC | +13.1 | +4.8 | +5.9 | +0.3 | +2.1 | 1670 |
 | 23 | Florida | SEC | +13.0 | +5.1 | +5.6 | +0.7 | +1.6 | 1636 |
@@ -91,25 +85,25 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 26 | Nebraska | Big Ten | +12.4 | +4.4 | +6.4 | +0.4 | +1.3 | 1605 |
 | 27 | Washington | Big Ten | +11.7 | +3.7 | +4.7 | +0.2 | +3.1 | 1746 |
 | 28 | Wisconsin | Big Ten | +10.6 | +1.0 | +7.4 | +0.5 | +1.6 | 1634 |
-| 29 | Michigan | Big Ten | +9.9 | +0.8 | +8.2 | -0.0 | +1.0 | 1586 |
+| 29 | Michigan | Big Ten | +9.8 | +0.7 | +8.1 | -0.0 | +1.0 | 1586 |
 | 30 | Oklahoma State | Big 12 | +9.8 | +9.1 | -0.2 | +0.2 | +0.8 | 1570 |
-| 31 | Northwestern | Big Ten | +9.7 | +5.7 | +2.1 | +0.6 | +1.2 | 1604 |
+| 31 | Northwestern | Big Ten | +9.7 | +5.7 | +2.2 | +0.6 | +1.2 | 1604 |
 | 32 | Houston | Big 12 | +9.6 | +8.8 | -1.2 | +0.3 | +1.8 | 1648 |
 | 33 | Baylor | Big 12 | +9.6 | +1.0 | +7.0 | +0.8 | +0.8 | 1569 |
 | 34 | SMU | ACC | +8.6 | +6.1 | +1.0 | +0.2 | +1.4 | 1613 |
 | 35 | South Carolina | SEC | +8.3 | +4.0 | +3.0 | +0.5 | +0.8 | 1570 |
 | 36 | Kansas | Big 12 | +7.8 | +4.9 | +3.3 | -0.1 | -0.4 | 1478 |
 | 37 | Texas A&M | SEC | +7.7 | -0.8 | +8.0 | +0.3 | +0.2 | 1522 |
-| 38 | Iowa State | Big 12 | +7.5 | +5.3 | +0.8 | +1.0 | +0.4 | 1538 |
-| 39 | Kentucky | SEC | +7.0 | +2.5 | +2.9 | +0.6 | +1.1 | 1597 |
+| 38 | Iowa State | Big 12 | +7.5 | +5.4 | +0.8 | +0.9 | +0.4 | 1538 |
+| 39 | Kentucky | SEC | +7.0 | +2.4 | +2.9 | +0.6 | +1.1 | 1597 |
 | 40 | Colorado | Big 12 | +6.1 | +2.9 | +4.1 | -0.4 | -0.6 | 1464 |
-| 41 | Boise State | Pac-12 | +6.1 | +6.4 | -3.3 | +0.3 | +2.7 | 1717 |
+| 41 | Boise State | Pac-12 | +6.0 | +6.4 | -3.3 | +0.3 | +2.7 | 1717 |
 | 42 | Virginia | ACC | +5.9 | -0.4 | +5.0 | +0.0 | +1.2 | 1601 |
 | 43 | Clemson | ACC | +5.9 | -5.2 | +8.7 | +0.8 | +1.5 | 1626 |
 | 44 | Duke | ACC | +5.8 | +2.6 | +1.4 | +0.4 | +1.4 | 1618 |
-| 45 | Mississippi State | SEC | +5.0 | +2.0 | +3.7 | +0.2 | -0.9 | 1438 |
+| 45 | Mississippi State | SEC | +5.0 | +2.0 | +3.6 | +0.2 | -0.9 | 1438 |
 | 46 | Arizona State | Big 12 | +4.5 | +0.6 | +3.3 | +0.1 | +0.5 | 1549 |
-| 47 | Kansas State | Big 12 | +4.1 | +3.3 | +2.0 | +0.2 | -1.4 | 1398 |
+| 47 | Kansas State | Big 12 | +4.2 | +3.3 | +2.0 | +0.2 | -1.4 | 1398 |
 | 48 | Cincinnati | Big 12 | +4.1 | +8.9 | -5.0 | +0.2 | +0.0 | 1512 |
 | 49 | Illinois | Big Ten | +3.7 | +4.5 | -1.7 | +0.4 | +0.6 | 1553 |
 | 50 | North Carolina | ACC | +3.7 | +3.3 | -0.3 | +0.2 | +0.5 | 1550 |
@@ -151,33 +145,33 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 86 | Air Force | Mountain West | -4.6 | +2.4 | -7.0 | +0.1 | +0.0 | 1510 |
 | 87 | East Carolina | American Athletic | -4.6 | -7.2 | +3.9 | -1.1 | -0.3 | 1487 |
 | 88 | Miami (OH) | Mid-American | -4.7 | -3.3 | -2.2 | +0.6 | +0.3 | 1535 |
-| 89 | San Diego State | Pac-12 | -5.0 | -4.3 | +0.1 | +0.2 | -0.9 | 1439 |
+| 89 | San Diego State | Pac-12 | -5.0 | -4.3 | +0.1 | +0.1 | -0.9 | 1439 |
 | 90 | Ohio | Mid-American | -5.3 | -1.8 | -3.3 | -0.2 | +0.0 | 1510 |
 | 91 | Georgia Tech | ACC | -5.4 | +0.5 | -4.7 | -0.3 | -0.9 | 1437 |
-| 92 | Fresno State | Pac-12 | -5.6 | -1.5 | -3.2 | -0.1 | -0.7 | 1454 |
+| 92 | Fresno State | Pac-12 | -5.6 | -1.5 | -3.2 | -0.2 | -0.7 | 1454 |
 | 93 | Washington State | Pac-12 | -6.0 | -4.1 | +0.1 | -0.7 | -1.3 | 1409 |
 | 94 | Rutgers | Big Ten | -6.2 | +1.3 | -5.8 | +0.5 | -2.2 | 1341 |
 | 95 | California | ACC | -6.2 | -2.2 | -1.4 | -1.0 | -1.6 | 1388 |
 | 96 | Tulane | American Athletic | -6.6 | -4.0 | -2.1 | +0.0 | -0.6 | 1465 |
 | 97 | Delaware | Conference USA | -6.7 | +1.0 | -6.2 | +0.0 | -1.5 | 1394 |
 | 98 | Western Michigan | Mid-American | -6.9 | -3.6 | -4.3 | +0.6 | +0.5 | 1546 |
-| 99 | Louisiana | Sun Belt | -7.0 | -2.4 | -5.0 | +0.1 | +0.3 | 1536 |
-| 100 | Boston College | ACC | -7.2 | -4.0 | -2.0 | -0.5 | -0.7 | 1454 |
+| 99 | Louisiana | Sun Belt | -6.9 | -2.4 | -5.0 | +0.1 | +0.3 | 1536 |
+| 100 | Boston College | ACC | -7.3 | -4.0 | -2.0 | -0.5 | -0.7 | 1454 |
 | 101 | Utah State | Pac-12 | -8.3 | -8.1 | +1.9 | -1.1 | -1.0 | 1434 |
 | 102 | UAB | American Athletic | -9.1 | -8.3 | +0.5 | -0.2 | -1.1 | 1425 |
 | 103 | South Alabama | Sun Belt | -9.1 | +0.9 | -9.6 | +0.3 | -0.6 | 1462 |
-| 104 | Kennesaw State | Conference USA | -9.7 | -3.7 | -4.3 | -0.8 | -1.0 | 1434 |
+| 104 | Kennesaw State | Conference USA | -9.7 | -3.7 | -4.3 | -0.7 | -1.0 | 1434 |
 | 105 | Marshall | Sun Belt | -10.1 | -5.4 | -3.8 | -0.1 | -0.8 | 1444 |
-| 106 | Wyoming | Mountain West | -10.8 | -5.9 | -3.6 | -0.2 | -1.2 | 1419 |
-| 107 | Temple | American Athletic | -10.9 | +0.1 | -7.5 | -0.5 | -3.1 | 1271 |
+| 106 | Wyoming | Mountain West | -10.8 | -5.8 | -3.6 | -0.3 | -1.2 | 1419 |
+| 107 | Temple | American Athletic | -11.0 | +0.1 | -7.5 | -0.5 | -3.1 | 1271 |
 | 108 | App State | Sun Belt | -11.3 | -5.9 | -2.7 | -1.1 | -1.7 | 1378 |
-| 109 | Central Michigan | Mid-American | -11.4 | -5.4 | -4.9 | -0.0 | -1.2 | 1418 |
+| 109 | Central Michigan | Mid-American | -11.5 | -5.4 | -4.9 | -0.0 | -1.2 | 1418 |
 | 110 | Arkansas State | Sun Belt | -11.5 | -3.6 | -6.4 | +0.1 | -1.6 | 1384 |
 | 111 | Hawai'i | Mountain West | -11.8 | -5.8 | -5.0 | +1.4 | -2.4 | 1321 |
 | 112 | Georgia State | Sun Belt | -12.4 | -1.4 | -8.6 | -0.4 | -1.9 | 1359 |
-| 113 | Western Kentucky | Conference USA | -12.4 | -5.2 | -4.2 | -0.6 | -2.4 | 1321 |
+| 113 | Western Kentucky | Conference USA | -12.4 | -5.1 | -4.2 | -0.6 | -2.4 | 1321 |
 | 114 | Buffalo | Mid-American | -12.5 | -9.2 | -4.0 | +0.5 | +0.2 | 1523 |
-| 115 | Nevada | Mountain West | -12.6 | -10.5 | -0.8 | +0.8 | -2.1 | 1348 |
+| 115 | Nevada | Mountain West | -12.5 | -10.5 | -0.8 | +0.8 | -2.1 | 1348 |
 | 116 | Colorado State | Pac-12 | -13.2 | +6.1 | -15.0 | -0.6 | -3.7 | 1225 |
 | 117 | Old Dominion | Sun Belt | -13.4 | -12.5 | +3.3 | -1.8 | -2.4 | 1323 |
 | 118 | Rice | American Athletic | -13.8 | -3.2 | -6.1 | -1.0 | -3.5 | 1238 |
@@ -187,7 +181,7 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 122 | Troy | Sun Belt | -14.7 | -9.7 | -0.7 | -1.4 | -2.9 | 1283 |
 | 123 | San José State | Mountain West | -15.0 | -9.1 | -2.5 | -0.4 | -3.0 | 1274 |
 | 124 | Southern Miss | Sun Belt | -16.4 | -8.3 | -4.6 | -1.4 | -2.1 | 1350 |
-| 125 | UL Monroe | Sun Belt | -17.4 | -5.7 | -6.1 | -1.2 | -4.4 | 1165 |
+| 125 | UL Monroe | Sun Belt | -17.4 | -5.7 | -6.1 | -1.1 | -4.4 | 1165 |
 | 126 | New Mexico State | Conference USA | -17.9 | -6.8 | -5.2 | -1.7 | -4.1 | 1188 |
 | 127 | Missouri State | Conference USA | -18.3 | -5.1 | -9.0 | -1.0 | -3.2 | 1265 |
 | 128 | Bowling Green | Mid-American | -18.5 | -12.7 | -2.4 | -0.1 | -3.3 | 1250 |
@@ -200,11 +194,11 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 135 | Sam Houston | Conference USA | -21.3 | -13.4 | -1.4 | -1.1 | -5.4 | 1089 |
 | 136 | Kent State | Mid-American | -22.1 | -11.0 | -6.2 | -0.8 | -4.2 | 1186 |
 | 137 | Akron | Mid-American | -23.2 | -9.4 | -8.9 | -0.8 | -4.1 | 1189 |
-| 138 | UTEP | Mountain West | -23.9 | -11.1 | -5.9 | -1.2 | -5.8 | 1062 |
+| 138 | UTEP | Mountain West | -23.9 | -11.0 | -5.9 | -1.2 | -5.8 | 1062 |
 
 ## Current model fit
 
-- Fitted on 4515 games from seasons 2022–2026.
+- Fitted on 4516 games from seasons 2022–2026.
 - Home field on top of the ratings: 3.2 points (1.8 in conference games).
 - Extra FBS edge over FCS opponents beyond their ratings: 13.8 points.
 - Elo weight: 0.21 points of margin per point of Elo spread.
