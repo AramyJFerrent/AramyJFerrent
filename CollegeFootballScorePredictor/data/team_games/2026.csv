@@ -3099,35 +3099,41 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401934101,2026,13,regular,Northern Arizona,Long Island University,1,False,fcs,fcs,Big Sky,NEC,63,35.0000,27.0771,23.0000,15.0000,15.8069,20.0000,11.2701,1.0335,8,0,28,2.7796
 401934102,2026,13,regular,Incarnate Word,Montana,0,False,fcs,fcs,Southland,Big Sky,82,69.0000,-5.0484,24.0000,50.0000,-4.1710,19.0000,-0.8774,-13.8187,18,1,13,8.3545
 401934102,2026,13,regular,Montana,Incarnate Word,1,False,fcs,fcs,Big Sky,Southland,77,77.0000,-4.7083,25.0000,40.0000,-0.8146,37.0000,-3.8937,13.8187,19,2,0,0.0000
-401858318,2026,14,regular,Miami,Wake Forest,1,True,fbs,fbs,ACC,ACC,66,66.0000,14.7811,32.0000,33.0000,12.0896,33.0000,2.6915,-5.1877,8,1,0,0.0000
-401858318,2026,14,regular,Wake Forest,Miami,0,True,fbs,fbs,ACC,ACC,54,54.0000,20.2231,27.0000,21.0000,11.7092,33.0000,8.5139,5.1877,7,2,0,0.0000
-401869533,2026,14,regular,Texas Tech,Utah,0,True,fbs,fbs,Big 12,Big 12,68,68.0000,1.8202,20.0000,36.0000,-1.9723,32.0000,3.7925,5.5027,12,2,0,0.0000
-401869533,2026,14,regular,Utah,Texas Tech,1,True,fbs,fbs,Big 12,Big 12,81,81.0000,16.6885,33.0000,47.0000,18.8139,34.0000,-2.1255,-5.5027,14,0,0,0.0000
-401869535,2026,14,regular,Jacksonville State,Liberty,0,False,fbs,fbs,Conference USA,Conference USA,69,69.0000,12.4323,37.0000,35.0000,4.8272,34.0000,7.6051,8.4898,8,2,0,0.0000
-401869535,2026,14,regular,Liberty,Jacksonville State,1,False,fbs,fbs,Conference USA,Conference USA,47,47.0000,1.1595,22.0000,19.0000,-4.8033,28.0000,5.9629,-8.4898,7,1,0,0.0000
-401869536,2026,14,regular,Buffalo,Toledo,1,True,fbs,fbs,Mid-American,Mid-American,53,53.0000,-5.8465,16.0000,32.0000,-0.4591,21.0000,-5.3874,3.8174,13,0,0,0.0000
+401858318,2026,14,regular,Miami,Wake Forest,1,True,fbs,fbs,ACC,ACC,66,66.0000,14.7811,32.0000,33.0000,12.0896,33.0000,2.6915,-5.1476,8,1,0,0.0000
+401858318,2026,14,regular,Wake Forest,Miami,0,True,fbs,fbs,ACC,ACC,54,54.0000,20.2282,27.0000,21.0000,11.7094,33.0000,8.5188,5.1476,7,2,0,0.0000
+401869532,2026,14,regular,North Texas,UTSA,0,False,fbs,fbs,American Athletic,American Athletic,55,55.0000,6.7628,19.0000,20.0000,-0.8597,35.0000,7.6225,-0.1348,12,3,0,0.0000
+401869532,2026,14,regular,UTSA,North Texas,1,False,fbs,fbs,American Athletic,American Athletic,64,64.0000,-4.1403,23.0000,39.0000,-3.6644,25.0000,-0.4759,0.1348,12,1,0,0.0000
+401869533,2026,14,regular,Texas Tech,Utah,0,True,fbs,fbs,Big 12,Big 12,68,68.0000,1.5387,20.0000,36.0000,-2.2538,32.0000,3.7925,5.5027,12,2,0,0.0000
+401869533,2026,14,regular,Utah,Texas Tech,1,True,fbs,fbs,Big 12,Big 12,80,80.0000,14.6291,32.0000,46.0000,16.7546,34.0000,-2.1255,-5.5027,14,0,0,0.0000
+401869534,2026,14,regular,Indiana,UCLA,1,True,fbs,fbs,Big Ten,Big Ten,61,61.0000,-1.5146,26.0000,15.0000,1.6753,46.0000,-3.1898,5.4694,13,1,0,0.0000
+401869534,2026,14,regular,UCLA,Indiana,0,True,fbs,fbs,Big Ten,Big Ten,64,64.0000,-8.1796,21.0000,46.0000,-9.6670,18.0000,1.4873,-5.4694,12,0,0,0.0000
+401869535,2026,14,regular,Jacksonville State,Liberty,0,False,fbs,fbs,Conference USA,Conference USA,69,69.0000,11.9327,37.0000,35.0000,4.8272,34.0000,7.1055,8.5187,8,2,0,0.0000
+401869535,2026,14,regular,Liberty,Jacksonville State,1,False,fbs,fbs,Conference USA,Conference USA,47,47.0000,1.1595,22.0000,19.0000,-4.8033,28.0000,5.9629,-8.5187,7,1,0,0.0000
+401869536,2026,14,regular,Buffalo,Toledo,1,True,fbs,fbs,Mid-American,Mid-American,53,53.0000,-5.9192,16.0000,32.0000,-0.5317,21.0000,-5.3874,3.8174,13,0,0,0.0000
 401869536,2026,14,regular,Toledo,Buffalo,0,True,fbs,fbs,Mid-American,Mid-American,80,80.0000,-2.5373,31.0000,37.0000,1.8496,43.0000,-4.3868,-3.8174,11,1,0,0.0000
-401869542,2026,14,regular,Boise State,San Diego State,1,False,fbs,fbs,Pac-12,Pac-12,72,72.0000,4.8835,36.0000,30.0000,-0.7695,42.0000,5.6530,2.4847,10,2,0,0.0000
+401869542,2026,14,regular,Boise State,San Diego State,1,False,fbs,fbs,Pac-12,Pac-12,72,72.0000,4.8759,36.0000,30.0000,-0.7695,42.0000,5.6454,2.4847,10,2,0,0.0000
 401869542,2026,14,regular,San Diego State,Boise State,0,False,fbs,fbs,Pac-12,Pac-12,57,57.0000,-2.0434,19.0000,27.0000,-5.4247,30.0000,3.3813,-2.4847,10,1,0,0.0000
 401869545,2026,14,regular,Georgia,Texas,1,True,fbs,fbs,SEC,SEC,66,66.0000,1.6072,28.0000,26.0000,4.4223,40.0000,-2.8150,-1.6192,10,2,0,0.0000
 401869545,2026,14,regular,Texas,Georgia,0,True,fbs,fbs,SEC,SEC,64,64.0000,-8.9013,23.0000,40.0000,-12.7294,24.0000,3.8281,1.6192,12,1,0,0.0000
-401869546,2026,14,regular,Georgia Southern,Louisiana Tech,1,False,fbs,fbs,Sun Belt,Sun Belt,59,52.0000,14.0473,27.0000,36.0000,6.4958,16.0000,7.5515,2.2307,10,2,7,0.9327
-401869546,2026,14,regular,Louisiana Tech,Georgia Southern,0,False,fbs,fbs,Sun Belt,Sun Belt,63,53.0000,-4.4014,21.0000,30.0000,-4.7780,23.0000,0.3766,-2.2307,11,1,10,1.4652
+401869546,2026,14,regular,Georgia Southern,Louisiana Tech,1,False,fbs,fbs,Sun Belt,Sun Belt,59,52.0000,14.0473,27.0000,36.0000,6.4958,16.0000,7.5515,1.2740,10,2,7,0.9327
+401869546,2026,14,regular,Louisiana Tech,Georgia Southern,0,False,fbs,fbs,Sun Belt,Sun Belt,63,53.0000,-4.5848,21.0000,30.0000,-6.1874,23.0000,1.6025,-1.2740,11,1,10,1.4652
 401872642,2026,14,regular,Alabama A&M,Prairie View A&M,0,False,fcs,fcs,SWAC,SWAC,55,55.0000,8.2783,25.0000,26.0000,4.6293,29.0000,3.6489,1.8433,13,0,0,0.0000
 401872642,2026,14,regular,Prairie View A&M,Alabama A&M,1,False,fcs,fcs,SWAC,SWAC,75,75.0000,18.2378,33.0000,32.0000,3.0897,43.0000,15.1481,-1.8433,14,0,0,0.0000
-401874049,2026,14,regular,New Mexico,North Dakota State,1,False,fbs,fbs,Mountain West,Mountain West,72,72.0000,-10.8512,24.0000,46.0000,-3.7856,26.0000,-7.0655,6.0850,15,2,0,0.0000
-401874049,2026,14,regular,North Dakota State,New Mexico,0,False,fbs,fbs,Mountain West,Mountain West,69,69.0000,-1.3324,18.0000,39.0000,-10.7385,30.0000,9.4061,-6.0850,15,2,0,0.0000
+401874049,2026,14,regular,New Mexico,North Dakota State,1,False,fbs,fbs,Mountain West,Mountain West,72,72.0000,-10.8512,25.0000,46.0000,-3.7856,26.0000,-7.0655,5.8827,15,2,0,0.0000
+401874049,2026,14,regular,North Dakota State,New Mexico,0,False,fbs,fbs,Mountain West,Mountain West,68,68.0000,-6.9741,17.0000,39.0000,-16.5900,29.0000,9.6158,-5.8827,15,2,0,0.0000
+401934103,2026,14,regular,Northern Arizona,South Dakota,0,False,fcs,fcs,Big Sky,MVFC,59,59.0000,11.7327,25.0000,33.0000,7.1210,26.0000,4.6117,-7.0099,9,0,0,0.0000
+401934103,2026,14,regular,South Dakota,Northern Arizona,1,False,fcs,fcs,MVFC,Big Sky,62,62.0000,16.8584,34.0000,25.0000,5.3106,37.0000,11.5479,7.0099,10,0,0,0.0000
 401934104,2026,14,regular,Mercer,North Dakota,1,False,fcs,fcs,Southern,MVFC,65,49.0000,6.5763,26.0000,23.0000,11.3559,26.0000,-4.7795,-3.5595,12,2,16,6.7257
 401934104,2026,14,regular,North Dakota,Mercer,0,False,fcs,fcs,MVFC,Southern,68,56.0000,4.0686,19.0000,34.0000,-5.3589,22.0000,9.4275,3.5595,12,0,12,-3.1571
 401934105,2026,14,regular,Harvard,Montana State,0,False,fcs,fcs,Ivy,Big Sky,74,55.0000,-7.9396,19.0000,24.0000,-4.9923,31.0000,-2.9473,6.6101,11,2,19,-2.2956
-401934105,2026,14,regular,Montana State,Harvard,1,False,fcs,fcs,Big Sky,Ivy,67,54.0000,24.0718,28.0000,23.0000,10.5571,31.0000,13.5147,-6.6101,12,2,13,-6.2186
-401934106,2026,14,regular,Montana,Tarleton State,0,False,fcs,fcs,Big Sky,UAC,69,56.0000,8.9073,29.0000,37.0000,2.3570,19.0000,6.5503,-12.4723,10,0,13,0.9098
-401934106,2026,14,regular,Tarleton State,Montana,1,False,fcs,fcs,UAC,Big Sky,68,55.0000,10.1216,28.0000,28.0000,5.1901,27.0000,4.9315,12.4723,9,0,13,2.9394
-401934107,2026,14,regular,South Dakota State,Weber State,1,False,fcs,fcs,MVFC,Big Sky,62,54.0000,22.2117,26.0000,23.0000,4.5837,31.0000,17.6280,1.0505,13,2,8,1.5259
-401934107,2026,14,regular,Weber State,South Dakota State,0,False,fcs,fcs,Big Sky,MVFC,83,74.0000,13.7461,37.0000,50.0000,8.6027,24.0000,5.1434,-1.0505,13,2,9,-4.4652
-401934108,2026,14,regular,Austin Peay,Lamar,0,False,fcs,fcs,UAC,Southland,44,44.0000,17.3384,20.0000,23.0000,7.1293,21.0000,10.2092,7.8117,8,0,0,0.0000
-401934108,2026,14,regular,Lamar,Austin Peay,1,False,fcs,fcs,Southland,UAC,77,77.0000,26.8817,39.0000,37.0000,23.5650,40.0000,3.3167,-7.8117,10,1,0,0.0000
-401934109,2026,14,regular,Lehigh,Stephen F. Austin,0,False,fcs,fcs,Patriot,Southland,63,31.0000,-7.3575,9.0000,14.0000,-5.2760,17.0000,-2.0815,-4.4404,12,0,32,3.2518
-401934109,2026,14,regular,Stephen F. Austin,Lehigh,1,False,fcs,fcs,Southland,Patriot,68,42.0000,20.7776,27.0000,21.0000,18.1874,21.0000,2.5902,4.4404,11,1,26,-5.1620
-401934110,2026,14,regular,Tennessee Tech,Youngstown State,0,False,fcs,fcs,Southern,MVFC,61,61.0000,21.6965,37.0000,39.0000,19.5062,22.0000,2.1903,-2.6166,9,0,0,0.0000
-401934110,2026,14,regular,Youngstown State,Tennessee Tech,1,False,fcs,fcs,MVFC,Southern,56,56.0000,28.6149,38.0000,27.0000,15.2758,29.0000,13.3391,2.6166,9,1,0,0.0000
+401934105,2026,14,regular,Montana State,Harvard,1,False,fcs,fcs,Big Sky,Ivy,67,54.0000,24.0718,28.0000,23.0000,10.6382,31.0000,13.4336,-6.6101,12,2,13,-6.2186
+401934106,2026,14,regular,Montana,Tarleton State,0,False,fcs,fcs,Big Sky,UAC,70,57.0000,9.7426,29.0000,38.0000,3.1923,19.0000,6.5503,-12.4723,10,0,13,0.9098
+401934106,2026,14,regular,Tarleton State,Montana,1,False,fcs,fcs,UAC,Big Sky,68,55.0000,10.1216,28.0000,28.0000,5.1845,27.0000,4.9371,12.4723,9,0,13,2.9187
+401934107,2026,14,regular,South Dakota State,Weber State,1,False,fcs,fcs,MVFC,Big Sky,62,54.0000,22.1875,26.0000,23.0000,4.5837,31.0000,17.6038,1.0505,13,2,8,1.5259
+401934107,2026,14,regular,Weber State,South Dakota State,0,False,fcs,fcs,Big Sky,MVFC,83,74.0000,13.3629,37.0000,50.0000,7.9830,24.0000,5.3799,-1.0505,13,2,9,-4.4652
+401934108,2026,14,regular,Austin Peay,Lamar,0,False,fcs,fcs,UAC,Southland,44,44.0000,17.3394,20.0000,23.0000,7.1302,21.0000,10.2092,7.8117,8,0,0,0.0000
+401934108,2026,14,regular,Lamar,Austin Peay,1,False,fcs,fcs,Southland,UAC,77,77.0000,26.8920,39.0000,37.0000,23.5753,40.0000,3.3167,-7.8117,10,1,0,0.0000
+401934109,2026,14,regular,Lehigh,Stephen F. Austin,0,False,fcs,fcs,Patriot,Southland,62,31.0000,-7.5998,9.0000,14.0000,-6.0534,17.0000,-1.5464,-3.0362,12,0,31,7.1940
+401934109,2026,14,regular,Stephen F. Austin,Lehigh,1,False,fcs,fcs,Southland,Patriot,68,42.0000,20.7670,27.0000,21.0000,18.8772,21.0000,1.8899,3.0362,11,1,26,-5.1620
+401934110,2026,14,regular,Tennessee Tech,Youngstown State,0,False,fcs,fcs,Southern,MVFC,61,61.0000,21.6662,37.0000,39.0000,19.4747,22.0000,2.1915,-2.6166,9,0,0,0.0000
+401934110,2026,14,regular,Youngstown State,Tennessee Tech,1,False,fcs,fcs,MVFC,Southern,56,56.0000,28.5847,38.0000,27.0000,15.2456,29.0000,13.3391,2.6166,9,1,0,0.0000
