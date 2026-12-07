@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Sun Dec 06, 2026 11:16 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Mon Dec 07, 2026 04:23 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,17 +14,17 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | MIA @ IND | MIA 118, IND 119 | IND 55% | MIA +120 / IND -120<br>posted MIA -103 / IND -115 | IND -1.5 / IND -1.5 (fav covers 52%) | 237.0 / 236.5 (over 50%) | 103–133 / 105–134 | 6% | MIA: Giannis Antetokounmpo (day-to-day); Pelle Larsson (day-to-day) (-1.0)<br>IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.3) | no edge | no edge | no edge |
-| 7:30 PM | CHA @ TOR | CHA 103, TOR 108 | TOR 66% | CHA +200 / TOR -200<br>posted CHA +181 / TOR -218 | TOR -5.4 / TOR -5.5 (fav covers 51%) | 210.5 / 210.5 (over 49%) | 89–117 / 94–122 | 5% | CHA: Coby White (day-to-day); Kon Knueppel (out) (-0.3)<br>TOR: RJ Barrett (out); Kawhi Leonard (out) (-2.1) | no edge | no edge | no edge |
-| 8:00 PM | BKN @ CHI | BKN 114, CHI 117 | CHI 60% | BKN +150 / CHI -150<br>posted BKN +120 / CHI -142 | CHI -3.4 / CHI -3.5 (fav covers 51%) | 230.7 / 230.5 (over 49%) | 99–129 / 103–132 | 5% | BKN: Nolan Traore (out); Egor Demin (day-to-day); Moritz Wagner (out) (+1.2)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.5) | no edge | no edge | no edge |
-| 8:00 PM | GSW @ NOP | GSW 117, NOP 114 | GSW 58% | GSW -140 / NOP +140<br>posted GSW -148 / NOP +125 | GSW -2.7 / GSW -3.5 (fav covers 49%) | 230.5 / 230.5 (over 49%) | 102–131 / 99–129 | 5% | GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); Stephen Curry (out) (-3.3) | no edge | no edge | no edge |
+| 7:00 PM | MIA @ IND | MIA 118, IND 119 | IND 55% | MIA +120 / IND -120<br>posted MIA +101 / IND -119 | IND -1.5 / IND -1.5 (fav covers 52%) | 237.0 / 236.5 (over 50%) | 103–133 / 105–134 | 6% | MIA: Giannis Antetokounmpo (day-to-day); Pelle Larsson (day-to-day) (-1.0)<br>IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.3) | no edge | no edge | no edge |
+| 7:30 PM | CHA @ TOR | CHA 101, TOR 107 | TOR 69% | CHA +220 / TOR -220<br>posted CHA +196 / TOR -237 | TOR -6.3 / TOR -6.5 (fav covers 50%) | 208.6 / 208.5 (over 49%) | 87–115 / 94–121 | 5% | CHA: Coby White (day-to-day); Kon Knueppel (out) (-0.3)<br>TOR: RJ Barrett (out); Kawhi Leonard (out) (-2.1) | no edge | no edge | no edge |
+| 8:00 PM | BKN @ CHI | BKN 114, CHI 117 | CHI 60% | BKN +150 / CHI -150<br>posted BKN +131 / CHI -155 | CHI -3.4 / CHI -3.5 (fav covers 51%) | 230.7 / 230.5 (over 49%) | 99–129 / 103–132 | 5% | BKN: Nolan Traore (out); Egor Demin (day-to-day); Moritz Wagner (out) (+1.2)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.5) | no edge | no edge | no edge |
+| 8:00 PM | GSW @ NOP | GSW 117, NOP 114 | GSW 58% | GSW -140 / NOP +140<br>posted GSW -148 / NOP +124 | GSW -2.7 / GSW -3.5 (fav covers 49%) | 231.5 / 231.5 (over 49%) | 103–131 / 100–129 | 5% | GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); Stephen Curry (out) (-3.3) | no edge | no edge | no edge |
 
 ## Tuesday, December 8
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | BOS @ ATL | BOS 109, ATL 105 | BOS 62% | BOS -160 / ATL +160<br>posted BOS -166 / ATL +139 | BOS -3.7 / BOS -3.5 (fav covers 52%) | 214.6 / 214.5 (over 49%) | 95–123 / 91–119 | 5% | ATL: CJ McCollum (out); Luguentz Dort (day-to-day) (+1.1) | no edge | no edge | no edge |
-| 9:30 PM | SAS @ MEM | SAS 114, MEM 107 | SAS 70% | SAS -230 / MEM +230<br>posted SAS -287 / MEM +234 | SAS -7 / SAS -7.5 (fav covers 49%) | 220.5 / 220.5 (over 49%) | 100–128 / 93–121 | 4% | SAS: Tobias Harris (out) (+0.9)<br>MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.5) | no edge | no edge | no edge |
+| 7:00 PM | BOS @ ATL | BOS 110, ATL 106 | BOS 61% | BOS -160 / ATL +160<br>posted BOS -166 / ATL +139 | BOS -3.7 / BOS -3.5 (fav covers 52%) | 215.6 / 215.5 (over 49%) | 96–124 / 92–120 | 6% | ATL: CJ McCollum (out); Luguentz Dort (day-to-day) (+1.1) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ MEM | SAS 114, MEM 107 | SAS 70% | SAS -230 / MEM +230<br>posted SAS -310 / MEM +251 | SAS -7 / SAS -7.5 (fav covers 49%) | 221.5 / 221.5 (over 49%) | 100–128 / 93–122 | 5% | SAS: Tobias Harris (out) (+0.9)<br>MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.5) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
@@ -66,22 +66,22 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 
 | # | Team | Net per 100 | Net per game | Offense | Defense | Pace | Injury effect now | Elo |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SAS | +8.2 | +8.2 | +3.6 | +4.5 | 101.0 | +1.0 | 1711 |
+| 1 | SAS | +8.1 | +8.2 | +3.6 | +4.5 | 101.0 | +1.0 | 1711 |
 | 2 | BOS | +7.0 | +6.8 | +2.1 | +4.9 | 97.2 | +0.0 | 1657 |
 | 3 | HOU | +7.0 | +6.8 | +4.8 | +2.2 | 97.2 | +0.0 | 1647 |
 | 4 | LAL | +5.3 | +5.3 | +3.8 | +1.5 | 100.3 | +0.0 | 1612 |
-| 5 | DET | +4.3 | +4.2 | +1.4 | +2.9 | 97.0 | -1.5 | 1621 |
+| 5 | DET | +4.3 | +4.2 | +1.4 | +2.9 | 97.1 | -1.5 | 1621 |
 | 6 | MIN | +4.3 | +4.4 | +1.5 | +2.8 | 103.0 | -2.4 | 1634 |
 | 7 | NYK | +2.9 | +2.8 | -0.3 | +3.2 | 96.3 | -0.2 | 1624 |
-| 8 | POR | +2.9 | +2.9 | +0.9 | +2.0 | 102.2 | -1.0 | 1581 |
+| 8 | POR | +2.9 | +2.9 | +0.9 | +1.9 | 102.1 | -1.0 | 1581 |
 | 9 | OKC | +2.3 | +2.3 | -0.3 | +2.7 | 99.8 | -0.4 | 1570 |
 | 10 | MIA | +1.9 | +2.0 | +2.3 | -0.4 | 104.7 | -1.0 | 1579 |
 | 11 | PHI | +1.5 | +1.5 | +1.0 | +0.5 | 98.3 | -0.6 | 1572 |
-| 12 | TOR | +1.0 | +1.0 | +1.0 | +0.1 | 97.4 | -2.2 | 1498 |
-| 13 | DEN | +0.6 | +0.6 | +2.1 | -1.5 | 101.5 | +0.7 | 1536 |
-| 14 | ORL | +0.5 | +0.5 | -1.1 | +1.7 | 95.9 | +1.7 | 1525 |
-| 15 | CLE | -0.2 | -0.2 | +1.2 | -1.4 | 101.4 | +0.1 | 1519 |
-| 16 | MEM | -0.2 | -0.2 | +0.0 | -0.2 | 97.5 | +2.4 | 1522 |
+| 12 | TOR | +1.0 | +1.0 | +0.9 | +0.1 | 97.4 | -2.2 | 1498 |
+| 13 | DEN | +0.6 | +0.6 | +2.1 | -1.5 | 101.4 | +0.7 | 1536 |
+| 14 | ORL | +0.5 | +0.5 | -1.1 | +1.7 | 96.0 | +1.7 | 1525 |
+| 15 | CLE | -0.2 | -0.2 | +1.2 | -1.4 | 101.3 | +0.1 | 1519 |
+| 16 | MEM | -0.3 | -0.2 | +0.0 | -0.2 | 97.6 | +2.4 | 1522 |
 | 17 | GSW | -0.3 | -0.3 | -1.0 | +0.7 | 99.9 | -3.2 | 1463 |
 | 18 | PHX | -0.3 | -0.3 | +0.2 | -0.4 | 99.3 | +1.2 | 1497 |
 | 19 | DAL | -0.9 | -1.0 | -0.7 | -0.2 | 101.7 | +1.4 | 1468 |
@@ -89,9 +89,9 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 21 | ATL | -1.3 | -1.4 | -2.0 | +0.6 | 103.3 | +1.2 | 1582 |
 | 22 | UTA | -2.4 | -2.4 | -1.9 | -0.5 | 101.4 | -4.4 | 1354 |
 | 23 | LAC | -3.8 | -3.8 | -2.1 | -1.7 | 99.2 | +0.8 | 1427 |
-| 24 | CHA | -4.4 | -4.2 | -3.2 | -1.2 | 93.9 | -0.3 | 1438 |
+| 24 | CHA | -4.4 | -4.1 | -3.2 | -1.2 | 94.0 | -0.3 | 1438 |
 | 25 | CHI | -4.7 | -4.9 | -1.9 | -2.8 | 104.2 | +0.5 | 1423 |
-| 26 | NOP | -4.9 | -5.1 | -1.8 | -3.1 | 103.8 | +0.1 | 1366 |
+| 26 | NOP | -4.9 | -5.0 | -1.8 | -3.1 | 103.8 | +0.1 | 1366 |
 | 27 | MIL | -4.9 | -5.0 | -1.6 | -3.3 | 102.8 | -0.2 | 1368 |
 | 28 | WAS | -5.4 | -5.4 | -2.4 | -3.0 | 100.6 | +0.1 | 1323 |
 | 29 | BKN | -6.1 | -6.0 | -1.3 | -4.8 | 98.8 | +1.2 | 1337 |
@@ -107,8 +107,8 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 2 | Alex Caruso | OKC | +5.3 | +0.4 | +4.9 | 24 |
 | 3 | Shai Gilgeous-Alexander | OKC | +5.1 | +5.1 | -0.1 | 36 |
 | 4 | Kawhi Leonard | TOR | +4.5 | +3.6 | +0.9 | 30 |
-| 5 | Giannis Antetokounmpo | MIA | +4.4 | +4.1 | +0.3 | 33 |
-| 6 | Nikola Jokic | DEN | +4.4 | +4.1 | +0.3 | 38 |
+| 5 | Nikola Jokic | DEN | +4.4 | +4.1 | +0.3 | 38 |
+| 6 | Giannis Antetokounmpo | MIA | +4.4 | +4.1 | +0.3 | 33 |
 | 7 | Luka Doncic | LAL | +4.0 | +4.5 | -0.5 | 37 |
 | 8 | Kyrie Irving | DAL | +3.4 | +3.3 | +0.1 | 32 |
 | 9 | Dyson Daniels | ATL | +3.3 | +0.3 | +2.9 | 36 |
@@ -119,7 +119,7 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 14 | Bam Adebayo | MIA | +2.4 | +1.7 | +0.7 | 36 |
 | 15 | Fred VanVleet | HOU | +2.4 | +2.0 | +0.4 | 30 |
 | 16 | Jimmy Butler III | GSW | +2.2 | +2.1 | +0.1 | 27 |
-| 17 | Chet Holmgren | OKC | +2.1 | +0.0 | +2.2 | 30 |
+| 17 | Chet Holmgren | OKC | +2.1 | +0.0 | +2.1 | 30 |
 | 18 | Ausar Thompson | DET | +2.1 | +0.3 | +1.8 | 33 |
 | 19 | Damian Lillard | POR | +2.0 | +2.2 | -0.2 | 32 |
 | 20 | Pascal Siakam | IND | +2.0 | +1.4 | +0.5 | 32 |
@@ -132,7 +132,7 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 27 | Herbert Jones | NOP | +1.7 | -1.4 | +3.1 | 30 |
 | 28 | Zion Williamson | NOP | +1.4 | +2.4 | -1.0 | 35 |
 | 29 | De'Aaron Fox | SAS | +1.4 | +1.5 | -0.1 | 32 |
-| 30 | Austin Reaves | LAL | +1.4 | +2.6 | -1.2 | 37 |
+| 30 | Dean Wade | PHI | +1.4 | +0.6 | +0.8 | 28 |
 
 ## Current model fit
 
