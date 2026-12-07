@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Sun Dec 06, 2026 06:39 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Sun Dec 06, 2026 09:47 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -10,22 +10,21 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns check every side of the spread, the moneyline and the total for expected value: the profit per $1 bet at the posted price, using the final prediction's chances (the model blended with the line, simulated against the posted lines, pushes returning the stake, and anchored to the market's own chances so only what the blend moves off the line counts). The model's own spread and total are shown alongside, but the blend keeps only the share of that disagreement the model has earned in past seasons, so edges are rare. A side is an edge when its EV is 3% or more; the best such side is shown with its price, its EV, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll, with at most 3 units on one game. Where a spread or total price is not posted it is assumed to be -110 (marked \*); a moneyline is never assumed. Edges are logged with each prediction, locked at tip-off and graded below. Treat them as an experiment, not betting advice; see the backtest for how they have done on past seasons.
 
-## Sunday, December 6
-
-| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | LAC @ MIN | LAC 106, MIN 112 | MIN 67% | LAC +200 / MIN -200<br>posted LAC +180 / MIN -217 | MIN -5.6 / MIN -5.5 (fav covers 51%) | 217.6 / 217.5 (over 49%) | 92–121 / 98–125 | 5% | LAC: Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.8)<br>MIN: Anthony Edwards (out); Jaden McDaniels (out); LaMelo Ball (out); Donte DiVincenzo (out); Jaylen Clark (out) (-3.6) | no edge | no edge | no edge |
-| 7:00 PM | LAL @ OKC | LAL 112, OKC 113 | OKC 53% | LAL +115 / OKC -115<br>posted LAL +103 / OKC -121 | OKC -1 / OKC -1.5 (fav covers 50%) | 224.7 / 224.5 (over 49%) | 97–126 / 99–127 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Cason Wallace (out); Jaylin Williams (out) (-0.4) | no edge | no edge | no edge |
-| 9:00 PM | SAC @ DEN | SAC 108, DEN 122 | DEN 86% | SAC +600 / DEN -600<br>posted SAC +600 / DEN -880 | DEN -14.4 / DEN -14.5 (fav covers 47%) | 230.1 / 230.5 (over 49%) | 93–122 / 108–136 | 3% | SAC: Zach LaVine (out) (-0.7)<br>DEN: Spencer Jones (out) (+0.7) | no edge | no edge | no edge |
-
 ## Monday, December 7
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | MIA @ IND | MIA 118, IND 120 | IND 54% | MIA +115 / IND -115 | IND -1.4 | 237.7 | 104–133 / 105–134 | 5% | MIA: Giannis Antetokounmpo (day-to-day); Pelle Larsson (day-to-day) (-1.0)<br>IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.3) | no line yet | no line yet | no line yet |
-| 7:30 PM | CHA @ TOR | CHA 103, TOR 108 | TOR 66% | CHA +190 / TOR -190 | TOR -5.1 | 211.4 | 89–117 / 95–122 | 5% | CHA: Coby White (day-to-day); Kon Knueppel (out) (-0.3)<br>TOR: RJ Barrett (out); Kawhi Leonard (out) (-2.1) | no line yet | no line yet | no line yet |
-| 8:00 PM | BKN @ CHI | BKN 115, CHI 118 | CHI 58% | BKN +135 / CHI -135 | CHI -2.6 | 233.5 | 100–131 / 104–133 | 5% | BKN: Nolan Traore (out); Egor Demin (day-to-day); Moritz Wagner (out) (+1.2)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.5) | no line yet | no line yet | no line yet |
-| 8:00 PM | GSW @ NOP | GSW 113, NOP 114 | NOP 53% | GSW +110 / NOP -110 | NOP -0.9 | 227.0 | 99–128 / 100–128 | 6% | GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); Stephen Curry (out) (-3.3) | no line yet | no line yet | no line yet |
+| 7:00 PM | MIA @ IND | MIA 118, IND 119 | IND 55% | MIA +120 / IND -120<br>posted MIA -103 / IND -114 | IND -1.5 / IND -1.5 (fav covers 52%) | 237.0 / 236.5 (over 50%) | 103–133 / 105–134 | 6% | MIA: Giannis Antetokounmpo (day-to-day); Pelle Larsson (day-to-day) (-1.0)<br>IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.3) | no edge | no edge | no edge |
+| 7:30 PM | CHA @ TOR | CHA 102, TOR 108 | TOR 69% | CHA +220 / TOR -220<br>posted CHA +179 / TOR -215 | TOR -6.3 / TOR -6.5 (fav covers 51%) | 210.5 / 210.5 (over 48%) | 88–116 / 95–122 | 5% | CHA: Coby White (day-to-day); Kon Knueppel (out) (-0.3)<br>TOR: RJ Barrett (out); Kawhi Leonard (out) (-2.1) | no edge | no edge | no edge |
+| 8:00 PM | BKN @ CHI | BKN 115, CHI 118 | CHI 60% | BKN +150 / CHI -150<br>posted BKN +122 / CHI -145 | CHI -3.4 / CHI -3.5 (fav covers 51%) | 232.7 / 232.5 (over 49%) | 100–130 / 104–133 | 5% | BKN: Nolan Traore (out); Egor Demin (day-to-day); Moritz Wagner (out) (+1.2)<br>CHI: Norman Powell (out); Caleb Wilson (out) (+0.5) | no edge | no edge | no edge |
+| 8:00 PM | GSW @ NOP | GSW 116, NOP 113 | GSW 58% | GSW -140 / NOP +140<br>posted GSW -150 / NOP +127 | GSW -2.7 / GSW -3.5 (fav covers 49%) | 228.6 / 228.5 (over 49%) | 101–130 / 98–128 | 5% | GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); Stephen Curry (out) (-3.3) | no edge | no edge | no edge |
+
+## Tuesday, December 8
+
+| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7:00 PM | BOS @ ATL | BOS 109, ATL 105 | BOS 62% | BOS -160 / ATL +160<br>posted BOS -166 / ATL +139 | BOS -3.7 / BOS -3.5 (fav covers 52%) | 214.6 / 214.5 (over 49%) | 95–123 / 91–119 | 5% | ATL: CJ McCollum (out); Luguentz Dort (day-to-day) (+1.1) | no edge | no edge | no edge |
+| 9:30 PM | SAS @ MEM | SAS 114, MEM 107 | SAS 70% | SAS -230 / MEM +230<br>posted SAS -287 / MEM +234 | SAS -7 / SAS -7.5 (fav covers 49%) | 220.5 / 220.5 (over 49%) | 100–128 / 93–121 | 4% | SAS: Tobias Harris (out) (+0.9)<br>MEM: Cameron Boozer (out); Jerami Grant (out); Scotty Pippen Jr. (out) (+2.5) | no edge | no edge | no edge |
 
 ## How the 2026-27 predictions have done
 
