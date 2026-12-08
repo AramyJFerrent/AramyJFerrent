@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Tue Dec 08, 2026 12:48 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Tue Dec 08, 2026 02:14 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,7 +14,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | BOS @ ATL | BOS 111, ATL 106 | BOS 66% | BOS -190 / ATL +190<br>posted BOS -205 / ATL +171 | BOS -5.4 / BOS -5.5 (fav covers 50%) | 216.8 / 216.5 (over 50%) | 97–125 / 92–120 | 5% | ATL: CJ McCollum (out); Luguentz Dort (out) (+1.2) | no edge | no edge | no edge |
+| 7:00 PM | BOS @ ATL | BOS 111, ATL 106 | BOS 66% | BOS -190 / ATL +190<br>posted BOS -197 / ATL +165 | BOS -5.4 / BOS -5.5 (fav covers 50%) | 216.8 / 216.5 (over 50%) | 97–125 / 92–120 | 5% | ATL: CJ McCollum (out); Luguentz Dort (out) (+1.2) | no edge | no edge | no edge |
 | 9:30 PM | SAS @ MEM | SAS 114, MEM 106 | SAS 72% | SAS -260 / MEM +260<br>posted SAS -354 / MEM +283 | SAS -7.9 / SAS -8.5 (fav covers 48%) | 219.4 / 219.5 (over 49%) | 100–128 / 92–120 | 4% | SAS: Tobias Harris (out) (+1.0)<br>MEM: Cedric Coward (day-to-day); Cameron Boozer (out); Ty Jerome (day-to-day); Jerami Grant (out); Scotty Pippen Jr. (out) (+1.6) | no edge | no edge | no edge |
 
 ## Thursday, December 10
@@ -22,7 +22,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 7:00 PM | NYK @ CHA | NYK 107, CHA 102 | NYK 65% | NYK -190 / CHA +190 | NYK -4.9 | 208.7 | 93–120 / 88–116 | 5% | NYK: OG Anunoby (day-to-day) (-0.2)<br>CHA: Kon Knueppel (out) (-0.1) | no line yet | no line yet | no line yet |
-| 7:00 PM | CHI @ ORL | CHI 105, ORL 116 | ORL 80% | CHI +395 / ORL -395 | ORL -10.9 | 221.4 | 91–120 / 102–130 | 4% | CHI: Norman Powell (out); Josh Giddey (out); Caleb Wilson (out) (-0.8)<br>ORL: Paolo Banchero (out) (+1.9) | no line yet | no line yet | no line yet |
+| 7:00 PM | CHI @ ORL | CHI 106, ORL 116 | ORL 78% | CHI +345 / ORL -345 | ORL -9.9 | 222.4 | 92–121 / 102–130 | 4% | CHI: Norman Powell (out); Josh Giddey (day-to-day); Caleb Wilson (out) (+0.1)<br>ORL: Paolo Banchero (out) (+1.9) | no line yet | no line yet | no line yet |
 | 7:00 PM | IND @ WAS | IND 118, WAS 115 | IND 59% | IND -145 / WAS +145 | IND -3.1 | 232.3 | 104–132 / 100–129 | 5% | IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.2)<br>WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.2) | no line yet | no line yet | no line yet |
 | 7:00 PM | DET @ PHI | DET 110, PHI 109 | DET 51% | DET -105 / PHI +105 | pick'em | 217.3 | 94–123 / 95–123 | 5% | DET: Cade Cunningham (out); Jalen Duren (out); Paul Reed (day-to-day) (-1.5)<br>PHI: Dean Wade (out); Jaylen Brown (out) (-0.6) | no line yet | no line yet | no line yet |
 | 7:30 PM | NOP @ BKN | NOP 116, BKN 117 | BKN 54% | NOP +120 / BKN -120 | BKN -1.3 | 233.7 | 102–131 / 103–132 | 5% | BKN: Nolan Traore (out); Moritz Wagner (out) (+1.1) | no line yet | no line yet | no line yet |
@@ -104,7 +104,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 22 | UTA | -2.2 | -2.2 | -1.7 | -0.5 | 101.8 | -4.2 | 1371 |
 | 23 | LAC | -3.5 | -3.5 | -2.0 | -1.5 | 98.6 | +0.9 | 1425 |
 | 24 | CHA | -4.4 | -4.2 | -3.2 | -1.2 | 94.1 | -0.1 | 1438 |
-| 25 | CHI | -4.8 | -5.0 | -2.0 | -2.8 | 104.3 | -0.9 | 1423 |
+| 25 | CHI | -4.8 | -5.0 | -2.0 | -2.8 | 104.3 | +0.1 | 1423 |
 | 26 | NOP | -4.9 | -5.1 | -1.8 | -3.1 | 103.9 | +0.4 | 1366 |
 | 27 | WAS | -5.1 | -5.1 | -2.0 | -3.1 | 100.4 | +0.2 | 1338 |
 | 28 | MIL | -5.4 | -5.6 | -1.8 | -3.6 | 103.1 | -0.3 | 1351 |
