@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Tue Dec 08, 2026 02:14 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Tue Dec 08, 2026 03:12 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,7 +14,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | BOS @ ATL | BOS 111, ATL 106 | BOS 66% | BOS -190 / ATL +190<br>posted BOS -197 / ATL +165 | BOS -5.4 / BOS -5.5 (fav covers 50%) | 216.8 / 216.5 (over 50%) | 97–125 / 92–120 | 5% | ATL: CJ McCollum (out); Luguentz Dort (out) (+1.2) | no edge | no edge | no edge |
+| 7:00 PM | BOS @ ATL | BOS 111, ATL 106 | BOS 66% | BOS -190 / ATL +190<br>posted BOS -205 / ATL +171 | BOS -5.4 / BOS -5.5 (fav covers 50%) | 216.8 / 216.5 (over 50%) | 97–125 / 92–120 | 5% | ATL: CJ McCollum (out); Luguentz Dort (out) (+1.2) | no edge | no edge | no edge |
 | 9:30 PM | SAS @ MEM | SAS 114, MEM 106 | SAS 72% | SAS -260 / MEM +260<br>posted SAS -354 / MEM +283 | SAS -7.9 / SAS -8.5 (fav covers 48%) | 219.4 / 219.5 (over 49%) | 100–128 / 92–120 | 4% | SAS: Tobias Harris (out) (+1.0)<br>MEM: Cedric Coward (day-to-day); Cameron Boozer (out); Ty Jerome (day-to-day); Jerami Grant (out); Scotty Pippen Jr. (out) (+1.6) | no edge | no edge | no edge |
 
 ## Thursday, December 10
