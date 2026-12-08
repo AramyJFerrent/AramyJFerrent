@@ -1,6 +1,6 @@
 # MLB score predictions
 
-Updated Tue Dec 01, 2026 02:13 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
+Updated Mon Dec 07, 2026 10:42 PM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at first pitch and graded once the final score is in.
 
 Each game is simulated 10,000 times inning by inning from tonight's starting pitchers, lineups and bullpens, with the home team skipping the bottom of the ninth when ahead, walk-offs, and the runner on second in regular-season extra innings. The predicted score is a common final score in which the likelier winner wins. Baseball is the most luck-driven of the major sports, so read the win chance and the ranges (80% of simulated outcomes for each team) before the single score.
 
@@ -14,26 +14,26 @@ The edge columns give the expected value of a bet per $1 staked at the posted pr
 
 | Time (ET) | Game | Starting pitchers | Predicted score | Win chance | Fair moneyline | Moneyline | Expected runs | 80% range | Run line | Total: model / line | First 5 (fair) | Extra innings | Lineups | Run line edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 8:10 PM | BOS @ SEA | TBD / TBD | BOS 3, SEA 4 | SEA 53% | BOS +115 / SEA -115 | – | 4.0 – 4.1 | 1–8 / 1–8 | SEA -1.5 36% | 8.1 | SEA -125, 4.6 runs | 10% | proj. / proj. | no line yet; fair SEA -1.5 +180, BOS +1.5 -180 | no line yet | no line yet |
+| 8:10 PM | BOS @ SEA | TBD / TBD | BOS 3, SEA 4 | SEA 54% | BOS +115 / SEA -115 | – | 4.0 – 4.2 | 1–8 / 1–8 | SEA -1.5 36% | 8.1 | SEA -125, 4.6 runs | 10% | proj. / proj. | no line yet; fair SEA -1.5 +180, BOS +1.5 -180 | no line yet | no line yet |
 
 ## Thursday, March 25
 
 | Time (ET) | Game | Starting pitchers | Predicted score | Win chance | Fair moneyline | Moneyline | Expected runs | 80% range | Run line | Total: model / line | First 5 (fair) | Extra innings | Lineups | Run line edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 4:33 AM | CLE @ CHC | TBD / TBD | CLE 4, CHC 5 | CHC 54% | CLE +115 / CHC -115 | – | 4.2 – 4.5 | 1–8 / 1–9 | CHC -1.5 37% | 8.7 | CHC -120, 4.9 runs | 9% | proj. / proj. | no line yet; fair CHC -1.5 +170, CLE +1.5 -170 | no line yet | no line yet |
-| 6:33 AM | COL @ SF | TBD / TBD | COL 3, SF 4 | SF 54% | COL +115 / SF -115 | – | 4.1 – 4.3 | 1–8 / 1–8 | SF -1.5 36% | 8.4 | SF -115, 4.7 runs | 9% | proj. / proj. | no line yet; fair SF -1.5 +180, COL +1.5 -180 | no line yet | no line yet |
-| 6:33 AM | ATL @ LAD | TBD / TBD | ATL 4, LAD 5 | LAD 57% | ATL +135 / LAD -135 | – | 4.3 – 4.9 | 1–9 / 1–9 | LAD -1.5 40% | 9.2 | LAD -125, 5.3 runs | 9% | proj. / proj. | no line yet; fair LAD -1.5 +150, ATL +1.5 -150 | no line yet | no line yet |
-| 1:10 PM | CWS @ DET | TBD / TBD | CWS 4, DET 5 | DET 52% | CWS +110 / DET -110 | – | 4.4 – 4.4 | 1–9 / 1–8 | DET -1.5 35% | 8.8 | DET -110, 4.9 runs | 9% | proj. / proj. | no line yet; fair DET -1.5 +185, CWS +1.5 -185 | no line yet | no line yet |
-| 1:35 PM | TOR @ NYY | TBD / TBD | TOR 4, NYY 5 | NYY 55% | TOR +125 / NYY -125 | – | 4.3 – 4.6 | 1–8 / 1–9 | NYY -1.5 37% | 8.9 | NYY -125, 5.0 runs | 9% | proj. / proj. | no line yet; fair NYY -1.5 +170, TOR +1.5 -170 | no line yet | no line yet |
-| 2:10 PM | LAA @ MIL | TBD / TBD | LAA 3, MIL 4 | MIL 66% | LAA +190 / MIL -190 | – | 3.4 – 4.7 | 0–7 / 1–9 | MIL -1.5 46% | 8.1 | MIL -180, 4.6 runs | 9% | proj. / proj. | no line yet; fair MIL -1.5 +115, LAA +1.5 -115 | no line yet | no line yet |
-| 4:05 PM | PHI @ WSH | TBD / TBD | PHI 5, WSH 4 | PHI 53% | PHI -115 / WSH +115 | – | 4.8 – 4.2 | 1–9 / 1–8 | PHI -1.5 41% | 9.0 | PHI -105, 5.0 runs | 9% | proj. / proj. | no line yet; fair WSH +1.5 -145, PHI -1.5 +145 | no line yet | no line yet |
-| 4:10 PM | BAL @ TB | TBD / TBD | BAL 3, TB 4 | TB 55% | BAL +120 / TB -120 | – | 4.0 – 4.3 | 1–8 / 1–8 | TB -1.5 37% | 8.3 | TB -120, 4.7 runs | 9% | proj. / proj. | no line yet; fair TB -1.5 +175, BAL +1.5 -175 | no line yet | no line yet |
-| 4:10 PM | ARI @ SD | TBD / TBD | ARI 4, SD 5 | SD 54% | ARI +115 / SD -115 | – | 4.3 – 4.5 | 1–8 / 1–9 | SD -1.5 36% | 8.7 | SD -115, 5.0 runs | 9% | proj. / proj. | no line yet; fair SD -1.5 +175, ARI +1.5 -175 | no line yet | no line yet |
-| 4:10 PM | NYM @ MIA | TBD / TBD | NYM 4, MIA 3 | NYM 53% | NYM -115 / MIA +115 | – | 4.7 – 4.1 | 1–9 / 1–8 | NYM -1.5 41% | 8.7 | NYM -110, 4.8 runs | 9% | proj. / proj. | no line yet; fair MIA +1.5 -145, NYM -1.5 +145 | no line yet | no line yet |
+| 6:33 AM | ATL @ LAD | TBD / TBD | ATL 4, LAD 5 | LAD 57% | ATL +135 / LAD -135 | – | 4.3 – 4.9 | 1–8 / 1–9 | LAD -1.5 40% | 9.2 | LAD -135, 5.4 runs | 8% | proj. / proj. | no line yet; fair LAD -1.5 +145, ATL +1.5 -145 | no line yet | no line yet |
+| 1:10 PM | CWS @ DET | TBD / TBD | CWS 4, DET 5 | DET 52% | CWS +110 / DET -110 | – | 4.4 – 4.4 | 1–9 / 1–8 | DET -1.5 35% | 8.8 | DET -105, 5.0 runs | 9% | proj. / proj. | no line yet; fair DET -1.5 +190, CWS +1.5 -190 | no line yet | no line yet |
+| 1:35 PM | TOR @ NYY | TBD / TBD | TOR 4, NYY 5 | NYY 54% | TOR +120 / NYY -120 | – | 4.3 – 4.5 | 1–8 / 1–9 | NYY -1.5 37% | 8.8 | NYY -120, 5.0 runs | 8% | proj. / proj. | no line yet; fair NYY -1.5 +170, TOR +1.5 -170 | no line yet | no line yet |
+| 2:10 PM | LAA @ MIL | TBD / TBD | LAA 3, MIL 4 | MIL 66% | LAA +190 / MIL -190 | – | 3.4 – 4.8 | 0–7 / 1–9 | MIL -1.5 47% | 8.2 | MIL -175, 4.7 runs | 9% | proj. / proj. | no line yet; fair MIL -1.5 +115, LAA +1.5 -115 | no line yet | no line yet |
+| 4:05 PM | PHI @ WSH | TBD / TBD | PHI 5, WSH 4 | PHI 53% | PHI -110 / WSH +110 | – | 4.8 – 4.2 | 1–9 / 1–8 | PHI -1.5 40% | 9.0 | PHI -100, 5.0 runs | 9% | proj. / proj. | no line yet; fair WSH +1.5 -150, PHI -1.5 +150 | no line yet | no line yet |
+| 4:05 PM | COL @ SF | TBD / TBD | COL 3, SF 4 | SF 54% | COL +115 / SF -115 | – | 4.1 – 4.3 | 1–8 / 1–8 | SF -1.5 35% | 8.4 | SF -115, 4.7 runs | 9% | proj. / proj. | no line yet; fair SF -1.5 +185, COL +1.5 -185 | no line yet | no line yet |
+| 4:10 PM | BAL @ TB | TBD / TBD | BAL 3, TB 4 | TB 55% | BAL +120 / TB -120 | – | 4.0 – 4.3 | 1–8 / 1–8 | TB -1.5 37% | 8.3 | TB -120, 4.7 runs | 9% | proj. / proj. | no line yet; fair TB -1.5 +170, BAL +1.5 -170 | no line yet | no line yet |
+| 4:10 PM | ARI @ SD | TBD / TBD | ARI 4, SD 5 | SD 54% | ARI +115 / SD -115 | – | 4.3 – 4.5 | 1–8 / 1–9 | SD -1.5 36% | 8.8 | SD -115, 5.0 runs | 9% | proj. / proj. | no line yet; fair SD -1.5 +175, ARI +1.5 -175 | no line yet | no line yet |
+| 4:10 PM | NYM @ MIA | TBD / TBD | NYM 4, MIA 3 | NYM 53% | NYM -110 / MIA +110 | – | 4.7 – 4.1 | 1–9 / 1–8 | NYM -1.5 41% | 8.7 | NYM -110, 4.8 runs | 9% | proj. / proj. | no line yet; fair MIA +1.5 -145, NYM -1.5 +145 | no line yet | no line yet |
 | 4:10 PM | MIN @ KC | TBD / TBD | MIN 4, KC 5 | KC 54% | MIN +120 / KC -120 | – | 4.5 – 4.7 | 1–9 / 1–9 | KC -1.5 37% | 9.2 | KC -125, 5.2 runs | 9% | proj. / proj. | no line yet; fair KC -1.5 +170, MIN +1.5 -170 | no line yet | no line yet |
 | 4:10 PM | TEX @ HOU | TBD / TBD | TEX 4, HOU 5 | HOU 56% | TEX +130 / HOU -130 | – | 4.2 – 4.6 | 1–8 / 1–9 | HOU -1.5 39% | 8.8 | HOU -125, 5.0 runs | 9% | proj. / proj. | no line yet; fair HOU -1.5 +160, TEX +1.5 -160 | no line yet | no line yet |
 | 4:10 PM | STL @ CIN | TBD / TBD | STL 3, CIN 4 | CIN 53% | STL +110 / CIN -110 | – | 4.2 – 4.2 | 1–8 / 1–8 | CIN -1.5 35% | 8.4 | CIN -110, 4.7 runs | 9% | proj. / proj. | no line yet; fair CIN -1.5 +185, STL +1.5 -185 | no line yet | no line yet |
-| 4:12 PM | ATH @ PIT | TBD / TBD | ATH 4, PIT 5 | PIT 57% | ATH +130 / PIT -130 | – | 4.2 – 4.7 | 1–8 / 1–9 | PIT -1.5 40% | 9.0 | PIT -130, 5.0 runs | 9% | proj. / proj. | no line yet; fair PIT -1.5 +155, ATH +1.5 -155 | no line yet | no line yet |
+| 4:12 PM | ATH @ PIT | TBD / TBD | ATH 4, PIT 5 | PIT 57% | ATH +135 / PIT -135 | – | 4.2 – 4.7 | 1–8 / 1–9 | PIT -1.5 40% | 9.0 | PIT -130, 5.0 runs | 9% | proj. / proj. | no line yet; fair PIT -1.5 +150, ATH +1.5 -150 | no line yet | no line yet |
 
 ## How the 2027 predictions have done
 
