@@ -328,13 +328,13 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401909451,2027,R,2026-12-05 02:30:00+00:00,DAL,SAS,122.0,129.0,4.0,False,American Airlines Center,Dallas,TX
 401909452,2027,R,2026-12-06 00:30:00+00:00,DET,BOS,103.0,117.0,4.0,False,Little Caesars Arena,Detroit,MI
 401909453,2027,R,2026-12-06 03:00:00+00:00,POR,MEM,88.0,102.0,4.0,False,Moda Center,Portland,OR
-401937096,2027,R,2026-12-06 20:30:00+00:00,HOU,PHX,,,,False,Toyota Center (Houston),Houston,TX
-401937097,2027,R,2026-12-06 22:00:00+00:00,UTA,MIL,,,,False,Delta Center,Salt Lake City,UT
-401937098,2027,R,2026-12-06 23:00:00+00:00,CLE,ORL,,,,False,Rocket Arena,Cleveland,OH
-401937099,2027,R,2026-12-06 23:00:00+00:00,NYK,WAS,,,,False,Madison Square Garden,New York,NY
-401937100,2027,R,2026-12-07 00:00:00+00:00,MIN,LAC,,,,False,Target Center,Minneapolis,MN
-401937101,2027,R,2026-12-07 00:00:00+00:00,OKC,LAL,,,,False,Paycom Center,Oklahoma City,OK
-401937102,2027,R,2026-12-07 02:00:00+00:00,DEN,SAC,,,,False,Ball Arena,Denver,CO
+401937096,2027,R,2026-12-06 20:30:00+00:00,HOU,PHX,121.0,110.0,4.0,False,Toyota Center (Houston),Houston,TX
+401937097,2027,R,2026-12-06 22:00:00+00:00,UTA,MIL,136.0,109.0,4.0,False,Delta Center,Salt Lake City,UT
+401937098,2027,R,2026-12-06 23:00:00+00:00,CLE,ORL,105.0,118.0,4.0,False,Rocket Arena,Cleveland,OH
+401937099,2027,R,2026-12-06 23:00:00+00:00,NYK,WAS,112.0,115.0,4.0,False,Madison Square Garden,New York,NY
+401937100,2027,R,2026-12-07 00:00:00+00:00,MIN,LAC,105.0,104.0,4.0,False,Target Center,Minneapolis,MN
+401937101,2027,R,2026-12-07 00:00:00+00:00,OKC,LAL,113.0,117.0,4.0,False,Paycom Center,Oklahoma City,OK
+401937102,2027,R,2026-12-07 02:00:00+00:00,DEN,SAC,115.0,102.0,4.0,False,Ball Arena,Denver,CO
 401937103,2027,R,2026-12-08 00:00:00+00:00,IND,MIA,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
 401937104,2027,R,2026-12-08 00:30:00+00:00,TOR,CHA,,,,False,Scotiabank Arena,Toronto,ON
 401937105,2027,R,2026-12-08 01:00:00+00:00,CHI,BKN,,,,False,United Center,Chicago,IL
