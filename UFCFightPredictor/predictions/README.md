@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sun Dec 06, 2026 04:28 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Mon Dec 07, 2026 10:09 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -12,19 +12,21 @@ See the backtest (backtest.md) for how these edges did against the dataset's clo
 
 ## UFC 335: Oliveira vs. Lopes
 
-Saturday, December 12, 2026 · first bout locks Sat Dec 12, 4:00 PM ET
+Saturday, December 12, 2026 · first bout locks Sat Dec 12, 5:00 PM ET
 
 | Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Charles Oliveira** vs. **Diego Lopes**<br>LW, 5 rds | Oliveira 56% – 44% Lopes | -125 / +125 | Oliveira 57% (-148 / +124) | Oliveira 42% (+135) | Oliveira 15% / 23% / 17%<br>Lopes 23% / 7% / 14% | 32% | Lopes by KO/TKO (23%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Oliveira +560 / +335 / +475<br>Lopes +330 / +1300 / +610 |
+| **Charles Oliveira** vs. **Diego Lopes**<br>LW, 5 rds | Oliveira 55% – 45% Lopes | -120 / +120 | Oliveira 56% (-142 / +120) | Oliveira 42% (+135) | Oliveira 15% / 23% / 17%<br>Lopes 24% / 7% / 14% | 32% | Lopes by KO/TKO (24%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Oliveira +570 / +345 / +480<br>Lopes +320 / +1270 / +595 |
 | **Alex Pereira** vs. **Sergei Pavlovich**<br>HW, 5 rds | Pereira 31% – 69% Pavlovich | +225 / -225 | Pereira 34% (+180 / -218) | Pereira 35% (+185) | Pereira 22% / 1% / 7%<br>Pavlovich 50% / 3% / 17% | 24% | Pavlovich by KO/TKO (50%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Pereira +355 / +6615 / +1295<br>Pavlovich +100 / +3195 / +500 |
 | **Brandon Moreno** vs. **Charles Johnson**<br>FLW, 3 rds | Moreno 72% – 28% Johnson | -260 / +260 | Moreno 68% (-238 / +195) | Moreno 70% (-230) | Moreno 18% / 12% / 42%<br>Johnson 7% / 4% / 17% | 59% | Moreno by decision (42%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Moreno +460 / +735 / +135<br>Johnson +1300 / +2735 / +485 |
-| **Damian Pinas** vs. **Chris Ewert**<br>LHW, 3 rds, UFC debut: Ewert | Pinas 73% – 27% Ewert | -275 / +275 | no line yet | Pinas 73% (-275) | Pinas 63% / 2% / 9%<br>Ewert 13% / 3% / 10% | 20% | Pinas by KO/TKO (63%) | no line yet | no price yet; fair Over 1.5 +150, Under -150 | no prices yet; fair KO / Sub / Dec<br>Pinas -165 / +6520 / +975<br>Ewert +675 / +2920 / +860 |
-| **Kyler Phillips** vs. **Ethyn Ewing**<br>BW, 3 rds | Phillips 27% – 73% Ewing | +275 / -275 | Phillips 29% (+225 / -278) | Phillips 39% (+155) | Phillips 6% / 3% / 18%<br>Ewing 20% / 5% / 48% | 67% | Ewing by decision (48%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Phillips +1665 / +3385 / +445<br>Ewing +405 / +1955 / +105 |
-| **Chase Hooper** vs. **Chris Padilla**<br>LW, 3 rds | Hooper 31% – 69% Padilla | +220 / -220 | Hooper 33% (+190 / -230) | Hooper 44% (+125) | Hooper 7% / 11% / 13%<br>Padilla 29% / 11% / 28% | 42% | Padilla by KO/TKO (29%) | no edge | no price yet; fair Over 2.5 +115, Under -115 | no prices yet; fair KO / Sub / Dec<br>Hooper +1285 / +825 / +645<br>Padilla +240 / +800 / +255 |
-| **Chris Gutierrez** vs. **Cody Haddon**<br>BW, 3 rds | Gutierrez 21% – 79% Haddon | +365 / -365 | Gutierrez 26% (+270 / -340) | Gutierrez 29% (+245) | Gutierrez 5% / 1% / 15%<br>Haddon 22% / 6% / 51% | 65% | Haddon by decision (51%) | no edge | no price yet; fair Over 2.5 -215, Under +215 | no prices yet; fair KO / Sub / Dec<br>Gutierrez +1745 / +6585 / +590<br>Haddon +365 / +1495 / -105 |
-| **Quentin Pasley** vs. **Junior Tafa**<br>LHW, 3 rds, UFC debut: Pasley | Pasley 75% – 25% Tafa | -310 / +310 | Pasley 75% (-355 / +275) | Pasley 52% (-110) | Pasley 37% / 21% / 18%<br>Tafa 14% / 3% / 7% | 25% | Pasley by KO/TKO (37%) | no edge | no price yet; fair Over 1.5 +120, Under -120 | no prices yet; fair KO / Sub / Dec<br>Pasley +170 / +380 / +465<br>Tafa +590 / +3395 / +1285 |
-| **Jacqueline Cavalcanti** vs. **Michelle Montague**<br>W-BW, 3 rds | Cavalcanti 43% – 57% Montague | +135 / -135 | Cavalcanti 42% (+130 / -155) | Cavalcanti 56% (-130) | Cavalcanti 6% / 3% / 34%<br>Montague 5% / 5% / 47% | 81% | Montague by decision (47%) | no edge | no price yet; fair Over 2.5 -485, Under +485 | no prices yet; fair KO / Sub / Dec<br>Cavalcanti +1570 / +3385 / +195<br>Montague +1840 / +1910 / +115 |
+| **King Green** vs. **Jared Gordon**<br>CW, 3 rds | Green 72% – 28% Gordon | -255 / +255 | Green 68% (-245 / +200) | Green 65% (-185) | Green 27% / 12% / 32%<br>Gordon 10% / 4% / 14% | 46% | Green by decision (32%) | no edge | no price yet; fair Over 2.5 -100, Under +100 | no prices yet; fair KO / Sub / Dec<br>Green +265 / +720 / +210<br>Gordon +875 / +2425 / +610 |
+| **Damian Pinas** vs. **Chris Ewert**<br>LHW, 3 rds, UFC debut: Ewert | Pinas 89% – 11% Ewert | -780 / +780 | Pinas 85% (-800 / +550) | Pinas 73% (-275) | Pinas 76% / 2% / 11%<br>Ewert 5% / 1% / 5% | 15% | Pinas by KO/TKO (76%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Pinas -310 / +4995 / +815<br>Ewert +1720 / +7505 / +2080 |
+| **Kyler Phillips** vs. **Ethyn Ewing**<br>BW, 3 rds | Phillips 27% – 73% Ewing | +265 / -265 | Phillips 30% (+220 / -270) | Phillips 39% (+155) | Phillips 6% / 3% / 19%<br>Ewing 20% / 5% / 48% | 67% | Ewing by decision (48%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Phillips +1635 / +3315 / +435<br>Ewing +405 / +1970 / +110 |
+| **Chase Hooper** vs. **Chris Padilla**<br>LW, 3 rds | Hooper 36% – 64% Padilla | +175 / -175 | Hooper 38% (+154 / -185) | Hooper 44% (+125) | Hooper 8% / 13% / 15%<br>Padilla 27% / 10% / 26% | 42% | Padilla by KO/TKO (27%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Hooper +1110 / +695 / +555<br>Padilla +265 / +880 / +280 |
+| **Chris Gutierrez** vs. **Cody Haddon**<br>BW, 3 rds | Gutierrez 21% – 79% Haddon | +375 / -375 | Gutierrez 26% (+275 / -345) | Gutierrez 29% (+245) | Gutierrez 5% / 1% / 14%<br>Haddon 22% / 6% / 51% | 65% | Haddon by decision (51%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Gutierrez +1775 / +6685 / +595<br>Haddon +360 / +1485 / -105 |
+| **Quentin Pasley** vs. **Junior Tafa**<br>LHW, 3 rds, UFC debut: Pasley | Pasley 76% – 24% Tafa | -315 / +315 | Pasley 75% (-360 / +285) | Pasley 52% (-110) | Pasley 37% / 21% / 18%<br>Tafa 14% / 3% / 7% | 25% | Pasley by KO/TKO (37%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Pasley +170 / +375 / +460<br>Tafa +610 / +3485 / +1315 |
+| **Jacqueline Cavalcanti** vs. **Michelle Montague**<br>W-BW, 3 rds | Cavalcanti 42% – 58% Montague | +140 / -140 | Cavalcanti 41% (+136 / -162) | Cavalcanti 56% (-130) | Cavalcanti 6% / 3% / 33%<br>Montague 5% / 5% / 48% | 81% | Montague by decision (48%) | no edge | no edge | no prices yet; fair KO / Sub / Dec<br>Cavalcanti +1615 / +3490 / +200<br>Montague +1805 / +1865 / +110 |
+| **Angela Hill** vs. **Shanelle Dyer**<br>W-SW, 3 rds | Hill 21% – 79% Dyer | +380 / -380 | Hill 32% (+200 / -245) | Hill 10% (+950) | Hill 3% / 2% / 17%<br>Dyer 15% / 5% / 59% | 76% | Dyer by decision (59%) | Dyer (-245): EV +11.4%, 79%, stake 3.0u | no price yet; fair Over 2.5 -350, Under +350 | no prices yet; fair KO / Sub / Dec<br>Hill +3780 / +5790 / +500<br>Dyer +580 / +1745 / -145 |
 | **Roque Conceição** vs. **Nilson Rojas**<br>FLW, 3 rds, UFC debut: Conceição | Conceição 57% – 43% Rojas | -135 / +135 | no line yet | Conceição 57% (-135) | Conceição 20% / 14% / 23%<br>Rojas 10% / 9% / 23% | 46% | Rojas by decision (23%) | no line yet | no price yet; fair Over 2.5 -100, Under +100 | no prices yet; fair KO / Sub / Dec<br>Conceição +410 / +595 / +330<br>Rojas +860 / +995 / +330 |
 
 When it ends (either fighter):
@@ -34,12 +36,14 @@ When it ends (either fighter):
 | Oliveira vs. Lopes | 26% | 20% | 12% | 6% | 5% | 32% |
 | Pereira vs. Pavlovich | 31% | 22% | 13% | 6% | 5% | 24% |
 | Moreno vs. Johnson | 20% | 14% | 7% |  |  | 59% |
-| Pinas vs. Ewert | 49% | 22% | 9% |  |  | 20% |
+| Green vs. Gordon | 28% | 17% | 9% |  |  | 46% |
+| Pinas vs. Ewert | 54% | 22% | 9% |  |  | 15% |
 | Phillips vs. Ewing | 16% | 11% | 6% |  |  | 67% |
 | Hooper vs. Padilla | 31% | 18% | 9% |  |  | 42% |
 | Gutierrez vs. Haddon | 17% | 12% | 6% |  |  | 65% |
 | Pasley vs. Tafa | 44% | 22% | 9% |  |  | 25% |
 | Cavalcanti vs. Montague | 9% | 7% | 4% |  |  | 81% |
+| Hill vs. Dyer | 11% | 8% | 5% |  |  | 76% |
 | Conceição vs. Rojas | 28% | 17% | 9% |  |  | 46% |
 
 ## How the 2026 predictions have done
@@ -95,7 +99,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 
 | Division | # | Fighter | Rating | ± | UFC record | Last fight |
 |---|---|---|---|---|---|---|
-| Flyweight | 1 | Manel Kape | 1978 | 284 | 8-3 | 2026-06-20 |
+| Flyweight | 1 | Manel Kape | 1978 | 285 | 8-3 | 2026-06-20 |
 |  | 2 | Joshua Van | 1942 | 262 | 11-1 | 2026-09-19 |
 |  | 3 | Brandon Moreno | 1895 | 238 | 12-7-2 | 2026-09-12 |
 |  | 4 | Alexandre Pantoja | 1894 | 238 | 14-5 | 2026-09-19 |
@@ -116,10 +120,10 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 4 | Arman Tsarukyan | 2148 | 268 | 11-2 | 2026-09-19 |
 |  | 5 | Dustin Poirier | 2096 | 231 | 22-9 | 2025-07-19 |
 | Welterweight | 1 | Islam Makhachev | 2278 | 234 | 18-1 | 2026-08-15 |
-|  | 2 | Shavkat Rakhmonov | 2401 | 408 | 7-0 | 2024-12-07 |
-|  | 3 | Max Holloway | 2190 | 212 | 24-9 | 2026-07-11 |
-|  | 4 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
-|  | 5 | Michael Morales | 2245 | 323 | 7-0 | 2025-11-15 |
+|  | 2 | Max Holloway | 2190 | 212 | 24-9 | 2026-07-11 |
+|  | 3 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
+|  | 4 | Michael Morales | 2245 | 323 | 7-0 | 2025-11-15 |
+|  | 5 | Sean Brady | 2132 | 263 | 9-2 | 2026-05-09 |
 | Middleweight | 1 | Dricus Du Plessis | 2231 | 254 | 10-1 | 2026-07-18 |
 |  | 2 | Khamzat Chimaev | 2255 | 278 | 9-1 | 2026-05-09 |
 |  | 3 | Kamaru Usman | 2181 | 241 | 16-4 | 2026-07-18 |
