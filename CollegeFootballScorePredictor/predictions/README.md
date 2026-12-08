@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sun Dec 06, 2026 04:27 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Mon Dec 07, 2026 10:08 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,7 +12,25 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/12 3:00 PM | Navy vs Army | Navy 17, Army 20 | Army 53% | Navy +115 / Army -115 | 20.4 – 21.3 | 7–34 / 10–34 | Navy -2.1 / Army -1.2 | 57.8 / 38.2 | no edge | no edge | Over 38.25 (-110*): EV +13.3%, 59%, stake 3.0u | neutral site, * price not posted; assumed -110 |
+| Sat 12/12 3:00 PM | Navy vs Army | Navy 20, Army 17 | Navy 55% | Navy -120 / Army +120 | 21.2 – 19.9 | 9–34 / 7–32 | Navy -2.1 / Navy -1.2 | 57.8 / 37.5 | no edge | no edge | Over 37.5 (-110*): EV +15.7%, 61%, stake 3.0u | neutral site, * price not posted; assumed -110 |
+
+## 2026 Bowls and playoff
+
+| Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Tue 12/15 5:30 PM | Kennesaw State vs Tulsa | Kennesaw State 24, Tulsa 31 | Tulsa 68% | Kennesaw State +210 / Tulsa -210 | 23.4 – 30.6 | 10–37 / 17–45 | Tulsa -11.1 / Tulsa -6.8 | 55.4 / 53.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/15 9:00 PM | North Texas vs Buffalo | North Texas 34, Buffalo 24 | North Texas 77% | North Texas -330 / Buffalo +330 | 34.9 – 23.2 | 20–51 / 10–37 | North Texas -13.3 / North Texas -11.5 | 58.6 / 58.0 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Wed 12/16 7:30 PM | South Alabama vs Fresno State | South Alabama 24, Fresno State 31 | Fresno State 63% | South Alabama +175 / Fresno State -175 | 25.1 – 30.8 | 13–40 / 17–45 | Fresno State -3.1 / Fresno State -6.0 | 57.8 / 55.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Fri 12/18 11:00 AM | UConn @ Florida Atlantic | UConn 34, Florida Atlantic 31 | UConn 56% | UConn -125 / Florida Atlantic +125 | 34.0 – 31.8 | 20–49 / 17–46 | Florida Atlantic -4.7 / UConn -3.0 | 67.4 / 65.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) |  |
+| Fri 12/18 2:30 PM | Cincinnati vs Alabama | Cincinnati 21, Alabama 35 | Alabama 80% | Cincinnati +405 / Alabama -405 | 21.0 – 33.9 | 7–34 / 20–49 | Alabama -16.8 / Alabama -12.5 | 57.1 / 54.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Fri 12/18 8:00 PM | Indiana @ BYU | Indiana 21, BYU 24 | BYU 53% | Indiana +110 / BYU -110 | 21.4 – 22.4 | 10–35 / 10–35 | Indiana -4.5 / BYU -1.5 | 44.0 / 43.8 | no edge | no edge | no edge |  |
+| Sat 12/19 12:00 PM | Iowa @ Tennessee | Iowa 17, Tennessee 20 | Tennessee 63% | Iowa +170 / Tennessee -170 | 16.5 – 20.8 | 6–28 / 7–34 | Tennessee -6.8 / Tennessee -4.0 | 40.2 / 36.8 | no edge | no edge | no edge |  |
+| Sat 12/19 3:30 PM | Boise State @ Texas | Boise State 17, Texas 38 | Texas 92% | Boise State +1135 / Texas -1135 | 15.4 – 36.0 | 3–27 / 21–52 | Texas -19.6 / Texas -20.8 | 50.6 / 51.5 | no edge | no edge | no edge |  |
+| Sat 12/19 7:30 PM | Texas Tech @ Miami | Texas Tech 28, Miami 35 | Miami 66% | Texas Tech +195 / Miami -195 | 28.3 – 34.6 | 14–42 / 20–50 | Miami -4.4 / Miami -6.5 | 55.1 / 64.5 | no edge | no edge | no edge |  |
+| Mon 12/21 11:00 AM | App State vs Middle Tennessee | App State 27, Middle Tennessee 24 | App State 58% | App State -135 / Middle Tennessee +135 | 27.9 – 24.9 | 14–42 / 12–39 | App State -1.2 / App State -3.2 | 53.2 / 52.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Mon 12/21 2:30 PM | Western Michigan vs Texas State | Western Michigan 24, Texas State 31 | Texas State 71% | Western Michigan +240 / Texas State -240 | 24.3 – 32.9 | 10–38 / 17–48 | Texas State -7.2 / Texas State -8.8 | 62.9 / 56.0 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/22 1:30 PM | Delaware vs Miami (OH) | Delaware 24, Miami (OH) 27 | Miami (OH) 55% | Delaware +125 / Miami (OH) -125 | 26.6 – 28.9 | 13–41 / 14–44 | Miami (OH) -2.6 / Miami (OH) -2.2 | 55.1 / 55.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/22 5:00 PM | Toledo vs Georgia Southern | Toledo 24, Georgia Southern 27 | Georgia Southern 68% | Toledo +210 / Georgia Southern -210 | 22.2 – 28.9 | 10–35 / 14–44 | Toledo -0.4 / Georgia Southern -7.5 | 50.2 / 51.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 
 ## How the 2026 predictions have done
 
