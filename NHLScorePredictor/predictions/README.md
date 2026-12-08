@@ -1,6 +1,6 @@
 # NHL score predictions
 
-Updated Mon Dec 07, 2026 04:05 AM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at puck drop and graded once the final score is in.
+Updated Mon Dec 07, 2026 10:06 PM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at puck drop and graded once the final score is in.
 
 Each game is simulated 10,000 times minute by minute, with pulled goalies, empty-net goals, overtime and shootouts. The predicted score is the most common final score in which the likelier winner wins; as in the official result, a shootout winner gets one extra goal. Hockey is low-scoring and luck-heavy, so read the win chance and the ranges (80% of simulated outcomes for each team) before the single score.
 
@@ -10,39 +10,46 @@ The fair moneyline is the American odds that match the win chance exactly, with 
 
 The edge columns price each side of the puck line, moneyline and total with the final prediction: the model's goal rates blended with the market's, simulated against the posted lines, overtime and shootout included (the shootout winner gets one goal), and anchored to the market's own chances so only what the blend moves off the market counts. Each cell shows the side with the best expected value (EV) per $1 bet at the posted price. A side is an edge only if its EV is at least 3%: a pick shows its price, EV, its chance of winning the bet and its stake, a 25% share of the Kelly stake in units of 1% of the bankroll, with at most 3 units on one game; "no edge" means neither side clears the bar. A projected starting goalie is wrong about a third of the time and the market prices the real one, so edges wait until both starters are confirmed. A total with no posted price is assumed to be -110 (marked \*); the puck line and moneyline are never assumed, so without a price the cell shows the model's fair odds instead. Treat the edges as an experiment, not betting advice; see the backtest for how they have done on past seasons. Their record is tracked live below.
 
-## Monday, December 7
-
-| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected goals | 80% range | Overtime | Puck line | Total: model / line | Goalies | Posted moneyline | Puck line edge | Moneyline edge | Total edge |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1:00 PM | COL @ NYI | COL 4, NYI 3 | COL 59% | COL -140 / NYI +140 | 3.5 – 2.9 | 1–6 / 1–5 | 21% | COL -1.5 37% | 6.4 / 6.5 (over 47%) | Scott Wedgewood (expected) / Ilya Sorokin (expected) | COL -155 / NYI +130 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
-| 7:00 PM | CBJ @ TBL | CBJ 2, TBL 3 | TBL 61% | CBJ +160 / TBL -160 | 2.7 – 3.4 | 1–5 / 1–6 | 22% | TBL -1.5 39% | 6.1 / 5.5 (over 54%) | Cam Talbot (expected) / Andrei Vasilevskiy (expected) | CBJ +130 / TBL -155 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
-| 7:00 PM | NJD @ NYR | NJD 4, NYR 3 | NJD 57% | NJD -130 / NYR +130 | 3.4 – 2.9 | 1–6 / 1–5 | 22% | NJD -1.5 35% | 6.3 / 6.5 (over 46%) | Connor Hellebuyck (expected) / Dylan Garand (expected) | NJD -155 / NYR +130 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
-| 9:00 PM | WSH @ VAN | WSH 4, VAN 3 | WSH 71% | WSH -250 / VAN +250 | 4.1 – 2.6 | 2–7 / 1–5 | 18% | WSH -1.5 51% | 6.7 / 6.5 (over 53%) | Logan Thompson (expected) / Leevi Meriläinen (expected) | WSH -285 / VAN +230 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
-
 ## Tuesday, December 8
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected goals | 80% range | Overtime | Puck line | Total: model / line | Goalies | Posted moneyline | Puck line edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | VGK @ MTL | VGK 3, MTL 2 | VGK 51% | VGK -105 / MTL +105 | 3.1 – 3.0 | 1–5 / 1–5 | 22% | VGK -1.5 30% | 6.1 | Adin Hill (expected) / Jacob Fowler (expected) | – | no line yet (model fair MTL +1.5 -240 / VGK -1.5 +240) | no line yet | no line yet |
-| 7:00 PM | ANA @ OTT | ANA 3, OTT 4 | OTT 68% | ANA +215 / OTT -215 | 2.6 – 3.9 | 1–5 / 1–6 | 19% | OTT -1.5 48% | 6.5 | Lukas Dostal (expected) / Linus Ullmark (expected) | – | no line yet (model fair OTT -1.5 +110 / ANA +1.5 -110) | no line yet | no line yet |
-| 7:00 PM | BOS @ FLA | BOS 3, FLA 4 | FLA 52% | BOS +110 / FLA -110 | 3.0 – 3.2 | 1–5 / 1–6 | 23% | FLA -1.5 31% | 6.2 | Jeremy Swayman (expected) / Jacob Markstrom (expected) | – | no line yet (model fair FLA -1.5 +225 / BOS +1.5 -225) | no line yet | no line yet |
-| 7:00 PM | NYR @ CAR | NYR 3, CAR 4 | CAR 73% | NYR +265 / CAR -265 | 2.5 – 4.1 | 1–5 / 2–7 | 18% | CAR -1.5 52% | 6.6 | Joonas Korpisalo (expected) / Pyotr Kochetkov (expected) | – | no line yet (model fair CAR -1.5 -110 / NYR +1.5 +110) | no line yet | no line yet |
-| 7:00 PM | PHI @ WPG | PHI 2, WPG 3 | WPG 55% | PHI +125 / WPG -125 | 2.9 – 3.2 | 1–5 / 1–6 | 22% | WPG -1.5 34% | 6.0 | Joseph Woll (expected) / Stuart Skinner (expected) | – | no line yet (model fair WPG -1.5 +195 / PHI +1.5 -195) | no line yet | no line yet |
-| 7:30 PM | CHI @ PIT | CHI 3, PIT 4 | PIT 65% | CHI +185 / PIT -185 | 2.7 – 3.7 | 1–5 / 1–6 | 20% | PIT -1.5 43% | 6.4 | Spencer Knight (expected) / Arturs Silovs (expected) | – | no line yet (model fair PIT -1.5 +130 / CHI +1.5 -130) | no line yet | no line yet |
-| 8:00 PM | COL @ STL | COL 4, STL 3 | COL 51% | COL -105 / STL +105 | 3.2 – 3.1 | 1–6 / 1–6 | 22% | COL -1.5 31% | 6.3 | Mackenzie Blackwood (58%?) / Joel Hofer (expected) | – | no line yet (model fair STL +1.5 -220 / COL -1.5 +220) | no line yet | no line yet |
-| 8:00 PM | NSH @ CGY | NSH 4, CGY 3 | NSH 55% | NSH -125 / CGY +125 | 3.5 – 3.1 | 1–6 / 1–6 | 21% | NSH -1.5 35% | 6.6 | Juuse Saros (expected) / Dustin Wolf (expected) | – | no line yet (model fair CGY +1.5 -190 / NSH -1.5 +190) | no line yet | no line yet |
-| 8:00 PM | EDM @ MIN | EDM 2, MIN 3 | MIN 58% | EDM +135 / MIN -135 | 2.8 – 3.2 | 1–5 / 1–6 | 22% | MIN -1.5 35% | 6.0 | Devon Levi (expected) / Jesper Wallstedt (expected) | – | no line yet (model fair MIN -1.5 +185 / EDM +1.5 -185) | no line yet | no line yet |
-| 10:00 PM | SEA @ SJS | SEA 4, SJS 3 | SEA 53% | SEA -115 / SJS +115 | 3.4 – 3.2 | 1–6 / 1–6 | 21% | SEA -1.5 33% | 6.6 | Joey Daccord (expected) / Yaroslav Askarov (expected) | – | no line yet (model fair SJS +1.5 -200 / SEA -1.5 +200) | no line yet | no line yet |
-
-\* price not posted; assumed -110.
+| 7:00 PM | VGK @ MTL | VGK 4, MTL 3 | VGK 51% | VGK -105 / MTL +105 | 3.1 – 3.1 | 1–5 / 1–5 | 22% | VGK -1.5 31% | 6.2 / 6.5 (over 45%) | Adin Hill (expected) / Jacob Fowler (expected) | VGK -112 / MTL -108 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 7:00 PM | ANA @ OTT | ANA 3, OTT 4 | OTT 65% | ANA +185 / OTT -185 | 2.7 – 3.7 | 1–5 / 1–6 | 20% | OTT -1.5 43% | 6.4 / 6.5 (over 48%) | Lukas Dostal (expected) / Linus Ullmark (expected) | ANA +160 / OTT -192 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 7:00 PM | BOS @ FLA | BOS 2, FLA 3 | FLA 57% | BOS +135 / FLA -135 | 2.8 – 3.3 | 1–5 / 1–6 | 22% | FLA -1.5 35% | 6.1 / 5.5 (over 53%) | Jeremy Swayman (expected) / Jacob Markstrom (expected) | BOS +130 / FLA -155 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 7:00 PM | NYR @ CAR | NYR 3, CAR 4 | CAR 73% | NYR +270 / CAR -270 | 2.4 – 3.9 | 0–5 / 1–6 | 19% | CAR -1.5 52% | 6.3 / 6.5 (over 45%) | Dylan Garand (expected) / Pyotr Kochetkov (expected) | NYR +250 / CAR -310 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 7:00 PM | PHI @ WPG | PHI 2, WPG 3 | WPG 57% | PHI +130 / WPG -130 | 2.8 – 3.3 | 1–5 / 1–6 | 22% | WPG -1.5 35% | 6.1 / 5.5 (over 54%) | Joseph Woll (expected) / Stuart Skinner (expected) | PHI +120 / WPG -142 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 7:30 PM | CHI @ PIT | CHI 3, PIT 4 | PIT 64% | CHI +175 / PIT -175 | 2.7 – 3.6 | 1–5 / 1–6 | 21% | PIT -1.5 42% | 6.4 / 6.5 (over 48%) | Spencer Knight (expected) / Arturs Silovs (expected) | CHI +170 / PIT -205 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 8:00 PM | COL @ STL | COL 4, STL 3 | COL 52% | COL -105 / STL +105 | 3.2 – 3.1 | 1–6 / 1–5 | 22% | COL -1.5 30% | 6.3 / 6.5 (over 47%) | Scott Wedgewood (expected) / Joel Hofer (expected) | COL -110 / STL -110 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 8:00 PM | NSH @ CGY | NSH 4, CGY 3 | NSH 55% | NSH -125 / CGY +125 | 3.3 – 3.0 | 1–6 / 1–5 | 22% | NSH -1.5 34% | 6.3 / 5.5 (over 57%) | Juuse Saros (expected) / Dustin Wolf (expected) | NSH -142 / CGY +120 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 8:00 PM | EDM @ MIN | EDM 2, MIN 3 | MIN 60% | EDM +150 / MIN -150 | 2.7 – 3.4 | 1–5 / 1–6 | 22% | MIN -1.5 38% | 6.1 / 6.5 (over 44%) | Devon Levi (expected) / Jesper Wallstedt (expected) | EDM +136 / MIN -162 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 10:00 PM | SEA @ SJS | SEA 3, SJS 4 | SJS 53% | SEA +110 / SJS -110 | 3.2 – 3.4 | 1–6 / 1–6 | 21% | SJS -1.5 33% | 6.5 / 6.5 (over 50%) | Nikke Kokko (expected) / Yaroslav Askarov (expected) | SEA +114 / SJS -135 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
 
 ## Wednesday, December 9
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected goals | 80% range | Overtime | Puck line | Total: model / line | Goalies | Posted moneyline | Puck line edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | DET @ NJD | DET 2, NJD 3 | NJD 63% | DET +170 / NJD -170 | 2.6 – 3.5 | 1–5 / 1–6 | 21% | NJD -1.5 42% | 6.1 | John Gibson (expected) / Connor Hellebuyck (expected) | – | no line yet (model fair NJD -1.5 +140 / DET +1.5 -140) | no line yet | no line yet |
-| 7:30 PM | TOR @ DAL | TOR 2, DAL 3 | DAL 61% | TOR +160 / DAL -160 | 2.6 – 3.3 | 1–5 / 1–6 | 22% | DAL -1.5 39% | 5.8 | Anthony Stolarz (expected) / Jake Oettinger (expected) | – | no line yet (model fair DAL -1.5 +160 / TOR +1.5 -160) | no line yet | no line yet |
-| 9:30 PM | SJS @ LAK | SJS 2, LAK 3 | LAK 70% | SJS +230 / LAK -230 | 2.5 – 3.7 | 0–5 / 1–6 | 20% | LAK -1.5 48% | 6.2 | Alex Nedeljkovic (expected) / Darcy Kuemper (expected) | – | no line yet (model fair LAK -1.5 +110 / SJS +1.5 -110) | no line yet | no line yet |
+| 7:00 PM | DET @ NJD | DET 2, NJD 3 | NJD 62% | DET +165 / NJD -165 | 2.6 – 3.4 | 1–5 / 1–6 | 21% | NJD -1.5 41% | 6.1 | John Gibson (expected) / Connor Hellebuyck (expected) | – | no line yet (model fair NJD -1.5 +145 / DET +1.5 -145) | no line yet | no line yet |
+| 7:30 PM | TOR @ DAL | TOR 2, DAL 3 | DAL 61% | TOR +155 / DAL -155 | 2.6 – 3.3 | 1–5 / 1–6 | 22% | DAL -1.5 38% | 5.9 | Anthony Stolarz (expected) / Jake Oettinger (expected) | – | no line yet (model fair DAL -1.5 +160 / TOR +1.5 -160) | no line yet | no line yet |
+| 9:30 PM | SJS @ LAK | SJS 2, LAK 3 | LAK 69% | SJS +225 / LAK -225 | 2.5 – 3.7 | 1–5 / 1–6 | 20% | LAK -1.5 48% | 6.2 | Alex Nedeljkovic (expected) / Darcy Kuemper (expected) | – | no line yet (model fair LAK -1.5 +110 / SJS +1.5 -110) | no line yet | no line yet |
+
+\* price not posted; assumed -110.
+
+## Thursday, December 10
+
+| Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected goals | 80% range | Overtime | Puck line | Total: model / line | Goalies | Posted moneyline | Puck line edge | Moneyline edge | Total edge |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7:00 PM | EDM @ BUF | EDM 3, BUF 4 | BUF 51% | EDM +105 / BUF -105 | 3.2 – 3.3 | 1–6 / 1–6 | 21% | BUF -1.5 30% | 6.5 | Devon Levi (expected) / Ukko-Pekka Luukkonen (expected) | – | no line yet (model fair BUF -1.5 +235 / EDM +1.5 -235) | no line yet | no line yet |
+| 7:00 PM | ANA @ MTL | ANA 3, MTL 4 | MTL 62% | ANA +165 / MTL -165 | 3.0 – 3.8 | 1–5 / 1–6 | 20% | MTL -1.5 42% | 6.7 | Lukas Dostal (expected) / Jacob Fowler (expected) | – | no line yet (model fair MTL -1.5 +140 / ANA +1.5 -140) | no line yet | no line yet |
+| 7:00 PM | VGK @ OTT | VGK 2, OTT 3 | OTT 54% | VGK +120 / OTT -120 | 2.8 – 3.1 | 1–5 / 1–5 | 23% | OTT -1.5 32% | 5.9 | Carter Hart (expected) / Linus Ullmark (expected) | – | no line yet (model fair OTT -1.5 +210 / VGK +1.5 -210) | no line yet | no line yet |
+| 7:00 PM | BOS @ TBL | BOS 2, TBL 3 | TBL 58% | BOS +135 / TBL -135 | 2.8 – 3.3 | 1–5 / 1–6 | 21% | TBL -1.5 36% | 6.0 | Jeremy Swayman (expected) / Andrei Vasilevskiy (expected) | – | no line yet (model fair TBL -1.5 +180 / BOS +1.5 -180) | no line yet | no line yet |
+| 7:00 PM | PIT @ FLA | PIT 3, FLA 4 | FLA 55% | PIT +125 / FLA -125 | 3.0 – 3.4 | 1–5 / 1–6 | 22% | FLA -1.5 34% | 6.4 | Arturs Silovs (expected) / Jacob Markstrom (expected) | – | no line yet (model fair FLA -1.5 +195 / PIT +1.5 -195) | no line yet | no line yet |
+| 7:00 PM | CGY @ NYI | CGY 3, NYI 4 | NYI 57% | CGY +135 / NYI -135 | 2.9 – 3.4 | 1–5 / 1–6 | 21% | NYI -1.5 37% | 6.3 | Devin Cooley (expected) / Ilya Sorokin (expected) | – | no line yet (model fair NYI -1.5 +175 / CGY +1.5 -175) | no line yet | no line yet |
+| 7:00 PM | MIN @ CBJ | MIN 3, CBJ 2 | MIN 61% | MIN -160 / CBJ +160 | 3.4 – 2.7 | 1–6 / 1–5 | 21% | MIN -1.5 39% | 6.1 | Jesper Wallstedt (expected) / Cam Talbot (expected) | – | no line yet (model fair CBJ +1.5 -155 / MIN -1.5 +155) | no line yet | no line yet |
+| 7:00 PM | CHI @ WPG | CHI 2, WPG 3 | WPG 63% | CHI +170 / WPG -170 | 2.7 – 3.5 | 1–5 / 1–6 | 21% | WPG -1.5 41% | 6.1 | Spencer Knight (expected) / Stuart Skinner (expected) | – | no line yet (model fair WPG -1.5 +145 / CHI +1.5 -145) | no line yet | no line yet |
+| 9:00 PM | STL @ UTA | STL 3, UTA 4 | UTA 55% | STL +120 / UTA -120 | 3.0 – 3.3 | 1–5 / 1–6 | 22% | UTA -1.5 33% | 6.3 | Joel Hofer (expected) / Karel Vejmelka (expected) | – | no line yet (model fair UTA -1.5 +200 / STL +1.5 -200) | no line yet | no line yet |
+| 9:00 PM | NSH @ VAN | NSH 4, VAN 3 | NSH 68% | NSH -215 / VAN +215 | 4.0 – 2.7 | 2–6 / 1–5 | 19% | NSH -1.5 48% | 6.7 | Juuse Saros (expected) / Leevi Meriläinen (expected) | – | no line yet (model fair VAN +1.5 -105 / NSH -1.5 +105) | no line yet | no line yet |
+| 9:30 PM | WSH @ SEA | WSH 4, SEA 3 | WSH 62% | WSH -160 / SEA +160 | 3.7 – 2.9 | 1–6 / 1–5 | 21% | WSH -1.5 41% | 6.5 | Logan Thompson (expected) / Joey Daccord (expected) | – | no line yet (model fair SEA +1.5 -145 / WSH -1.5 +145) | no line yet | no line yet |
 
 \* price not posted; assumed -110.
 
