@@ -335,10 +335,10 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401937100,2027,R,2026-12-07 00:00:00+00:00,MIN,LAC,105.0,104.0,4.0,False,Target Center,Minneapolis,MN
 401937101,2027,R,2026-12-07 00:00:00+00:00,OKC,LAL,113.0,117.0,4.0,False,Paycom Center,Oklahoma City,OK
 401937102,2027,R,2026-12-07 02:00:00+00:00,DEN,SAC,115.0,102.0,4.0,False,Ball Arena,Denver,CO
-401937103,2027,R,2026-12-08 00:00:00+00:00,IND,MIA,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401937104,2027,R,2026-12-08 00:30:00+00:00,TOR,CHA,,,,False,Scotiabank Arena,Toronto,ON
-401937105,2027,R,2026-12-08 01:00:00+00:00,CHI,BKN,,,,False,United Center,Chicago,IL
-401937106,2027,R,2026-12-08 01:00:00+00:00,NOP,GSW,,,,False,Smoothie King Center,New Orleans,LA
+401937103,2027,R,2026-12-08 00:00:00+00:00,IND,MIA,138.0,110.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401937104,2027,R,2026-12-08 00:30:00+00:00,TOR,CHA,117.0,111.0,4.0,False,Scotiabank Arena,Toronto,ON
+401937105,2027,R,2026-12-08 01:00:00+00:00,CHI,BKN,91.0,118.0,4.0,False,United Center,Chicago,IL
+401937106,2027,R,2026-12-08 01:00:00+00:00,NOP,GSW,119.0,120.0,4.0,False,Smoothie King Center,New Orleans,LA
 401937079,2027,R,2026-12-09 00:00:00+00:00,ATL,BOS,,,,False,State Farm Arena,Atlanta,GA
 401937080,2027,R,2026-12-09 02:30:00+00:00,MEM,SAS,,,,False,FedExForum,Memphis,TN
 401937107,2027,R,2026-12-11 00:00:00+00:00,CHA,NYK,,,,False,Spectrum Center,Charlotte,NC
