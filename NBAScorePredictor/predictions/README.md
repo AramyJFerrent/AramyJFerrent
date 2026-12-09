@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Wed Dec 09, 2026 02:41 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Wed Dec 09, 2026 07:18 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -18,7 +18,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | 7:00 PM | CHI @ ORL | CHI 105, ORL 116 | ORL 80% | CHI +400 / ORL -400 | ORL -11.1 | 220.8 | 91–119 / 102–130 | 4% | CHI: Norman Powell (out); Josh Giddey (day-to-day); Caleb Wilson (out) (-0.1)<br>ORL: Paolo Banchero (out) (+1.9) | no line yet | no line yet | no line yet |
 | 7:00 PM | IND @ WAS | IND 118, WAS 114 | IND 63% | IND -170 / WAS +170<br>posted IND -180 / WAS +151 | IND -4.5 / IND -4.5 (fav covers 51%) | 231.7 / 231.5 (over 50%) | 104–132 / 99–128 | 5% | IND: Johnny Furphy (out); Ben Sheppard (out); Quenton Jackson (out) (+1.4)<br>WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.1) | no edge | no edge | no edge |
 | 7:00 PM | DET @ PHI | DET 109, PHI 110 | PHI 51% | DET +105 / PHI -105 | pick'em | 217.4 | 94–123 / 94–123 | 6% | DET: Cade Cunningham (out); Jalen Duren (out); Paul Reed (day-to-day) (-1.5)<br>PHI: Dean Wade (out); Jaylen Brown (out) (-0.6) | no line yet | no line yet | no line yet |
-| 7:30 PM | NOP @ BKN | NOP 115, BKN 117 | BKN 55% | NOP +120 / BKN -120<br>posted NOP -104 / BKN -114 | BKN -1.6 / BKN -1.5 (fav covers 52%) | 231.6 / 231.5 (over 50%) | 100–130 / 102–131 | 5% | BKN: Nolan Traore (out); Moritz Wagner (out) (+1.2) | no edge | no edge | no edge |
+| 7:30 PM | NOP @ BKN | NOP 114, BKN 116 | BKN 55% | NOP +120 / BKN -120<br>posted NOP -104 / BKN -114 | BKN -1.6 / BKN -1.5 (fav covers 52%) | 230.5 / 230.5 (over 50%) | 100–129 / 102–130 | 5% | BKN: Nolan Traore (out); Moritz Wagner (out) (+1.2) | no edge | no edge | no edge |
 | 7:30 PM | CLE @ MIA | CLE 118, MIA 121 | MIA 58% | CLE +140 / MIA -140 | MIA -2.7 | 239.0 | 103–133 / 106–136 | 6% | CLE: Evan Mobley (out); Meleek Thomas (day-to-day) (+0.0)<br>MIA: Giannis Antetokounmpo (day-to-day); Klay Thompson (day-to-day) (-0.7) | no line yet | no line yet | no line yet |
 | 8:00 PM | TOR @ MIL | TOR 116, MIL 113 | TOR 59% | TOR -145 / MIL +145 | TOR -3.1 | 229.1 | 102–131 / 98–128 | 6% | TOR: RJ Barrett (out); Kawhi Leonard (out) (-2.2)<br>MIL: Myles Turner (out) (-0.3) | no line yet | no line yet | no line yet |
 | 8:00 PM | POR @ DAL | POR 113, DAL 114 | DAL 52% | POR +105 / DAL -105 | DAL -0.6 | 227.5 | 99–128 / 100–128 | 5% | POR: Damian Lillard (out); Jrue Holiday (day-to-day) (-1.0)<br>DAL: Caleb Martin (out); Dereck Lively II (out); Sergio de Larrea (out) (+1.4) | no line yet | no line yet | no line yet |
@@ -26,7 +26,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | 10:00 PM | DEN @ GSW | DEN 116, GSW 115 | DEN 52% | DEN -105 / GSW +105 | DEN -0.5 | 229.6 | 100–130 / 100–129 | 6% | DEN: Jamal Murray (day-to-day); Spencer Jones (out) (+0.6)<br>GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); Gary Payton II (day-to-day) (-1.5) | no line yet | no line yet | no line yet |
 | 10:00 PM | UTA @ LAL | UTA 108, LAL 120 | LAL 81% | UTA +425 / LAL -425 | LAL -12.1 | 227.6 | 93–123 / 106–134 | 4% | UTA: Lauri Markkanen (out); Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-4.2)<br>LAL: Austin Reaves (day-to-day); Luka Doncic (day-to-day) (-2.0) | no line yet | no line yet | no line yet |
 | 10:00 PM | MIN @ SAC | MIN 115, SAC 106 | MIN 76% | MIN -325 / SAC +325 | MIN -9.4 | 221.3 | 101–129 / 91–121 | 4% | MIN: Anthony Edwards (out); Jaden McDaniels (day-to-day); LaMelo Ball (out); Donte DiVincenzo (out); Jaylen Clark (out) (-2.3)<br>SAC: Zach LaVine (out) (-0.7) | no line yet | no line yet | no line yet |
-| 10:30 PM | HOU @ LAC | HOU 115, LAC 107 | HOU 71% | HOU -240 / LAC +240 | HOU -7.2 | 222.1 | 101–128 / 93–122 | 5% | LAC: Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.9) | no line yet | no line yet | no line yet |
+| 10:30 PM | HOU @ LAC | HOU 115, LAC 106 | HOU 75% | HOU -305 / LAC +305<br>posted HOU -405 / LAC +319 | HOU -9 / HOU -9.5 (fav covers 48%) | 220.5 / 220.5 (over 49%) | 101–129 / 91–120 | 4% | LAC: Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.9) | no edge | no edge | no edge |
 
 ## Saturday, December 12
 
