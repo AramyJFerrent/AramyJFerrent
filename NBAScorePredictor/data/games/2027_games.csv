@@ -339,8 +339,8 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401937104,2027,R,2026-12-08 00:30:00+00:00,TOR,CHA,117.0,111.0,4.0,False,Scotiabank Arena,Toronto,ON
 401937105,2027,R,2026-12-08 01:00:00+00:00,CHI,BKN,91.0,118.0,4.0,False,United Center,Chicago,IL
 401937106,2027,R,2026-12-08 01:00:00+00:00,NOP,GSW,119.0,120.0,4.0,False,Smoothie King Center,New Orleans,LA
-401937079,2027,R,2026-12-09 00:00:00+00:00,ATL,BOS,,,,False,State Farm Arena,Atlanta,GA
-401937080,2027,R,2026-12-09 02:30:00+00:00,MEM,SAS,,,,False,FedExForum,Memphis,TN
+401937079,2027,R,2026-12-09 00:00:00+00:00,ATL,BOS,97.0,111.0,4.0,False,State Farm Arena,Atlanta,GA
+401937080,2027,R,2026-12-09 02:30:00+00:00,MEM,SAS,91.0,109.0,4.0,False,FedExForum,Memphis,TN
 401937107,2027,R,2026-12-11 00:00:00+00:00,CHA,NYK,,,,False,Spectrum Center,Charlotte,NC
 401937108,2027,R,2026-12-11 00:00:00+00:00,ORL,CHI,,,,False,Kia Center,Orlando,FL
 401937109,2027,R,2026-12-11 00:00:00+00:00,WAS,IND,,,,False,Capital One Arena,Washington,DC
@@ -354,6 +354,7 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401937115,2027,R,2026-12-11 03:00:00+00:00,LAL,UTA,,,,False,crypto.com Arena,Los Angeles,CA
 401937116,2027,R,2026-12-11 03:00:00+00:00,SAC,MIN,,,,False,Golden 1 Center,Sacramento,CA
 401937117,2027,R,2026-12-11 03:30:00+00:00,LAC,HOU,,,,False,Intuit Dome,Inglewood,CA
+401909456,2027,R,2026-12-12 01:00:00+00:00,BOS,SAS,,,,True,Hinkle Fieldhouse,Indianapolis,IN
 401910090,2027,R,2026-12-12 22:00:00+00:00,MEM,MIL,,,,False,FedExForum,Memphis,TN
 401910091,2027,R,2026-12-13 00:00:00+00:00,WAS,CHA,,,,False,Capital One Arena,Washington,DC
 401910092,2027,R,2026-12-13 00:30:00+00:00,PHI,ORL,,,,False,Xfinity Mobile Arena,Philadelphia,PA
