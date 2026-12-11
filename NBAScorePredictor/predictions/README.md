@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 11, 2026 03:41 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 11, 2026 06:04 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,7 +14,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 8:00 PM | SAS @ BOS | SAS 107, BOS 105 | SAS 54% | SAS -115 / BOS +115<br>posted SAS -130 / BOS +110 | SAS -1.2 / SAS -1.5 (fav covers 51%) | 211.8 / 211.5 (over 50%) | 93–120 / 91–119 | 6% | SAS: Victor Wembanyama (day-to-day); Tobias Harris (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+0.1) | no edge | no edge | no edge |
+| 8:00 PM | SAS @ BOS | SAS 108, BOS 106 | SAS 57% | SAS -130 / BOS +130<br>posted SAS -135 / BOS +114 | SAS -2.1 / SAS -2.5 (fav covers 50%) | 213.7 / 213.5 (over 50%) | 94–122 / 92–120 | 5% | SAS: Victor Wembanyama (day-to-day); Tobias Harris (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+0.1) | no edge | no edge | no edge |
 
 ## Saturday, December 12
 
