@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 11, 2026 01:44 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 11, 2026 03:41 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -24,7 +24,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | 7:00 PM | CHA @ WAS | CHA 110, WAS 111 | WAS 52% | CHA +110 / WAS -110 | WAS -0.6 | 219.9 | 95–124 / 96–124 | 6% | CHA: Kon Knueppel (out) (+0.0)<br>WAS: Jamir Watkins (out); Justin Champagnie (out); Tristan Vukcevic (out) (+0.1) | no line yet | no line yet | no line yet |
 | 7:30 PM | ORL @ PHI | ORL 109, PHI 108 | ORL 52% | ORL -105 / PHI +105 | ORL -0.6 | 216.7 | 94–123 / 94–122 | 6% | ORL: Paolo Banchero (out) (+1.9)<br>PHI: Dean Wade (out); Jaylen Brown (out) (-0.6) | no line yet | no line yet | no line yet |
 | 8:00 PM | GSW @ CLE | GSW 113, CLE 116 | CLE 60% | GSW +150 / CLE -150 | CLE -3.4 | 229.5 | 99–128 / 102–131 | 5% | GSW: Moses Moody (out); Jimmy Butler III (out); Draymond Green (day-to-day); De'Anthony Melton (day-to-day); Kristaps Porzingis (out) (-1.7)<br>CLE: Meleek Thomas (day-to-day) (+0.5) | no line yet | no line yet | no line yet |
-| 8:30 PM | NYK @ MIA | NYK 112, MIA 113 | MIA 53% | NYK +115 / MIA -115 | MIA -1.2 | 225.8 | 98–127 / 99–128 | 5% | NYK: OG Anunoby (out) (-1.1) | no line yet | no line yet | no line yet |
+| 8:30 PM | NYK @ MIA | NYK 112, MIA 113 | MIA 51% | NYK +105 / MIA -105 | MIA -0.4 | 225.3 | 98–127 / 99–127 | 5% | NYK: OG Anunoby (day-to-day) (-0.3) | no line yet | no line yet | no line yet |
 | 9:00 PM | MIN @ PHX | MIN 112, PHX 111 | MIN 52% | MIN -110 / PHX +110 | MIN -0.6 | 221.7 | 97–126 / 96–125 | 5% | MIN: Anthony Edwards (out); LaMelo Ball (out); Joan Beringer (day-to-day); Donte DiVincenzo (out); Jaylen Clark (out) (-1.8)<br>PHX: Mark Williams (out); Luke Kennard (day-to-day) (+0.3) | no line yet | no line yet | no line yet |
 | 9:30 PM | DEN @ UTA | DEN 118, UTA 114 | DEN 61% | DEN -155 / UTA +155 | DEN -3.7 | 231.8 | 103–132 / 99–129 | 5% | DEN: Spencer Jones (out) (+0.7)<br>UTA: Svi Mykhailiuk (out); Jaren Jackson Jr. (out); Josh Green (out) (-2.2) | no line yet | no line yet | no line yet |
 | 10:00 PM | ATL @ POR | ATL 111, POR 114 | POR 61% | ATL +155 / POR -155 | POR -3.7 | 225.0 | 96–125 / 100–129 | 5% | ATL: CJ McCollum (out); Luguentz Dort (out) (+1.2)<br>POR: Damian Lillard (out); Jrue Holiday (day-to-day) (-1.3) | no line yet | no line yet | no line yet |
@@ -75,7 +75,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 4 | LAL | +5.6 | +5.6 | +4.0 | +1.6 | 100.2 | -1.0 | 1619 |
 | 5 | DET | +4.2 | +4.1 | +1.4 | +2.9 | 97.1 | -1.5 | 1621 |
 | 6 | MIN | +4.0 | +4.1 | +1.2 | +2.8 | 102.5 | -1.8 | 1635 |
-| 7 | NYK | +2.8 | +2.7 | -0.2 | +3.0 | 96.3 | -1.0 | 1610 |
+| 7 | NYK | +2.8 | +2.7 | -0.2 | +3.0 | 96.3 | -0.2 | 1610 |
 | 8 | POR | +2.8 | +2.8 | +0.8 | +1.9 | 102.0 | -1.3 | 1581 |
 | 9 | OKC | +2.8 | +2.8 | -0.2 | +3.0 | 100.1 | -0.3 | 1563 |
 | 10 | TOR | +1.5 | +1.5 | +1.3 | +0.2 | 98.5 | -1.9 | 1502 |
