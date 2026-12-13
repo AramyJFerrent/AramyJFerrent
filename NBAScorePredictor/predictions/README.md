@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Sun Dec 13, 2026 12:20 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Sun Dec 13, 2026 02:04 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,12 +14,12 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3:00 PM | BOS @ BKN | BOS 111, BKN 102 | BOS 75% | BOS -300 / BKN +300<br>posted BOS -324 / BKN +261 | BOS -8.7 / BOS -8.5 (fav covers 51%) | 212.7 / 212.5 (over 49%) | 97–125 / 88–116 | 5% | BOS: Paul George (day-to-day); Neemias Queta (day-to-day) (-0.8)<br>BKN: Nolan Traore (out); Grant Nelson (out); Moritz Wagner (out) (+1.4) | no edge | no edge | no edge |
+| 3:00 PM | BOS @ BKN | BOS 111, BKN 102 | BOS 75% | BOS -300 / BKN +300<br>posted BOS -310 / BKN +251 | BOS -8.7 / BOS -8.5 (fav covers 51%) | 212.7 / 212.5 (over 49%) | 97–125 / 88–116 | 5% | BOS: Paul George (day-to-day); Neemias Queta (day-to-day) (-0.8)<br>BKN: Nolan Traore (out); Grant Nelson (out); Moritz Wagner (out) (+1.4) | no edge | no edge | no edge |
 | 3:30 PM | TOR @ OKC | TOR 110, OKC 114 | OKC 64% | TOR +175 / OKC -175<br>posted TOR +154 / OKC -184 | OKC -4.5 / OKC -4.5 (fav covers 51%) | 223.6 / 223.5 (over 50%) | 95–124 / 100–128 | 5% | TOR: Kawhi Leonard (out); Collin Murray-Boyles (day-to-day) (-1.9)<br>OKC: Chet Holmgren (out); Jalen Williams (out); Cason Wallace (out) (-0.4) | no edge | no edge | no edge |
 | 5:00 PM | DET @ IND | DET 109, IND 110 | IND 53% | DET +115 / IND -115<br>posted DET -104 / IND -114 | IND -1.2 / IND -1.5 (fav covers 50%) | 218.9 / 218.5 (over 50%) | 95–123 / 96–124 | 6% | DET: Cade Cunningham (out); Jalen Duren (out); Paul Reed (out) (-2.4)<br>IND: Tyrese Haliburton (day-to-day); Ben Sheppard (out); Quenton Jackson (out) (+0.4) | no edge | no edge | no edge |
 | 6:00 PM | HOU @ CHI | HOU 118, CHI 108 | HOU 78% | HOU -365 / CHI +365<br>posted HOU -448 / CHI +348 | HOU -10.5 / HOU -10.5 (fav covers 49%) | 226.2 / 226.5 (over 48%) | 104–132 / 93–123 | 4% | CHI: Norman Powell (out); Caleb Wilson (out) (+0.4) | no edge | no edge | no edge |
 | 7:00 PM | LAC @ SAS | LAC 107, SAS 114 | SAS 70% | LAC +230 / SAS -230<br>posted LAC +196 / SAS -237 | SAS -7.1 / SAS -6.5 (fav covers 53%) | 221.5 / 221.5 (over 49%) | 93–122 / 100–128 | 5% | LAC: Jordan Miller (out); Bradley Beal (out); Yanic Konan Niederhauser (out) (+0.9)<br>SAS: Victor Wembanyama (day-to-day); Tobias Harris (out); De'Aaron Fox (out); Dylan Harper (day-to-day); Keldon Johnson (out) (-2.1) | no edge | no edge | no edge |
-| 9:00 PM | NOP @ SAC | NOP 117, SAC 113 | NOP 63% | NOP -170 / SAC +170<br>posted NOP -166 / SAC +140 | NOP -4.3 / NOP -4.5 (fav covers 52%) | 230.5 / 230.5 (over 49%) | 103–132 / 99–128 | 5% | SAC: Keegan Murray (day-to-day) (-0.3) | no edge | no edge | no edge |
+| 9:00 PM | NOP @ SAC | NOP 118, SAC 114 | NOP 63% | NOP -170 / SAC +170<br>posted NOP -166 / SAC +140 | NOP -4.3 / NOP -4.5 (fav covers 52%) | 231.5 / 231.5 (over 49%) | 104–132 / 99–128 | 4% | SAC: Keegan Murray (day-to-day) (-0.3) | no edge | no edge | no edge |
 
 ## Monday, December 14
 
