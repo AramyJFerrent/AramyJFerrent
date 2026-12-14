@@ -363,12 +363,12 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910095,2027,R,2026-12-13 02:00:00+00:00,PHX,MIN,119.0,131.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
 401910096,2027,R,2026-12-13 02:30:00+00:00,UTA,DEN,123.0,137.0,4.0,False,Delta Center,Salt Lake City,UT
 401910097,2027,R,2026-12-13 03:00:00+00:00,POR,ATL,114.0,121.0,4.0,False,Moda Center,Portland,OR
-401910098,2027,R,2026-12-13 20:00:00+00:00,BKN,BOS,,,,False,Barclays Center,Brooklyn,NY
-401910099,2027,R,2026-12-13 20:30:00+00:00,OKC,TOR,,,,False,Paycom Center,Oklahoma City,OK
-401910100,2027,R,2026-12-13 22:00:00+00:00,IND,DET,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401910101,2027,R,2026-12-13 23:00:00+00:00,CHI,HOU,,,,False,United Center,Chicago,IL
-401910102,2027,R,2026-12-14 00:00:00+00:00,SAS,LAC,,,,False,Frost Bank Center,San Antonio,TX
-401910103,2027,R,2026-12-14 02:00:00+00:00,SAC,NOP,,,,False,Golden 1 Center,Sacramento,CA
+401910098,2027,R,2026-12-13 20:00:00+00:00,BKN,BOS,105.0,115.0,4.0,False,Barclays Center,Brooklyn,NY
+401910099,2027,R,2026-12-13 20:30:00+00:00,OKC,TOR,116.0,110.0,4.0,False,Paycom Center,Oklahoma City,OK
+401910100,2027,R,2026-12-13 22:00:00+00:00,IND,DET,122.0,108.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401910101,2027,R,2026-12-13 23:00:00+00:00,CHI,HOU,115.0,107.0,4.0,False,United Center,Chicago,IL
+401910102,2027,R,2026-12-14 00:00:00+00:00,SAS,LAC,111.0,106.0,5.0,False,Frost Bank Center,San Antonio,TX
+401910103,2027,R,2026-12-14 02:00:00+00:00,SAC,NOP,110.0,122.0,4.0,False,Golden 1 Center,Sacramento,CA
 401910104,2027,R,2026-12-15 00:00:00+00:00,CHA,TOR,,,,False,Spectrum Center,Charlotte,NC
 401910105,2027,R,2026-12-15 00:00:00+00:00,DET,BKN,,,,False,Little Caesars Arena,Detroit,MI
 401910106,2027,R,2026-12-15 00:00:00+00:00,ORL,PHI,,,,False,Kia Center,Orlando,FL
