@@ -3139,13 +3139,13 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401934109,2026,14,regular,Stephen F. Austin,Lehigh,1,False,fcs,fcs,Southland,Patriot,68,42.0000,20.7670,27.0000,21.0000,18.8772,21.0000,1.8899,3.0572,11,1,26,-5.1620
 401934110,2026,14,regular,Tennessee Tech,Youngstown State,0,False,fcs,fcs,Southern,MVFC,61,61.0000,21.6662,37.0000,39.0000,19.4747,22.0000,2.1915,-2.6271,9,0,0,0.0000
 401934110,2026,14,regular,Youngstown State,Tennessee Tech,1,False,fcs,fcs,MVFC,Southern,56,56.0000,28.5847,38.0000,27.0000,15.2456,29.0000,13.3391,2.6271,9,1,0,0.0000
-401862844,2026,15,regular,Army,Navy,1,True,fbs,fbs,American Athletic,American Athletic,50,50.0000,21.6879,28.0000,6.0000,8.6153,44.0000,13.0726,-0.2117,7,2,0,0.0000
-401862844,2026,15,regular,Navy,Army,0,True,fbs,fbs,American Athletic,American Athletic,60,60.0000,16.0189,29.0000,21.0000,15.4748,39.0000,0.5441,0.2117,7,1,0,0.0000
-401934111,2026,15,regular,Mercer,Montana State,0,False,fcs,fcs,Southern,Big Sky,57,45.0000,3.0716,17.0000,27.0000,-0.0331,18.0000,3.1047,-11.1816,13,1,12,2.0227
-401934111,2026,15,regular,Montana State,Mercer,1,False,fcs,fcs,Big Sky,Southern,67,50.0000,17.4527,29.0000,21.0000,7.6702,29.0000,9.7826,11.1816,12,1,17,-9.2204
+401862844,2026,15,regular,Army,Navy,1,True,fbs,fbs,American Athletic,American Athletic,50,50.0000,20.8290,28.0000,6.0000,8.6153,44.0000,12.2137,-0.2117,7,2,0,0.0000
+401862844,2026,15,regular,Navy,Army,0,True,fbs,fbs,American Athletic,American Athletic,60,60.0000,15.8325,29.0000,21.0000,15.2855,39.0000,0.5469,0.2117,7,1,0,0.0000
+401934111,2026,15,regular,Mercer,Montana State,0,False,fcs,fcs,Southern,Big Sky,57,45.0000,3.0716,17.0000,27.0000,-0.0331,18.0000,3.1047,-11.1816,13,1,12,-0.2320
+401934111,2026,15,regular,Montana State,Mercer,1,False,fcs,fcs,Big Sky,Southern,67,50.0000,17.4527,29.0000,21.0000,7.6702,29.0000,9.7826,11.1816,12,1,17,-10.4544
 401934112,2026,15,regular,South Dakota State,Youngstown State,1,False,fcs,fcs,MVFC,MVFC,72,72.0000,14.9450,35.0000,23.0000,-1.4340,49.0000,16.3790,-9.8062,11,2,0,0.0000
-401934112,2026,15,regular,Youngstown State,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,57,57.0000,8.1276,28.0000,28.0000,1.6236,29.0000,6.5040,9.8062,11,3,0,0.0000
-401934113,2026,15,regular,South Dakota,Tarleton State,0,False,fcs,fcs,MVFC,UAC,68,68.0000,13.3796,32.0000,37.0000,10.0935,31.0000,3.2861,-2.8491,11,1,0,0.0000
-401934113,2026,15,regular,Tarleton State,South Dakota,1,False,fcs,fcs,UAC,MVFC,72,72.0000,10.7930,32.0000,45.0000,8.2926,27.0000,2.5005,2.8491,12,1,0,0.0000
-401934114,2026,15,regular,Austin Peay,Stephen F. Austin,0,False,fcs,fcs,UAC,Southland,64,56.0000,3.5419,18.0000,35.0000,-1.8013,21.0000,5.3432,-3.7725,13,1,8,5.0703
-401934114,2026,15,regular,Stephen F. Austin,Austin Peay,1,False,fcs,fcs,Southland,UAC,67,67.0000,10.5621,35.0000,36.0000,15.9667,31.0000,-5.4046,3.7725,12,2,0,0.0000
+401934112,2026,15,regular,Youngstown State,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,58,58.0000,7.2168,28.0000,29.0000,1.6236,29.0000,5.5933,9.8062,11,3,0,0.0000
+401934113,2026,15,regular,South Dakota,Tarleton State,0,False,fcs,fcs,MVFC,UAC,69,69.0000,14.1800,33.0000,37.0000,10.0935,32.0000,4.0865,-2.8491,11,1,0,0.0000
+401934113,2026,15,regular,Tarleton State,South Dakota,1,False,fcs,fcs,UAC,MVFC,72,72.0000,10.7930,32.0000,45.0000,8.2907,27.0000,2.5024,2.8491,12,1,0,0.0000
+401934114,2026,15,regular,Austin Peay,Stephen F. Austin,0,False,fcs,fcs,UAC,Southland,64,56.0000,3.5419,18.0000,35.0000,-1.8013,21.0000,5.3432,-3.7316,13,1,8,4.9620
+401934114,2026,15,regular,Stephen F. Austin,Austin Peay,1,False,fcs,fcs,Southland,UAC,68,68.0000,12.9035,35.0000,36.0000,16.4039,32.0000,-3.5004,3.7316,12,2,0,0.0000

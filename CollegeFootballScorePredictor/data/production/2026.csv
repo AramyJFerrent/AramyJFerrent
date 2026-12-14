@@ -439,7 +439,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4923279,Army,0,0,0,1
 5082118,Army,82,120,329,0
 5082128,Army,0,0,0,5
-5150297,Army,629,0,1105,0
+5150297,Army,640,0,1105,0
 5150298,Army,0,0,0,2
 5150316,Army,0,140,392,0
 5150319,Army,0,0,0,1
@@ -456,7 +456,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5219436,Army,0,206,49,0
 5219438,Army,0,0,0,2
 5293682,Army,0,0,0,7
-5293684,Army,30,0,374,0
+5293684,Army,19,0,374,0
 5293685,Army,0,24,718,0
 5293689,Army,0,0,0,2
 5293691,Army,0,0,0,1
@@ -520,13 +520,13 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5153736,Austin Peay,0,157,438,0
 5153737,Austin Peay,0,289,500,0
 5154226,Austin Peay,0,0,0,6
-5162646,Austin Peay,11,1044,8,0
+5162646,Austin Peay,11,1089,8,0
 5166462,Austin Peay,0,0,0,4
 5194625,Austin Peay,0,380,0,0
-5214404,Austin Peay,0,35,191,0
+5214404,Austin Peay,0,15,191,0
 5224121,Austin Peay,0,71,89,0
 5239192,Austin Peay,0,0,0,1
-5257034,Austin Peay,0,836,70,0
+5257034,Austin Peay,0,811,70,0
 5300547,Austin Peay,0,0,0,7
 5300741,Austin Peay,0,0,0,6
 5301582,Austin Peay,0,0,0,1
@@ -4552,7 +4552,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5158373,Navy,0,71,361,0
 5158382,Navy,0,0,0,3
 5158387,Navy,0,0,0,3
-5211746,Navy,0,157,0,0
+5211746,Navy,0,177,0,0
 5212655,Navy,0,272,0,0
 5220469,Navy,0,134,697,0
 5220473,Navy,1185,71,1754,0
@@ -6431,7 +6431,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5424271,South Dakota,0,0,0,7
 5436495,South Dakota,0,0,0,1
 5441925,South Dakota,0,0,0,1
-5441938,South Dakota,0,14,263,0
+5441938,South Dakota,0,14,270,0
 4877018,South Dakota State,0,0,0,2
 4878886,South Dakota State,0,692,0,0
 5083545,South Dakota State,0,242,0,0
@@ -6443,11 +6443,11 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5112719,South Dakota State,0,133,3,0
 5112722,South Dakota State,0,0,0,4
 5151506,South Dakota State,320,0,33,0
-5154716,South Dakota State,0,22,18,0
+5154716,South Dakota State,0,22,19,0
 5154721,South Dakota State,0,0,0,2
 5154728,South Dakota State,0,0,0,9
 5221953,South Dakota State,0,0,0,1
-5225353,South Dakota State,0,0,0,3
+5225353,South Dakota State,0,0,0,4
 5227809,South Dakota State,0,41,0,0
 5227812,South Dakota State,0,712,54,0
 5227817,South Dakota State,0,0,0,1
@@ -6463,7 +6463,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5305530,South Dakota State,0,0,83,0
 5411885,South Dakota State,0,0,0,3
 5422984,South Dakota State,0,0,0,4
-5431766,South Dakota State,0,0,0,11
+5431766,South Dakota State,0,0,0,12
 5439990,South Dakota State,0,0,0,2
 5440003,South Dakota State,0,0,0,3
 4685258,South Florida,0,0,0,2
@@ -6950,7 +6950,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5219513,Tarleton State,0,0,0,4
 5224507,Tarleton State,0,0,0,3
 5224513,Tarleton State,0,0,0,1
-5224514,Tarleton State,0,109,0,0
+5224514,Tarleton State,0,128,0,0
 5226523,Tarleton State,0,184,794,0
 5262666,Tarleton State,0,0,0,6
 5295753,Tarleton State,0,0,0,17
@@ -6959,9 +6959,9 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5302049,Tarleton State,0,0,0,1
 5302069,Tarleton State,0,0,0,1
 5303673,Tarleton State,0,0,0,3
-5407466,Tarleton State,0,0,0,3
+5407466,Tarleton State,0,0,0,2
 5418379,Tarleton State,0,0,0,3
-5442169,Tarleton State,0,931,0,0
+5442169,Tarleton State,0,936,0,0
 5442170,Tarleton State,0,0,0,5
 5442172,Tarleton State,0,11,227,0
 5442195,Tarleton State,0,0,0,2
@@ -8737,7 +8737,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5144409,Youngstown State,0,199,-6,0
 5152297,Youngstown State,0,0,0,8
 5180026,Youngstown State,0,0,0,2
-5182253,Youngstown State,0,352,679,0
+5182253,Youngstown State,0,357,679,0
 5211438,Youngstown State,0,0,0,2
 5225796,Youngstown State,0,0,0,3
 5227364,Youngstown State,0,0,0,1
