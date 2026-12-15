@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Tue Dec 15, 2026 10:36 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Tue Dec 15, 2026 11:49 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -15,7 +15,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 8:00 PM | SAS @ CLE | SAS 115, CLE 110 | SAS 64% | SAS -180 / CLE +180<br>posted SAS -194 / CLE +162 | SAS -5.1 / SAS -4.5 (fav covers 53%) | 224.7 / 224.5 (over 50%) | 101–129 / 95–124 | 5% | SAS: De'Aaron Fox (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+1.6) | no edge | no edge | no edge |
-| 11:00 PM | DEN @ POR | DEN 117, POR 116 | DEN 53% | DEN -110 / POR +110<br>posted DEN -124 / POR +105 | DEN -1 / DEN -1.5 (fav covers 50%) | 233.7 / 233.5 (over 49%) | 103–132 / 102–131 | 5% | DEN: Spencer Jones (out) (+0.7)<br>POR: Toumani Camara (day-to-day); Damian Lillard (out); Jrue Holiday (out) (-2.7) | no edge | no edge | no edge |
+| 11:00 PM | DEN @ POR | DEN 118, POR 116 | DEN 55% | DEN -125 / POR +125<br>posted DEN -129 / POR +109 | DEN -1.8 / DEN -2.5 (fav covers 49%) | 233.7 / 233.5 (over 49%) | 103–132 / 101–131 | 5% | DEN: Spencer Jones (out) (+0.7)<br>POR: Toumani Camara (day-to-day); Damian Lillard (out); Jrue Holiday (out) (-2.7) | no edge | no edge | no edge |
 
 ## Wednesday, December 16
 
