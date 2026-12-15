@@ -1906,7 +1906,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 852853,2027,R,2027-08-18,2027-08-18T22:40:00+00:00,0,PHI,SD,scheduled,,,,9,1,PHI13,night,,,,,,,,,0,statsapi
 852919,2027,R,2027-08-18,2027-08-18T07:33:00+00:00,0,NYY,BAL,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
 853086,2027,R,2027-08-18,2027-08-18T17:40:00+00:00,0,MIN,CWS,scheduled,,,,9,1,MIN04,day,,,,,,,,,0,statsapi
-853180,2027,R,2027-08-18,2027-08-18T19:10:00+00:00,0,MIL,ATH,scheduled,,,,9,1,MIL06,day,,,,,,,,,0,statsapi
+853180,2027,R,2027-08-18,2027-08-18T18:10:00+00:00,0,MIL,ATH,scheduled,,,,9,1,MIL06,day,,,,,,,,,0,statsapi
 853236,2027,R,2027-08-18,2027-08-18T22:40:00+00:00,0,MIA,ATL,scheduled,,,,9,1,MIA02,night,,,,,,,,,0,statsapi
 853336,2027,R,2027-08-18,2027-08-18T10:33:00+00:00,0,LAD,COL,scheduled,,,,9,1,LOS03,day,,,,,,,,,0,statsapi
 853487,2027,R,2027-08-18,2027-08-18T23:40:00+00:00,0,KC,TEX,scheduled,,,,9,1,KAN06,night,,,,,,,,,0,statsapi
