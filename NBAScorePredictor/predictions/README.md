@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Tue Dec 15, 2026 08:29 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Tue Dec 15, 2026 10:36 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -15,7 +15,7 @@ The edge columns check every side of the spread, the moneyline and the total for
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 8:00 PM | SAS @ CLE | SAS 115, CLE 110 | SAS 64% | SAS -180 / CLE +180<br>posted SAS -194 / CLE +162 | SAS -5.1 / SAS -4.5 (fav covers 53%) | 224.7 / 224.5 (over 50%) | 101–129 / 95–124 | 5% | SAS: De'Aaron Fox (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+1.6) | no edge | no edge | no edge |
-| 11:00 PM | DEN @ POR | DEN 117, POR 116 | DEN 53% | DEN -115 / POR +115<br>posted DEN -124 / POR +105 | DEN -1 / DEN -1.5 (fav covers 50%) | 233.7 / 233.5 (over 49%) | 103–132 / 102–131 | 5% | DEN: Spencer Jones (out) (+0.7)<br>POR: Toumani Camara (day-to-day); Damian Lillard (out); Jrue Holiday (out) (-2.9) | no edge | no edge | no edge |
+| 11:00 PM | DEN @ POR | DEN 117, POR 116 | DEN 53% | DEN -110 / POR +110<br>posted DEN -124 / POR +105 | DEN -1 / DEN -1.5 (fav covers 50%) | 233.7 / 233.5 (over 49%) | 103–132 / 102–131 | 5% | DEN: Spencer Jones (out) (+0.7)<br>POR: Toumani Camara (day-to-day); Damian Lillard (out); Jrue Holiday (out) (-2.7) | no edge | no edge | no edge |
 
 ## Wednesday, December 16
 
@@ -27,9 +27,9 @@ The edge columns check every side of the spread, the moneyline and the total for
 | 7:00 PM | GSW @ IND | GSW 115, IND 117 | IND 55% | GSW +120 / IND -120 | IND -1.7 | 232.1 | 100–130 / 102–132 | 5% | GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out) (-1.1)<br>IND: Tyrese Haliburton (day-to-day); Ben Sheppard (out); Quenton Jackson (out) (+0.5) | no line yet | no line yet | no line yet |
 | 7:00 PM | CLE @ ORL | CLE 108, ORL 114 | ORL 69% | CLE +220 / ORL -220 | ORL -6.5 | 222.2 | 94–122 / 100–128 | 4% | ORL: Paolo Banchero (out); Franz Wagner (out) (-0.3) | no line yet | no line yet | no line yet |
 | 7:30 PM | DAL @ BKN | DAL 113, BKN 110 | DAL 59% | DAL -145 / BKN +145 | DAL -2.9 | 223.9 | 99–128 / 96–125 | 5% | DAL: Kyrie Irving (day-to-day); P.J. Washington (day-to-day); Dereck Lively II (out); Sergio de Larrea (out) (+0.0)<br>BKN: Trey Murphy III (day-to-day); Nolan Traore (out); Moritz Wagner (out) (+0.9) | no line yet | no line yet | no line yet |
-| 7:30 PM | SAS @ TOR | SAS 113, TOR 109 | SAS 58% | SAS -140 / TOR +140 | SAS -3.1 | 221.9 | 98–127 / 95–124 | 6% | SAS: De'Aaron Fox (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+1.6)<br>TOR: RJ Barrett (day-to-day); Collin Murray-Boyles (day-to-day) (+0.5) | no line yet | no line yet | no line yet |
+| 7:30 PM | SAS @ TOR | SAS 113, TOR 108 | SAS 66% | SAS -195 / TOR +195 | SAS -5.7 | 220.9 | 99–127 / 93–122 | 5% | SAS: De'Aaron Fox (out); Dylan Harper (day-to-day); Keldon Johnson (out); Luke Kornet (out) (+1.6)<br>TOR: RJ Barrett (day-to-day); Kawhi Leonard (out); Collin Murray-Boyles (day-to-day) (-2.1) | no line yet | no line yet | no line yet |
 | 8:00 PM | UTA @ CHI | UTA 116, CHI 117 | CHI 53% | UTA +115 / CHI -115 | CHI -0.9 | 232.7 | 101–131 / 102–131 | 5% | UTA: Darryn Peterson (day-to-day); Josh Green (out) (-0.6)<br>CHI: Caleb Wilson (out) (+1.3) | no line yet | no line yet | no line yet |
-| 8:00 PM | MIA @ MEM | MIA 114, MEM 115 | MEM 54% | MIA +115 / MEM -115 | MEM -1.3 | 229.1 | 99–129 / 101–130 | 5% | MEM: Cameron Boozer (out); Ty Jerome (out) (+1.0) | no line yet | no line yet | no line yet |
+| 8:00 PM | MIA @ MEM | MIA 114, MEM 115 | MEM 54% | MIA +120 / MEM -120 | MEM -1.3 | 229.1 | 99–129 / 101–130 | 5% | MEM: Cameron Boozer (out); Ty Jerome (out) (+1.1) | no line yet | no line yet | no line yet |
 | 8:00 PM | NYK @ NOP | NYK 115, NOP 110 | NYK 65% | NYK -185 / NOP +185 | NYK -5.1 | 225.6 | 101–130 / 96–125 | 5% | NYK: Miles McBride (day-to-day) (+0.1) | no line yet | no line yet | no line yet |
 | 8:00 PM | SAC @ OKC | SAC 106, OKC 119 | OKC 84% | SAC +510 / OKC -510 | OKC -13.3 | 225.2 | 91–121 / 105–133 | 3% | SAC: Keegan Murray (day-to-day) (-0.3)<br>OKC: Chet Holmgren (out); Isaiah Hartenstein (day-to-day); Jalen Williams (out); Cason Wallace (out) (-0.6) | no line yet | no line yet | no line yet |
 | 8:30 PM | MIL @ HOU | MIL 109, HOU 123 | HOU 85% | MIL +585 / HOU -585 | HOU -14.5 | 232.4 | 94–124 / 109–138 | 3% | MIL: Jaime Jaquez Jr. (day-to-day); Kyle Kuzma (day-to-day); Myles Turner (out) (-0.3)<br>HOU: Alperen Sengun (day-to-day); Fred VanVleet (day-to-day) (-0.3) | no line yet | no line yet | no line yet |
@@ -93,11 +93,11 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 7 | OKC | +3.2 | +3.1 | +0.0 | +3.1 | 99.8 | -0.6 | 1583 |
 | 8 | DET | +3.1 | +3.0 | +0.9 | +2.2 | 96.4 | -2.7 | 1606 |
 | 9 | MIA | +2.1 | +2.2 | +2.2 | -0.1 | 102.8 | +0.0 | 1582 |
-| 10 | POR | +2.1 | +2.1 | +0.5 | +1.6 | 102.3 | -2.9 | 1543 |
+| 10 | POR | +2.1 | +2.1 | +0.5 | +1.6 | 102.3 | -2.7 | 1543 |
 | 11 | GSW | +1.6 | +1.6 | +0.8 | +0.8 | 100.9 | -1.1 | 1494 |
 | 12 | ORL | +1.5 | +1.4 | -0.4 | +1.8 | 95.9 | -0.3 | 1565 |
-| 13 | TOR | +1.2 | +1.1 | +1.1 | +0.0 | 99.0 | +0.5 | 1495 |
-| 14 | MEM | +0.4 | +0.4 | +0.8 | -0.4 | 98.3 | +1.0 | 1526 |
+| 13 | TOR | +1.2 | +1.1 | +1.1 | +0.0 | 99.0 | -2.1 | 1495 |
+| 14 | MEM | +0.4 | +0.4 | +0.8 | -0.4 | 98.3 | +1.1 | 1526 |
 | 15 | DEN | +0.1 | +0.1 | +1.9 | -1.9 | 101.9 | +0.7 | 1529 |
 | 16 | DAL | +0.0 | +0.0 | -0.2 | +0.2 | 101.1 | +0.0 | 1501 |
 | 17 | IND | -0.1 | -0.1 | +0.8 | -0.9 | 102.6 | +0.5 | 1453 |
