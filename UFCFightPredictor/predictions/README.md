@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sun Dec 13, 2026 11:34 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Wed Dec 16, 2026 01:47 AM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -67,7 +67,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 | Flyweight | 1 | Manel Kape | 1978 | 285 | 8-3 | 2026-06-20 |
 |  | 2 | Joshua Van | 1942 | 262 | 11-1 | 2026-09-19 |
 |  | 3 | Brandon Moreno | 1895 | 231 | 13-7-2 | 2026-12-12 |
-|  | 4 | Alexandre Pantoja | 1894 | 238 | 14-5 | 2026-09-19 |
+|  | 4 | Alexandre Pantoja | 1894 | 239 | 14-5 | 2026-09-19 |
 |  | 5 | Tatsuro Taira | 1963 | 319 | 8-2 | 2026-05-09 |
 | Bantamweight | 1 | Petr Yan | 2147 | 229 | 13-4 | 2026-10-24 |
 |  | 2 | Merab Dvalishvili | 2128 | 226 | 14-4 | 2026-10-24 |
