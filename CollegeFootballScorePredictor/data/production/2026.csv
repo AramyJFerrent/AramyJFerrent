@@ -870,36 +870,37 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5402072,Bucknell,0,0,0,3
 5402083,Bucknell,0,52,0,0
 5402086,Bucknell,0,40,1,0
-4710843,Buffalo,0,31,0,0
-4827043,Buffalo,0,0,0,6
+4710843,Buffalo,0,80,0,0
+4827043,Buffalo,0,0,0,7
 4838522,Buffalo,0,0,0,2
-4869601,Buffalo,0,806,0,0
+4869601,Buffalo,0,810,0,0
 4894657,Buffalo,0,0,0,1
 5080138,Buffalo,0,0,0,1
 5084704,Buffalo,0,208,0,0
 5095138,Buffalo,0,52,0,0
-5150003,Buffalo,0,32,29,0
+5150003,Buffalo,0,51,29,0
 5150323,Buffalo,0,0,0,1
 5151369,Buffalo,0,23,1458,0
-5172332,Buffalo,0,0,0,6
+5172332,Buffalo,0,0,0,8
 5180506,Buffalo,0,0,0,1
 5193218,Buffalo,0,0,0,7
 5194644,Buffalo,0,0,0,6
-5194654,Buffalo,0,0,0,6
+5194654,Buffalo,0,0,0,8
 5197056,Buffalo,0,0,0,6
-5216690,Buffalo,0,0,190,0
-5218379,Buffalo,0,0,0,3
-5222591,Buffalo,1820,0,367,0
+5216690,Buffalo,0,3,199,0
+5218379,Buffalo,0,0,0,4
+5222591,Buffalo,2061,0,481,0
 5223089,Buffalo,0,0,0,1
+5236366,Buffalo,0,85,0,0
 5236379,Buffalo,0,0,0,3
-5295435,Buffalo,0,0,0,11
-5295436,Buffalo,0,297,0,0
+5295435,Buffalo,0,0,0,12
+5295436,Buffalo,0,345,0,0
 5328086,Buffalo,262,0,31,0
 5387611,Buffalo,0,316,0,0
-5387612,Buffalo,0,294,0,0
+5387612,Buffalo,0,332,0,0
 5387613,Buffalo,0,0,0,6
 5387614,Buffalo,0,0,0,3
-5387620,Buffalo,0,0,0,5
+5387620,Buffalo,0,0,0,6
 4906094,Butler,0,478,13,0
 5081564,Butler,0,0,32,0
 5085508,Butler,0,39,643,0
@@ -3247,30 +3248,33 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5384689,Kansas State,0,0,0,1
 245322,Kennesaw State,0,0,0,2
 4570574,Kennesaw State,0,0,0,6
+4596948,Kennesaw State,0,0,0,1
 4685422,Kennesaw State,0,0,0,3
 4870645,Kennesaw State,1577,0,338,0
-4882797,Kennesaw State,0,0,0,3
+4882797,Kennesaw State,0,0,0,5
 4917045,Kennesaw State,0,0,0,1
 5075544,Kennesaw State,0,0,0,7
-5081089,Kennesaw State,0,637,0,0
+5081089,Kennesaw State,0,755,0,0
 5083041,Kennesaw State,0,24,0,0
-5083103,Kennesaw State,0,281,56,0
+5083103,Kennesaw State,0,343,58,0
 5083136,Kennesaw State,0,0,0,6
 5147191,Kennesaw State,0,390,0,0
-5147382,Kennesaw State,0,146,6,0
-5154223,Kennesaw State,0,0,0,4
-5154227,Kennesaw State,0,171,0,0
+5147382,Kennesaw State,0,179,6,0
+5154223,Kennesaw State,0,0,0,5
+5154227,Kennesaw State,0,231,0,0
+5154352,Kennesaw State,0,0,0,1
 5159362,Kennesaw State,0,110,0,0
 5163545,Kennesaw State,0,0,0,2
-5168788,Kennesaw State,0,469,12,0
+5168788,Kennesaw State,0,526,12,0
 5193295,Kennesaw State,0,0,0,6
 5194617,Kennesaw State,0,0,0,9
-5220641,Kennesaw State,0,231,735,0
-5224714,Kennesaw State,0,74,251,0
+5220641,Kennesaw State,0,276,769,0
+5224714,Kennesaw State,0,78,263,0
 5234086,Kennesaw State,0,20,81,0
 5265450,Kennesaw State,0,46,0,0
-5265490,Kennesaw State,0,0,0,9
-5382898,Kennesaw State,1034,0,71,0
+5265490,Kennesaw State,0,0,0,10
+5295509,Kennesaw State,0,0,0,1
+5382898,Kennesaw State,1416,0,94,0
 5382902,Kennesaw State,0,0,0,3
 5382905,Kennesaw State,0,0,0,2
 5382906,Kennesaw State,0,0,0,1
@@ -5034,42 +5038,43 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5388948,North Dakota State,0,0,0,3
 5388965,North Dakota State,0,0,0,1
 4603750,North Texas,0,0,0,4
-4685241,North Texas,0,0,0,1
+4685241,North Texas,0,0,0,3
 4702822,North Texas,0,0,0,3
-4801307,North Texas,2939,0,145,0
-4827049,North Texas,0,553,2,0
+4801307,North Texas,3270,0,146,0
+4827049,North Texas,0,616,2,0
 4839483,North Texas,0,0,0,4
-4869240,North Texas,0,0,0,5
-4911971,North Texas,0,375,1433,0
+4869240,North Texas,0,0,0,6
+4911971,North Texas,0,375,1585,0
 4923291,North Texas,0,0,0,2
+5079292,North Texas,0,0,0,2
 5080479,North Texas,0,0,0,1
 5084394,North Texas,0,0,0,1
 5085503,North Texas,0,94,0,0
 5085723,North Texas,0,0,0,4
-5092439,North Texas,0,0,0,3
-5103852,North Texas,0,187,6,0
+5092439,North Texas,0,0,0,4
+5103852,North Texas,0,199,6,0
 5108225,North Texas,0,194,23,0
 5122082,North Texas,0,1032,0,0
-5125905,North Texas,0,314,0,0
-5149220,North Texas,0,366,0,0
-5159360,North Texas,344,0,162,0
+5125905,North Texas,0,319,13,0
+5149220,North Texas,0,504,0,0
+5159360,North Texas,344,21,160,0
 5163636,North Texas,0,55,5,0
 5175092,North Texas,253,0,87,0
 5178689,North Texas,0,0,0,5
-5194308,North Texas,0,304,0,0
+5194308,North Texas,0,396,0,0
 5215310,North Texas,77,0,8,0
 5217698,North Texas,0,0,0,1
-5218890,North Texas,0,0,0,1
-5231325,North Texas,0,0,0,1
-5238020,North Texas,0,3,393,0
-5239553,North Texas,0,0,0,2
+5218890,North Texas,0,0,0,3
+5231325,North Texas,0,0,0,2
+5238020,North Texas,0,3,401,0
+5239553,North Texas,0,0,0,3
 5264837,North Texas,0,0,0,2
 5293670,North Texas,0,0,0,2
 5295066,North Texas,0,110,0,0
 5300364,North Texas,0,0,0,4
 5334231,North Texas,0,7,23,0
 5383035,North Texas,0,0,0,1
-5383036,North Texas,0,0,0,6
+5383036,North Texas,0,0,0,9
 4709380,Northern Arizona,0,0,0,1
 4714256,Northern Arizona,0,0,0,2
 4870947,Northern Arizona,0,0,0,2
@@ -7414,12 +7419,12 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5294301,Tulane,0,56,0,0
 5294303,Tulane,0,0,0,4
 4429028,Tulsa,0,0,0,2
-4429804,Tulsa,0,425,49,0
-4565355,Tulsa,289,0,35,0
+4429804,Tulsa,0,525,49,0
+4565355,Tulsa,546,0,47,0
 4683043,Tulsa,0,0,0,6
-4685699,Tulsa,0,184,643,0
+4685699,Tulsa,0,192,721,0
 4710276,Tulsa,0,0,0,1
-4710860,Tulsa,10,930,49,0
+4710860,Tulsa,10,1018,61,0
 4900577,Tulsa,0,0,0,5
 5079744,Tulsa,0,0,0,3
 5084564,Tulsa,0,0,0,2
@@ -7430,21 +7435,22 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5146761,Tulsa,0,23,0,0
 5147932,Tulsa,0,0,0,1
 5150130,Tulsa,0,0,0,5
+5151622,Tulsa,0,0,0,2
 5152004,Tulsa,0,0,0,8
 5155505,Tulsa,0,0,0,4
-5157287,Tulsa,0,219,11,0
+5157287,Tulsa,0,219,10,0
 5163541,Tulsa,0,0,23,0
 5183808,Tulsa,0,0,0,1
-5196927,Tulsa,0,0,0,6
+5196927,Tulsa,0,0,0,7
 5222570,Tulsa,0,39,0,0
 5223788,Tulsa,0,96,0,0
 5224011,Tulsa,2430,0,208,0
 5224053,Tulsa,0,0,0,4
-5229589,Tulsa,0,614,65,0
-5257712,Tulsa,0,0,0,1
+5229589,Tulsa,0,651,77,0
+5257712,Tulsa,0,0,0,2
 5258476,Tulsa,0,0,56,0
-5295930,Tulsa,0,38,609,0
-5296086,Tulsa,0,93,0,0
+5295930,Tulsa,0,38,650,0
+5296086,Tulsa,0,105,0,0
 4685283,UAB,0,67,24,0
 4711421,UAB,0,450,20,0
 4897730,UAB,17,113,569,0
