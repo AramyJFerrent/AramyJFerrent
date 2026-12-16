@@ -380,8 +380,8 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910112,2027,R,2026-12-15 02:00:00+00:00,PHX,ATL,124.0,106.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
 401910113,2027,R,2026-12-15 02:00:00+00:00,UTA,MIN,115.0,119.0,4.0,False,Delta Center,Salt Lake City,UT
 401910114,2027,R,2026-12-15 03:00:00+00:00,LAL,NOP,111.0,103.0,4.0,False,crypto.com Arena,Los Angeles,CA
-401910115,2027,R,2026-12-16 01:00:00+00:00,CLE,SAS,,,,False,Rocket Arena,Cleveland,OH
-401910116,2027,R,2026-12-16 04:00:00+00:00,POR,DEN,,,,False,Moda Center,Portland,OR
+401910115,2027,R,2026-12-16 01:00:00+00:00,CLE,SAS,113.0,117.0,4.0,False,Rocket Arena,Cleveland,OH
+401910116,2027,R,2026-12-16 04:00:00+00:00,POR,DEN,111.0,120.0,4.0,False,Moda Center,Portland,OR
 401910117,2027,R,2026-12-17 00:00:00+00:00,BOS,WAS,,,,False,TD Garden,Boston,MA
 401910118,2027,R,2026-12-17 00:00:00+00:00,CHA,LAC,,,,False,Spectrum Center,Charlotte,NC
 401910119,2027,R,2026-12-17 00:00:00+00:00,DET,PHX,,,,False,Little Caesars Arena,Detroit,MI
