@@ -382,19 +382,19 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910114,2027,R,2026-12-15 03:00:00+00:00,LAL,NOP,111.0,103.0,4.0,False,crypto.com Arena,Los Angeles,CA
 401910115,2027,R,2026-12-16 01:00:00+00:00,CLE,SAS,113.0,117.0,4.0,False,Rocket Arena,Cleveland,OH
 401910116,2027,R,2026-12-16 04:00:00+00:00,POR,DEN,111.0,120.0,4.0,False,Moda Center,Portland,OR
-401910117,2027,R,2026-12-17 00:00:00+00:00,BOS,WAS,,,,False,TD Garden,Boston,MA
-401910118,2027,R,2026-12-17 00:00:00+00:00,CHA,LAC,,,,False,Spectrum Center,Charlotte,NC
-401910119,2027,R,2026-12-17 00:00:00+00:00,DET,PHX,,,,False,Little Caesars Arena,Detroit,MI
-401910120,2027,R,2026-12-17 00:00:00+00:00,IND,GSW,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401910121,2027,R,2026-12-17 00:00:00+00:00,ORL,CLE,,,,False,Kia Center,Orlando,FL
-401910122,2027,R,2026-12-17 00:30:00+00:00,BKN,DAL,,,,False,Barclays Center,Brooklyn,NY
-401910123,2027,R,2026-12-17 00:30:00+00:00,TOR,SAS,,,,False,Scotiabank Arena,Toronto,ON
-401910124,2027,R,2026-12-17 01:00:00+00:00,CHI,UTA,,,,False,United Center,Chicago,IL
-401910125,2027,R,2026-12-17 01:00:00+00:00,MEM,MIA,,,,False,FedExForum,Memphis,TN
-401910126,2027,R,2026-12-17 01:00:00+00:00,NOP,NYK,,,,False,Smoothie King Center,New Orleans,LA
-401910127,2027,R,2026-12-17 01:00:00+00:00,OKC,SAC,,,,False,Paycom Center,Oklahoma City,OK
-401910128,2027,R,2026-12-17 01:30:00+00:00,HOU,MIL,,,,False,Toyota Center (Houston),Houston,TX
-401910129,2027,R,2026-12-17 02:30:00+00:00,MIN,LAL,,,,False,Target Center,Minneapolis,MN
+401910117,2027,R,2026-12-17 00:00:00+00:00,BOS,WAS,119.0,114.0,4.0,False,TD Garden,Boston,MA
+401910118,2027,R,2026-12-17 00:00:00+00:00,CHA,LAC,109.0,86.0,4.0,False,Spectrum Center,Charlotte,NC
+401910119,2027,R,2026-12-17 00:00:00+00:00,DET,PHX,108.0,120.0,4.0,False,Little Caesars Arena,Detroit,MI
+401910120,2027,R,2026-12-17 00:00:00+00:00,IND,GSW,129.0,106.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401910121,2027,R,2026-12-17 00:00:00+00:00,ORL,CLE,112.0,130.0,4.0,False,Kia Center,Orlando,FL
+401910122,2027,R,2026-12-17 00:30:00+00:00,BKN,DAL,118.0,124.0,4.0,False,Barclays Center,Brooklyn,NY
+401910123,2027,R,2026-12-17 00:30:00+00:00,TOR,SAS,93.0,106.0,4.0,False,Scotiabank Arena,Toronto,ON
+401910124,2027,R,2026-12-17 01:00:00+00:00,CHI,UTA,131.0,96.0,4.0,False,United Center,Chicago,IL
+401910125,2027,R,2026-12-17 01:00:00+00:00,MEM,MIA,113.0,106.0,4.0,False,FedExForum,Memphis,TN
+401910126,2027,R,2026-12-17 01:00:00+00:00,NOP,NYK,113.0,114.0,4.0,False,Smoothie King Center,New Orleans,LA
+401910127,2027,R,2026-12-17 01:00:00+00:00,OKC,SAC,113.0,102.0,4.0,False,Paycom Center,Oklahoma City,OK
+401910128,2027,R,2026-12-17 01:30:00+00:00,HOU,MIL,122.0,111.0,4.0,False,Toyota Center (Houston),Houston,TX
+401910129,2027,R,2026-12-17 02:47:00+00:00,MIN,LAL,118.0,121.0,4.0,False,Target Center,Minneapolis,MN
 401910130,2027,R,2026-12-18 00:00:00+00:00,IND,POR,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
 401910131,2027,R,2026-12-18 00:00:00+00:00,PHI,DAL,,,,False,Xfinity Mobile Arena,Philadelphia,PA
 401910132,2027,R,2026-12-18 02:00:00+00:00,DEN,ATL,,,,False,Ball Arena,Denver,CO
