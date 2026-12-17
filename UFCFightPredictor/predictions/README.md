@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Wed Dec 16, 2026 01:47 AM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Thu Dec 17, 2026 01:37 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -85,7 +85,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 4 | Arman Tsarukyan | 2148 | 268 | 11-2 | 2026-09-19 |
 |  | 5 | Dustin Poirier | 2096 | 231 | 22-9 | 2025-07-19 |
 | Welterweight | 1 | Islam Makhachev | 2278 | 234 | 18-1 | 2026-08-15 |
-|  | 2 | Max Holloway | 2190 | 212 | 24-9 | 2026-07-11 |
+|  | 2 | Max Holloway | 2190 | 213 | 24-9 | 2026-07-11 |
 |  | 3 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
 |  | 4 | Michael Morales | 2245 | 324 | 7-0 | 2025-11-15 |
 |  | 5 | Ian Machado Garry | 2178 | 260 | 11-2 | 2026-12-05 |
@@ -116,7 +116,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 5 | Manon Fiorot | 1961 | 289 | 8-2 | 2026-09-12 |
 | Women's Bantamweight | 1 | Kayla Harrison | 2165 | 401 | 4-0 | 2026-11-14 |
 |  | 2 | Amanda Nunes | 1981 | 280 | 16-3 | 2026-11-14 |
-|  | 3 | Luana Santos | 1846 | 323 | 7-1 | 2026-10-31 |
+|  | 3 | Luana Santos | 1846 | 324 | 7-1 | 2026-10-31 |
 |  | 4 | Ketlen Vieira | 1773 | 251 | 10-5 | 2026-05-16 |
 |  | 5 | Julianna Pena | 1821 | 308 | 8-4 | 2025-06-07 |
 
