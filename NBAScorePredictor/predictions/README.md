@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Fri Dec 18, 2026 01:15 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Fri Dec 18, 2026 04:19 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,18 +14,18 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 7:00 PM | OKC @ CHA | OKC 108, CHA 105 | OKC 59% | OKC -145 / CHA +145<br>posted OKC -166 / CHA +139 | OKC -3 / OKC -3.5 (fav covers 50%) | 212.8 / 212.5 (over 49%) | 94–122 / 91–119 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Alex Caruso (out); Cason Wallace (out) (-2.6)<br>CHA: Coby White (out); Kon Knueppel (out) (-1.1) | no edge | no edge | no edge |
+| 7:00 PM | OKC @ CHA | OKC 108, CHA 104 | OKC 62% | OKC -160 / CHA +160<br>posted OKC -166 / CHA +139 | OKC -3.8 / OKC -4.5 (fav covers 50%) | 212.6 / 212.5 (over 49%) | 95–122 / 91–118 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Alex Caruso (out); Cason Wallace (out) (-2.6)<br>CHA: Coby White (out); Kon Knueppel (out) (-1.1) | no edge | no edge | no edge |
 | 7:00 PM | NYK @ WAS | NYK 114, WAS 106 | NYK 71% | NYK -250 / WAS +250<br>posted NYK -257 / WAS +211 | NYK -7.5 / NYK -7.5 (fav covers 50%) | 219.7 / 219.5 (over 49%) | 99–128 / 92–121 | 5% | NYK: Miles McBride (out) (+0.3)<br>WAS: Jamir Watkins (out); Alex Sarr (day-to-day); Justin Champagnie (out); Tristan Vukcevic (out) (-0.2) | no edge | no edge | no edge |
-| 7:00 PM | GSW @ TOR | GSW 113, TOR 111 | GSW 56% | GSW -125 / TOR +125<br>posted GSW -140 / TOR +118 | GSW -1.9 / GSW -2.5 (fav covers 50%) | 224.6 / 224.5 (over 49%) | 99–127 / 97–126 | 5% | GSW: Moses Moody (out); Stephen Curry (day-to-day); Draymond Green (out); Jimmy Butler III (out); De'Anthony Melton (day-to-day); Kristaps Porzingis (out) (-2.3)<br>TOR: Scottie Barnes (out); Kawhi Leonard (out); Jamison Battle (day-to-day); Collin Murray-Boyles (out) (-3.8) | no edge | no edge | no edge |
+| 7:00 PM | GSW @ TOR | GSW 114, TOR 112 | GSW 56% | GSW -125 / TOR +125<br>posted GSW -147 / TOR +124 | GSW -1.9 / GSW -2.5 (fav covers 50%) | 225.7 / 225.5 (over 49%) | 99–128 / 98–126 | 5% | GSW: Moses Moody (out); Stephen Curry (day-to-day); Draymond Green (out); Jimmy Butler III (out); De'Anthony Melton (day-to-day); Kristaps Porzingis (out) (-2.3)<br>TOR: Scottie Barnes (out); Kawhi Leonard (out); Jamison Battle (day-to-day); Collin Murray-Boyles (out) (-3.8) | no edge | no edge | no edge |
 | 7:30 PM | UTA @ BOS | UTA 105, BOS 117 | BOS 83% | UTA +485 / BOS -485<br>posted UTA +449 / BOS -610 | BOS -12.6 / BOS -12.5 (fav covers 49%) | 222.2 / 222.5 (over 49%) | 91–119 / 103–132 | 4% | UTA: Darryn Peterson (out); Josh Green (out) (+0.1)<br>BOS: Payton Pritchard (out); Baylor Scheierman (day-to-day) (+1.1) | no edge | no edge | no edge |
-| 7:30 PM | ORL @ BKN | ORL 109, BKN 105 | ORL 62% | ORL -165 / BKN +165<br>posted ORL -184 / BKN +154 | ORL -4.1 / ORL -4.5 (fav covers 51%) | 213.5 / 213.5 (over 49%) | 95–123 / 91–119 | 5% | ORL: Paolo Banchero (out); Franz Wagner (out); Wendell Carter Jr. (day-to-day) (-0.9)<br>BKN: Nolan Traore (out); Egor Demin (day-to-day) (+1.0) | no edge | no edge | no edge |
+| 7:30 PM | ORL @ BKN | ORL 109, BKN 105 | ORL 62% | ORL -165 / BKN +165<br>posted ORL -177 / BKN +148 | ORL -4.1 / ORL -4.5 (fav covers 51%) | 213.5 / 213.5 (over 49%) | 95–123 / 91–119 | 5% | ORL: Paolo Banchero (out); Franz Wagner (out); Wendell Carter Jr. (day-to-day) (-0.9)<br>BKN: Nolan Traore (out); Egor Demin (day-to-day) (+1.0) | no edge | no edge | no edge |
 | 7:30 PM | CLE @ DET | CLE 111, DET 112 | DET 54% | CLE +120 / DET -120<br>posted CLE -107 / DET -110 | DET -1.5 / DET -1.5 (fav covers 52%) | 222.6 / 222.5 (over 49%) | 96–125 / 98–126 | 5% | DET: Cade Cunningham (out); Isaiah Joe (day-to-day); Paul Reed (out) (-2.5) | no edge | no edge | no edge |
-| 8:00 PM | LAC @ MIA | LAC 109, MIA 120 | MIA 78% | LAC +350 / MIA -350<br>posted LAC +346 / MIA -446 | MIA -10.4 / MIA -10.5 (fav covers 49%) | 229.4 / 229.5 (over 49%) | 95–124 / 106–134 | 4% | LAC: Aaron Gordon (out); Jordan Miller (out); Bradley Beal (out) (-1.3)<br>MIA: Davion Mitchell (day-to-day); Andrew Wiggins (out) (+0.3) | no edge | no edge | no edge |
-| 8:00 PM | HOU @ MEM | HOU 113, MEM 109 | HOU 62% | HOU -165 / MEM +165<br>posted HOU -213 / MEM +177 | HOU -4.1 / HOU -4.5 (fav covers 50%) | 221.6 / 221.5 (over 49%) | 99–127 / 94–123 | 5% | MEM: Cameron Boozer (out); Ty Jerome (out) (+1.2) | no edge | no edge | no edge |
-| 8:00 PM | PHX @ MIL | PHX 116, MIL 110 | PHX 67% | PHX -205 / MIL +205<br>posted PHX -238 / MIL +196 | PHX -6 / PHX -6.5 (fav covers 48%) | 226.5 / 226.5 (over 49%) | 102–131 / 96–125 | 5% | PHX: Collin Gillespie (out); Mark Williams (out); Luke Kennard (out) (-0.2)<br>MIL: Tyler Herro (day-to-day); Jaime Jaquez Jr. (out); Kyle Kuzma (out); Nate Ament (day-to-day); Myles Turner (out) (-0.7) | no edge | no edge | no edge |
-| 8:00 PM | LAL @ MIN | LAL 111, MIN 114 | MIN 59% | LAL +145 / MIN -145<br>posted LAL +134 / MIN -159 | MIN -3.4 / MIN -3.5 (fav covers 51%) | 224.6 / 224.5 (over 49%) | 96–125 / 100–128 | 5% | LAL: Luka Doncic (day-to-day) (-0.9)<br>MIN: Anthony Edwards (out); Terrence Shannon Jr. (out); Donte DiVincenzo (out); Joan Beringer (out) (+1.1) | no edge | no edge | no edge |
-| 8:00 PM | SAC @ NOP | SAC 112, NOP 120 | NOP 73% | SAC +270 / NOP -270<br>posted SAC +250 / NOP -308 | NOP -8.2 / NOP -8.5 (fav covers 49%) | 231.5 / 231.5 (over 49%) | 97–127 / 105–134 | 4% | SAC: Keegan Murray (out) (-0.7)<br>NOP: Bryce McGowens (day-to-day) (+0.6) | no edge | no edge | no edge |
-| 8:00 PM | CHI @ SAS | CHI 105, SAS 118 | SAS 83% | CHI +495 / SAS -495<br>posted CHI +443 / SAS -597 | SAS -13.2 / SAS -13.5 (fav covers 48%) | 223.3 / 223.5 (over 49%) | 91–120 / 104–132 | 3% | CHI: Caleb Wilson (out); Noa Essengue (day-to-day) (+1.3)<br>SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.6) | no edge | no edge | no edge |
+| 8:00 PM | LAC @ MIA | LAC 110, MIA 120 | MIA 78% | LAC +350 / MIA -350<br>posted LAC +329 / MIA -420 | MIA -10.4 / MIA -10.5 (fav covers 49%) | 230.4 / 230.5 (over 49%) | 95–125 / 106–135 | 4% | LAC: Aaron Gordon (out); Jordan Miller (out); Bradley Beal (out) (-1.3)<br>MIA: Davion Mitchell (day-to-day); Andrew Wiggins (out) (+0.3) | no edge | no edge | no edge |
+| 8:00 PM | HOU @ MEM | HOU 114, MEM 109 | HOU 65% | HOU -185 / MEM +185<br>posted HOU -213 / MEM +177 | HOU -4.9 / HOU -5.5 (fav covers 49%) | 222.7 / 222.5 (over 49%) | 100–128 / 95–123 | 5% | MEM: Cameron Boozer (out); Ty Jerome (out) (+1.2) | no edge | no edge | no edge |
+| 8:00 PM | PHX @ MIL | PHX 116, MIL 110 | PHX 67% | PHX -205 / MIL +205<br>posted PHX -238 / MIL +196 | PHX -5.9 / PHX -6.5 (fav covers 48%) | 226.5 / 226.5 (over 49%) | 102–130 / 96–125 | 5% | PHX: Collin Gillespie (out); Mark Williams (out); Luke Kennard (out) (-0.2)<br>MIL: Tyler Herro (day-to-day); Jaime Jaquez Jr. (out); Nate Ament (out); Myles Turner (out); Caris LeVert (day-to-day) (-0.3) | no edge | no edge | no edge |
+| 8:00 PM | LAL @ MIN | LAL 112, MIN 114 | MIN 55% | LAL +120 / MIN -120<br>posted LAL -104 / MIN -114 | MIN -1.8 / MIN -1.5 (fav covers 52%) | 225.7 / 225.5 (over 50%) | 97–126 / 99–128 | 5% | LAL: Luka Doncic (day-to-day) (-0.9)<br>MIN: Anthony Edwards (out); Terrence Shannon Jr. (out); Donte DiVincenzo (out); Joan Beringer (out) (+1.1) | no edge | no edge | no edge |
+| 8:00 PM | SAC @ NOP | SAC 112, NOP 120 | NOP 73% | SAC +270 / NOP -270<br>posted SAC +250 / NOP -308 | NOP -8.2 / NOP -8.5 (fav covers 49%) | 231.5 / 231.5 (over 49%) | 97–127 / 105–134 | 4% | SAC: Keegan Murray (out) (-0.7)<br>NOP: Bryce McGowens (out) (+0.6) | no edge | no edge | no edge |
+| 8:00 PM | CHI @ SAS | CHI 105, SAS 118 | SAS 82% | CHI +445 / SAS -445<br>posted CHI +444 / SAS -599 | SAS -12.4 / SAS -12.5 (fav covers 49%) | 223.3 / 223.5 (over 49%) | 91–120 / 104–132 | 4% | CHI: Caleb Wilson (out); Noa Essengue (day-to-day) (+1.3)<br>SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.6) | no edge | no edge | no edge |
 
 ## Saturday, December 19
 
@@ -94,7 +94,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 15 | PHI | +0.4 | +0.4 | +0.5 | -0.1 | 97.5 | +0.1 | 1522 |
 | 16 | CLE | +0.3 | +0.3 | +1.6 | -1.3 | 101.5 | +0.1 | 1493 |
 | 17 | DEN | +0.2 | +0.2 | +1.3 | -1.1 | 103.0 | +0.5 | 1532 |
-| 18 | IND | +0.2 | +0.2 | +0.8 | -0.7 | 101.8 | +1.3 | 1460 |
+| 18 | IND | +0.2 | +0.2 | +0.8 | -0.7 | 101.8 | +0.8 | 1460 |
 | 19 | DAL | -0.1 | -0.1 | +0.1 | -0.2 | 99.5 | -0.3 | 1503 |
 | 20 | PHX | -0.4 | -0.4 | +0.8 | -1.2 | 97.5 | -0.2 | 1507 |
 | 21 | ATL | -1.7 | -1.8 | -1.9 | +0.2 | 104.6 | +1.2 | 1572 |
@@ -105,7 +105,7 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 26 | CHI | -4.4 | -4.5 | -2.3 | -2.1 | 102.5 | +1.3 | 1429 |
 | 27 | WAS | -5.1 | -5.2 | -2.1 | -3.0 | 100.8 | -0.2 | 1331 |
 | 28 | BKN | -5.4 | -5.3 | -1.7 | -3.8 | 96.6 | +1.0 | 1376 |
-| 29 | MIL | -6.6 | -6.8 | -2.3 | -4.3 | 102.9 | -0.7 | 1329 |
+| 29 | MIL | -6.6 | -6.8 | -2.3 | -4.3 | 102.9 | -0.4 | 1329 |
 | 30 | SAC | -8.4 | -8.5 | -4.5 | -3.9 | 101.8 | -0.7 | 1284 |
 
 ## Top players
