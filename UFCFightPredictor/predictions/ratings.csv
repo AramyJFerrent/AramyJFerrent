@@ -1,8 +1,8 @@
 fighter_id,name,division,rating,rd,ufc_record,last_fight,rank_score
 5d1b7e3dd9e11074,Manel Kape,Flyweight,1977.9,142.4,8-3,2026-06-20,1693.1
-17e97649403ba428,Joshua Van,Flyweight,1942.1,130.9,11-1,2026-09-19,1680.2
+17e97649403ba428,Joshua Van,Flyweight,1942.1,131.0,11-1,2026-09-19,1680.2
 792be9a24df82ed6,Brandon Moreno,Flyweight,1895.2,115.5,13-7-2,2026-12-12,1664.2
-a0f0004aadf10b71,Alexandre Pantoja,Flyweight,1894.3,119.3,14-5,2026-09-19,1655.8
+a0f0004aadf10b71,Alexandre Pantoja,Flyweight,1894.3,119.3,14-5,2026-09-19,1655.7
 4461d7e47375a895,Tatsuro Taira,Flyweight,1963.2,159.4,8-2,2026-05-09,1644.4
 98aa60cf58071fd6,Kyoji Horiguchi,Flyweight,1881.9,143.9,10-2,2026-11-21,1594.1
 8d3273573b85be09,Asu Almabayev,Flyweight,1825.3,141.8,7-2,2026-11-21,1541.8
@@ -13,7 +13,7 @@ ab2b4ff41d6ebe0f,Alex Perez,Flyweight,1717.0,127.3,8-7,2026-08-29,1462.3
 32ab52e5de93092d,Steve Erceg,Flyweight,1700.7,145.2,5-4,2026-07-25,1410.4
 c96d9178c9ed9e62,Tim Elliott,Flyweight,1648.4,125.4,11-12,2026-09-12,1397.6
 814e5233e2acf2ee,Charles Johnson,Flyweight,1633.6,119.8,9-8,2026-12-12,1393.9
-f00ac08ab056af5d,Tagir Ulanbekov,Flyweight,1739.3,173.3,6-2,2025-11-22,1392.6
+f00ac08ab056af5d,Tagir Ulanbekov,Flyweight,1739.3,173.4,6-2,2025-11-22,1392.6
 253076a23d03dcd0,Allan Nascimento,Flyweight,1798.1,205.4,4-2,2026-06-20,1387.3
 2fe9032955c2e013,Joseph Morales,Flyweight,1768.1,191.2,3-3,2026-09-12,1385.8
 bb2c3c3a466224af,Lone'er Kavanagh,Flyweight,1741.3,183.5,4-2,2026-10-24,1374.4
@@ -32,7 +32,7 @@ bb2c3c3a466224af,Lone'er Kavanagh,Flyweight,1741.3,183.5,4-2,2026-10-24,1374.4
 b1f21ce050035d58,Andre Lima,Flyweight,1660.3,228.5,5-1,2026-08-29,1203.3
 b671bdf981ad527d,HyunSung Park,Flyweight,1562.1,221.6,3-2,2025-10-18,1118.9
 b62d5280966b2460,Clayton Carpenter,Flyweight,1521.0,202.2,2-3,2026-05-09,1116.6
-6d68c1afe954f121,Ode Osbourne,Flyweight,1381.1,141.2,5-9,2026-10-31,1098.6
+6d68c1afe954f121,Ode Osbourne,Flyweight,1381.1,141.3,5-9,2026-10-31,1098.6
 53c10176e3bc7416,Felipe Bunes,Flyweight,1520.5,218.0,1-3,2026-02-28,1084.4
 c051c2e12d692b8a,Jesus Aguilar,Flyweight,1445.6,188.6,4-3,2026-03-07,1068.4
 5e9ca8dd7d783a75,Alden Coria,Flyweight,1558.1,261.6,3-1,2026-10-03,1034.8
@@ -47,12 +47,12 @@ c051c2e12d692b8a,Jesus Aguilar,Flyweight,1445.6,188.6,4-3,2026-03-07,1068.4
 077e3ace32b72be9,CJ Vergara,Flyweight,1281.7,192.3,3-5,2025-03-29,897.0
 f2900678e98f6d6a,Ronaldo Rodriguez,Flyweight,1434.9,275.2,2-1,2025-03-29,884.5
 798e48f9e7f6ba22,Carlos Hernandez,Flyweight,1310.6,223.5,3-4,2025-05-17,863.6
-9911989cf48b195d,Fabia Sintes,Flyweight,1644.9,397.2,1-0,2026-09-05,850.6
+9911989cf48b195d,Fabia Sintes,Flyweight,1644.9,397.2,1-0,2026-09-05,850.5
 5182316da3c1d891,Bilal Hasan,Flyweight,1509.0,347.0,1-1,2026-11-14,815.0
-e8fe9c15d348e778,Daniel Barez,Flyweight,1277.6,239.5,1-3,2026-05-16,798.7
+e8fe9c15d348e778,Daniel Barez,Flyweight,1277.6,239.5,1-3,2026-05-16,798.6
 e0d3d9b564f95635,Lucas Rocha,Flyweight,1395.7,308.5,1-1,2025-10-11,778.7
 b4ebc1539a08054b,Roque Conceicao,Flyweight,1551.8,387.2,1-0,2026-12-12,777.3
-0575068a0f83f963,Marcos Degli,Flyweight,1426.8,334.5,0-1,2026-11-07,757.7
+0575068a0f83f963,Marcos Degli,Flyweight,1426.8,334.6,0-1,2026-11-07,757.7
 2bd98ab77a8daa75,Stewart Nicoll,Flyweight,1140.2,253.8,0-4,2026-07-18,632.6
 e1f8beeb6d2d871a,Namsrai Batbayar,Flyweight,1298.5,334.3,0-1,2026-08-29,629.9
 22e3458965d5d08a,Michael Aljarouj,Flyweight,1355.1,397.2,0-1,2026-09-05,560.8
@@ -62,7 +62,7 @@ c03520b5c88ed6b4,Merab Dvalishvili,Bantamweight,2127.6,113.0,14-4,2026-10-24,190
 efb96bf3e9ada36f,Song Yadong,Bantamweight,2064.1,113.1,13-4-1,2026-08-29,1837.9
 65f09bacd3957381,Cory Sandhagen,Bantamweight,2059.4,116.5,11-6,2026-07-11,1826.5
 b50a426a33da0012,Sean O'Malley,Bantamweight,2058.6,122.6,12-3,2026-06-14,1813.4
-2b6fc1c02736833d,Umar Nurmagomedov,Bantamweight,2044.4,140.0,8-2,2026-08-29,1764.3
+2b6fc1c02736833d,Umar Nurmagomedov,Bantamweight,2044.4,140.1,8-2,2026-08-29,1764.3
 7c7332319c14094c,Marlon Vera,Bantamweight,1982.8,109.6,16-11,2026-09-19,1763.6
 bc711b6dd95c1af6,Mario Bautista,Bantamweight,2013.1,132.5,12-3,2026-07-11,1748.2
 aa72b0f831d0bfe5,Deiveson Figueiredo,Bantamweight,1927.3,102.7,14-8-1,2026-10-03,1721.8
@@ -95,7 +95,7 @@ da22387a0407a2dc,Da'Mon Blackshear,Bantamweight,1742.3,149.7,5-4-1,2025-07-26,14
 5fa2974cbd18e05c,John Castaneda,Bantamweight,1736.7,154.8,4-5-1,2026-09-26,1427.2
 1897b7b913736a7c,Alatengheili,Bantamweight,1671.3,147.9,6-4-1,2026-11-14,1375.5
 74939a16c7b56f33,Juan Diaz,Bantamweight,1912.0,280.9,2-0,2026-11-14,1350.2
-eb8d8c2a95cfccb8,Victor Henry,Bantamweight,1706.5,180.7,4-2,2025-04-05,1345.1
+eb8d8c2a95cfccb8,Victor Henry,Bantamweight,1706.5,180.7,4-2,2025-04-05,1345.0
 bbab3baf66128ae2,Javid Basharat,Bantamweight,1646.1,195.9,4-2,2026-02-07,1254.3
 faf317c665546a36,Santiago Luna,Bantamweight,1691.1,222.1,3-1,2026-11-21,1246.8
 4a6dff1b260bcf61,Aleksandre Topuria,Bantamweight,1768.1,261.5,2-1,2026-11-21,1245.1
@@ -108,12 +108,12 @@ d33da8a3d82bdb62,Kai Asakura,Bantamweight,1633.0,214.7,2-2,2026-08-29,1203.6
 a4dc0f2b95df4cc1,Bekzat Almakhan,Bantamweight,1649.7,230.5,1-3,2026-06-27,1188.7
 a54660deb6a8489c,Muin Gafurov,Bantamweight,1608.4,222.5,2-3,2026-02-07,1163.4
 37098a6e6c27fb66,Vince Morales,Bantamweight,1452.5,150.9,3-9,2026-05-02,1150.7
-874cfc98877daecd,Francesco Nuzzi,Bantamweight,1808.3,332.2,1-0,2026-08-29,1143.9
+874cfc98877daecd,Francesco Nuzzi,Bantamweight,1808.3,332.2,1-0,2026-08-29,1143.8
 0e46690e55a8df75,Timmy Cuamba,Bantamweight,1546.6,204.7,3-3,2026-10-17,1137.2
 7d420039bbfe7c1a,Aoriqileng,Bantamweight,1441.2,153.9,4-6,2026-08-29,1133.4
 1a2bf44edb8055b6,Serhiy Sidey,Bantamweight,1628.9,258.8,2-1,2025-05-03,1111.4
 7b433309b0fd12aa,Brad Katona,Bantamweight,1469.9,182.0,4-5,2025-05-10,1105.9
-b6c37948cb226e8c,Benardo Sopaj,Bantamweight,1610.3,256.9,2-1,2026-05-16,1096.4
+b6c37948cb226e8c,Benardo Sopaj,Bantamweight,1610.3,257.0,2-1,2026-05-16,1096.4
 93f9c19ae41d2a97,Pavel Andrusca,Bantamweight,1810.9,361.0,2-0,2026-12-05,1089.0
 3c8a5200436e19f3,Cameron Saaiman,Bantamweight,1530.2,221.9,3-3,2025-04-26,1086.4
 700a674c042b7a96,Cody Gibson,Bantamweight,1400.4,157.1,3-8,2026-07-25,1086.3
@@ -139,7 +139,7 @@ c7c39e2fb70248b3,Chad Anheliger,Bantamweight,1314.6,200.7,2-4,2026-10-17,913.2
 a24bc9922ee76e9f,Asaf Chopurov,Bantamweight,1525.1,333.4,0-1,2026-10-24,858.4
 x-adrian-luna-martinetti,Adrian Luna Martinetti,Bantamweight,1498.9,344.6,0-1,2026-04-25,809.7
 a54b961a1f8be1d5,John Garza,Bantamweight,1565.1,391.9,0-1,2026-07-11,781.3
-x-mahammadali-osmanli,Mahammadali Osmanli,Bantamweight,1487.4,375.7,0-2,2026-12-05,736.1
+x-mahammadali-osmanli,Mahammadali Osmanli,Bantamweight,1487.4,375.7,0-2,2026-12-05,736.0
 148bb103cfbf123e,Toshiomi Kazama,Bantamweight,1246.4,258.6,1-3,2025-08-09,729.2
 f7be1db194e03d7e,Pedro Falcao,Bantamweight,1382.0,328.5,0-2,2025-04-05,725.0
 d1053e55f00e53fe,AJ Cunningham,Bantamweight,1311.2,296.3,0-2,2025-03-15,718.6
@@ -168,7 +168,7 @@ b8bbdeff718dbb7d,Pat Sabatini,Featherweight,1968.2,150.4,9-2,2026-05-09,1667.5
 97cf1a2c7c5e7889,Steve Garcia,Featherweight,1931.5,141.9,8-3,2026-06-14,1647.7
 fba03cd6cc28dc41,Josh Emmett,Featherweight,1868.5,121.8,10-7,2026-03-14,1624.8
 751de04455cfaac0,Calvin Kattar,Featherweight,1878.1,129.2,7-8,2025-07-12,1619.7
-52c2ae6d2f2d2613,Youssef Zalal,Featherweight,1909.6,145.9,8-4-1,2026-04-25,1617.7
+52c2ae6d2f2d2613,Youssef Zalal,Featherweight,1909.6,146.0,8-4-1,2026-04-25,1617.7
 d247691a6c0e9034,Cub Swanson,Featherweight,1858.2,120.7,16-10,2026-04-11,1616.9
 18d01f7f8338ae72,Vinicius Oliveira,Featherweight,1952.2,171.6,5-1,2026-06-20,1609.0
 329e403448756217,Nathaniel Wood,Featherweight,1844.6,138.9,11-4,2026-09-05,1566.8
@@ -176,7 +176,7 @@ c0ac37a4a1133da9,Marcus McGhee,Featherweight,1905.2,191.2,6-1,2026-10-03,1522.8
 9560ff14eb3129f7,Giga Chikadze,Featherweight,1790.7,135.0,8-5,2026-09-19,1520.6
 ffe9703408fb5964,David Onama,Featherweight,1844.2,164.9,6-3,2025-11-01,1514.4
 e93b04e308913c2e,Dooho Choi,Featherweight,1783.9,150.0,6-4-1,2026-09-19,1483.8
-92a9aa9c93192871,Darren Elkins,Featherweight,1715.7,120.2,19-12,2026-08-08,1475.2
+92a9aa9c93192871,Darren Elkins,Featherweight,1715.7,120.3,19-12,2026-08-08,1475.2
 b1de86d835638319,Luke Riley,Featherweight,1940.3,235.3,4-0,2026-12-05,1469.7
 e0c6edcb5b5d0b90,Chepe Mariscal,Featherweight,1839.3,187.1,5-1,2025-11-15,1465.0
 8fd808923cffff82,Andre Fili,Featherweight,1655.3,112.2,14-13,2026-10-10,1430.9
@@ -198,7 +198,7 @@ ac026518a9b4dc0f,Jordan Leavitt,Featherweight,1679.3,163.3,6-4,2026-06-06,1352.8
 8d11d9c13e2ccdf7,Muhammad Naimov,Featherweight,1704.3,189.0,5-3,2026-09-05,1326.3
 98a58c26c5b1ed17,Patricio Freire,Featherweight,1942.1,313.3,1-1,2025-07-19,1315.5
 5537efc6e496dd84,Aaron Pico,Featherweight,1926.6,312.1,2-1,2026-10-24,1302.5
-f2f140ce7532e327,Gabriel Santos,Featherweight,1702.1,210.5,2-3,2026-12-05,1281.2
+f2f140ce7532e327,Gabriel Santos,Featherweight,1702.1,210.5,2-3,2026-12-05,1281.1
 d436f5d55156a521,Murtazali Magomedov,Featherweight,1834.6,282.4,2-0,2026-11-07,1269.7
 5b43d68174b6e2ab,Losene Keita,Featherweight,1762.4,261.4,1-2,2026-10-24,1239.5
 a9da3158dd2c2b5a,Jack Jenkins,Featherweight,1578.8,171.9,4-3,2026-08-29,1234.9
@@ -230,7 +230,7 @@ b909a9a9688b5284,Gabriel Miranda,Featherweight,1404.3,221.5,1-3,2025-03-29,961.3
 6142edbd477d20c9,Dakota Hope,Featherweight,1539.3,290.3,1-1,2026-10-31,958.6
 x-sean-king,Sean King III,Featherweight,1741.5,397.1,1-0,2026-09-12,947.2
 2b266e623e20737a,Rodrigo Vera,Featherweight,1741.5,397.6,1-0,2026-05-30,946.2
-0bc697c5936a2d0a,Trevor Peek,Featherweight,1358.1,215.9,2-4,2026-09-05,926.2
+0bc697c5936a2d0a,Trevor Peek,Featherweight,1358.1,216.0,2-4,2026-09-05,926.2
 c5ccd878231c5407,Ramon Taveras,Featherweight,1421.4,252.2,1-2,2025-09-27,917.0
 b701f095e6ccb149,Ollie Schmid,Featherweight,1569.6,333.7,1-1,2026-11-07,902.3
 c4d039123e62f6a9,Dennis Buzukja,Featherweight,1293.6,200.3,1-5,2026-08-01,893.1
@@ -252,7 +252,7 @@ cd3d7e37ff2d679c,Ricky Turcios,Featherweight,1176.5,217.1,2-4,2026-03-07,742.4
 6f81399074fcdbba,Anthony Romero,Featherweight,1402.4,383.8,0-1,2026-10-03,634.8
 7d4d7583df7eebf9,Carlos Calderon,Featherweight,1281.6,333.7,0-1,2026-11-07,614.2
 2dbc60c52de126d8,Harry Hardwick,Featherweight,1233.7,313.1,0-2,2026-03-14,607.6
-3753714927f18437,Mohammad Yahya,Featherweight,1123.4,263.9,0-3,2025-07-26,595.5
+3753714927f18437,Mohammad Yahya,Featherweight,1123.4,264.0,0-3,2025-07-26,595.5
 d958ed9e5a08c849,Ryan Kuse,Featherweight,1333.4,369.0,0-1,2026-08-22,595.4
 df619b9a86ce0a9a,Damien Anderson,Featherweight,1355.1,397.4,0-1,2026-07-18,560.3
 21b813b919776d90,Erik Silva,Featherweight,1070.7,296.0,0-3,2026-02-28,478.8
@@ -264,7 +264,7 @@ fd7ab338e4953644,Manolo Zecchini,Featherweight,1138.9,348.9,0-2,2026-04-04,441.1
 54f64b5e283b0ce7,Ilia Topuria,Lightweight,2273.5,148.8,9-1,2026-06-14,1975.9
 9e8f6c728eb01124,Justin Gaethje,Lightweight,2192.9,120.6,11-5,2026-06-14,1951.8
 07225ba28ae309b6,Charles Oliveira,Lightweight,2117.8,102.6,25-12,2026-12-12,1912.6
-eae48ff31db420c2,Arman Tsarukyan,Lightweight,2147.6,134.2,11-2,2026-09-19,1879.1
+eae48ff31db420c2,Arman Tsarukyan,Lightweight,2147.6,134.3,11-2,2026-09-19,1879.1
 029eaff01e6bb8f0,Dustin Poirier,Lightweight,2095.8,115.6,22-9,2025-07-19,1864.6
 7826923b47f8d72a,Paddy Pimblett,Lightweight,2119.0,144.2,8-1,2026-07-11,1830.7
 c2299ec916bc7c56,Benoit Saint Denis,Lightweight,2039.7,131.7,9-4,2026-07-11,1776.3
@@ -302,17 +302,17 @@ e132d47bd9efbbe0,Rafa Garcia,Lightweight,1778.9,134.8,7-5,2026-09-12,1509.3
 511e82663651438d,Michael Johnson,Lightweight,1720.8,114.2,16-16,2026-03-07,1492.4
 1d2d98ddd05b38fb,Axel Sola,Lightweight,1873.3,193.9,3-1,2026-09-05,1485.5
 5b86d491d63890c5,Ludovit Klein,Lightweight,1769.5,143.1,8-4-1,2026-08-01,1483.4
-ca28cdf526d6b6e9,Nurullo Aliev,Lightweight,1854.7,187.7,4-1,2026-10-24,1479.4
+ca28cdf526d6b6e9,Nurullo Aliev,Lightweight,1854.7,187.7,4-1,2026-10-24,1479.3
 48a9a128784d53d1,Elves Brener,Lightweight,1810.6,167.1,5-3,2026-12-05,1476.4
 d945aae53e3e54e6,Thiago Moises,Lightweight,1729.8,130.8,8-8,2026-04-18,1468.3
-d747eb273a40a920,Claudio Puelles,Lightweight,1796.3,166.4,5-4,2025-09-13,1463.4
+d747eb273a40a920,Claudio Puelles,Lightweight,1796.3,166.5,5-4,2025-09-13,1463.4
 de83f920fd302871,Tommy Gantt,Lightweight,2035.4,286.0,2-0,2026-09-12,1463.4
 18968f97ad34f15c,Jeremy Stephens,Lightweight,1717.6,129.0,15-20,2026-05-09,1459.6
 971246648e162f0d,Chase Hooper,Lightweight,1716.9,130.0,9-5,2026-12-12,1456.8
 94426bb170c88115,Sodiq Yusuff,Lightweight,1772.4,159.4,6-4,2025-05-17,1453.6
 b7b84ccd221be298,Nasrat Haqparast,Lightweight,1698.3,128.1,10-6,2026-08-22,1442.2
 b3cb9dfccff3be76,Salahdine Parnasse,Lightweight,2173.0,376.6,1-0,2026-09-05,1419.9
-aa171d55d4b5208f,Billy Quarantillo,Lightweight,1693.3,139.3,6-6,2026-08-08,1414.8
+aa171d55d4b5208f,Billy Quarantillo,Lightweight,1693.3,139.3,6-6,2026-08-08,1414.7
 c77a953488e5607d,Vinc Pichel,Lightweight,1719.3,154.6,7-5,2025-03-29,1410.2
 af65aa688d13eedf,Joe Solecki,Lightweight,1743.0,166.7,5-4,2025-01-11,1409.7
 07bc580bdf3eb9c8,Lance Gibson Jr.,Lightweight,1928.9,263.6,1-1,2026-03-28,1401.7
@@ -376,11 +376,11 @@ a72a2a769fa5a2be,Anshul Jubli,Lightweight,1131.2,325.1,1-2,2025-02-08,481.0
 dfcadfcbd3a3f097,Milos Janicic,Lightweight,1258.5,397.3,0-1,2026-08-01,463.9
 20d37922ba85e6fc,Artur Minev,Lightweight,1258.5,397.7,0-1,2026-05-16,463.2
 275aca31f61ba28c,Islam Makhachev,Welterweight,2277.5,117.2,18-1,2026-08-15,2043.1
-150ff4cc642270b9,Max Holloway,Welterweight,2189.9,106.3,24-9,2026-07-11,1977.4
+150ff4cc642270b9,Max Holloway,Welterweight,2189.9,106.3,24-9,2026-07-11,1977.3
 7ee0fd831c0fe7c3,Carlos Prates,Welterweight,2235.6,141.5,7-1,2026-05-02,1952.6
 c32aeb1a59e6272d,Michael Morales,Welterweight,2244.9,161.8,7-0,2025-11-15,1921.3
 442c9011034ae1fd,Ian Machado Garry,Welterweight,2178.4,130.2,11-2,2026-12-05,1918.1
-45f7cb591c3ab00b,Sean Brady,Welterweight,2132.1,131.7,9-2,2026-05-09,1868.6
+45f7cb591c3ab00b,Sean Brady,Welterweight,2132.1,131.8,9-2,2026-05-09,1868.6
 f1fac969a1d70b08,Leon Edwards,Welterweight,2096.5,122.8,14-5,2025-11-15,1851.0
 b1b0729d27936f2f,Belal Muhammad,Welterweight,2058.1,116.5,15-6,2026-06-06,1825.2
 6b453bc35a823c3f,Jack Della Maddalena,Welterweight,2096.2,141.0,8-2,2026-05-02,1814.1
@@ -395,12 +395,12 @@ c58f51dedb310998,Michael Chiesa,Welterweight,1973.6,118.7,15-7,2026-03-28,1736.2
 b9437600497350f3,Joaquin Buckley,Welterweight,1975.4,120.0,11-7,2026-10-17,1735.4
 c6aee362c7a7d482,Randy Brown,Welterweight,1929.9,109.5,14-9,2026-10-31,1710.9
 681399317dbf4701,Uros Medic,Welterweight,1968.1,130.3,8-3-1,2026-11-14,1707.5
-fd55393021a8c255,Gunnar Nelson,Welterweight,1989.9,142.1,10-6,2025-03-22,1705.8
+fd55393021a8c255,Gunnar Nelson,Welterweight,1989.9,142.1,10-6,2025-03-22,1705.7
 b997be68943010fc,Geoff Neal,Welterweight,1958.5,127.1,8-6,2026-02-21,1704.4
 58bbef3770bb2dfc,Joel Alvarez,Welterweight,1973.5,140.9,8-4,2026-08-15,1691.8
-85497ffd934ecf7e,Jacobe Smith,Welterweight,2091.5,202.2,5-0,2026-10-31,1687.1
+85497ffd934ecf7e,Jacobe Smith,Welterweight,2091.5,202.2,5-0,2026-10-31,1687.0
 8f765fd5775a8873,Rinat Fakhretdinov,Welterweight,2039.3,181.2,6-0-1,2025-09-06,1676.9
-0a1942069c9ad6b6,Jack Hermansson,Welterweight,1906.5,125.5,11-8,2025-11-22,1655.6
+0a1942069c9ad6b6,Jack Hermansson,Welterweight,1906.5,125.5,11-8,2025-11-22,1655.5
 8a1f3b5c526cd6e6,Daniel Rodriguez,Welterweight,1900.3,123.0,10-5,2026-08-01,1654.2
 d66a46de8d705353,Jeremiah Wells,Welterweight,2017.5,182.6,6-2,2026-08-15,1652.4
 6d1bffff14897645,Santiago Ponzinibbio,Welterweight,1886.0,119.4,12-9,2026-07-25,1647.1
@@ -420,7 +420,7 @@ cdb96af67d096b1e,Alex Morono,Welterweight,1787.9,115.8,13-10,2026-02-07,1556.2
 8e382b585a92affe,Phil Rowe,Welterweight,1846.5,163.6,4-5,2026-02-21,1519.3
 64facb6cc564262d,Punahele Soriano,Welterweight,1768.8,145.8,7-5,2026-09-05,1477.2
 a3dda21be645be93,Jean-Paul Lebosnoyani,Welterweight,2057.9,290.8,3-0,2026-10-31,1476.3
-d8da10db80131bec,Niko Price,Welterweight,1706.8,119.6,9-11,2026-10-10,1467.6
+d8da10db80131bec,Niko Price,Welterweight,1706.8,119.6,9-11,2026-10-10,1467.5
 c68c68efaa5ca6ef,Chidi Njokuani,Welterweight,1753.1,143.9,6-5,2026-08-15,1465.3
 a53d30163304aa6e,Carlston Harris,Welterweight,1788.9,164.6,4-4,2026-05-30,1459.6
 40f3cb27fc7305a1,Themba Gorimbo,Welterweight,1767.4,165.7,4-4,2026-05-02,1436.0
@@ -441,7 +441,7 @@ feedf3053472fe56,Charles Radtke,Welterweight,1708.9,166.6,5-3,2026-11-14,1375.6
 6b56e94a59b7b134,Oban Elliott,Welterweight,1632.4,214.3,3-3,2026-08-01,1203.9
 x-jose-souza,Jose Souza,Welterweight,1852.8,333.2,2-0,2026-11-07,1186.5
 e803242fb2e41112,Islam Dulatov,Welterweight,1758.2,289.0,1-1,2026-12-05,1180.2
-dda15dbfafb792df,Kevin Jousset,Welterweight,1638.2,231.3,2-2,2025-02-08,1175.5
+dda15dbfafb792df,Kevin Jousset,Welterweight,1638.2,231.4,2-2,2025-02-08,1175.5
 9fe7af8b3fbe00a0,Preston Parsons,Welterweight,1581.4,209.6,2-4,2025-01-11,1162.2
 31dbfbe4e7a6727c,Trey Waters,Welterweight,1662.0,265.2,2-1,2025-09-06,1131.7
 a69a7120cf26669d,Levan Chokheli,Welterweight,1750.1,313.5,2-0,2026-12-05,1123.2
@@ -463,7 +463,7 @@ e0664abaa023fd6f,Ding Meng,Welterweight,1394.1,339.7,0-2,2026-08-29,714.7
 9eed2bcc9e0b92af,Leon Shahbazyan,Welterweight,1204.9,341.2,0-2,2026-10-10,522.5
 feef5f8f5629e5e7,Theodor Berggren,Welterweight,1161.7,326.2,0-2,2026-10-31,509.3
 4729c93ba705a3bf,Kiefer Crosbie,Welterweight,1073.3,299.6,0-3,2025-08-23,474.0
-4b85abc5abbe657c,Jefferson Nascimento,Welterweight,1258.5,397.5,0-1,2026-06-27,463.6
+4b85abc5abbe657c,Jefferson Nascimento,Welterweight,1258.5,397.5,0-1,2026-06-27,463.5
 0d7b51c9d2649a6e,Dricus Du Plessis,Middleweight,2230.9,127.2,10-1,2026-07-18,1976.5
 767755fd74662dbf,Khamzat Chimaev,Middleweight,2254.7,139.4,9-1,2026-05-09,1975.9
 f1b2aa7853d1ed6e,Kamaru Usman,Middleweight,2180.8,120.6,16-4,2026-07-18,1939.6
@@ -478,18 +478,18 @@ a67d071163962af8,Michael Page,Middleweight,2140.6,178.6,5-1,2026-09-05,1783.4
 b07aed698fba8624,Ikram Aliskerov,Middleweight,2078.5,152.4,6-1,2026-11-21,1773.6
 13a0275fa13c4d26,Jared Cannonier,Middleweight,1971.5,111.9,11-11,2026-11-21,1747.7
 6d4b63c767106d3a,Vicente Luque,Middleweight,1966.9,110.7,17-9,2026-08-15,1745.5
-093e1f5bb73850be,Anthony Hernandez,Middleweight,1991.3,128.5,9-4,2026-08-22,1734.2
-8c0580d4fff106c1,Kelvin Gastelum,Middleweight,1959.2,114.9,14-11,2026-04-11,1729.5
+093e1f5bb73850be,Anthony Hernandez,Middleweight,1991.3,128.6,9-4,2026-08-22,1734.2
+8c0580d4fff106c1,Kelvin Gastelum,Middleweight,1959.2,114.9,14-11,2026-04-11,1729.4
 36b8f265bcd1b7a4,Abus Magomedov,Middleweight,1998.6,145.1,6-3,2026-10-24,1708.4
 a93f94c923c3a9cb,Christian Leroy Duncan,Middleweight,1947.0,133.3,8-3,2026-10-10,1680.5
 9d83f6da776ff7d6,Roman Kopylov,Middleweight,1936.0,129.9,9-5,2026-12-05,1676.1
-35673bf5204524ee,Bo Nickal,Middleweight,2003.2,169.9,6-1,2026-06-14,1663.4
-7acbb0972e75281a,Marvin Vettori,Middleweight,1870.6,117.2,9-9-1,2026-10-03,1636.1
+35673bf5204524ee,Bo Nickal,Middleweight,2003.2,169.9,6-1,2026-06-14,1663.3
+7acbb0972e75281a,Marvin Vettori,Middleweight,1870.6,117.3,9-9-1,2026-10-03,1636.1
 06734ca9d88dec3a,Shara Magomedov,Middleweight,1971.9,180.2,6-1,2026-06-27,1611.5
 4144798612ef96e5,Edmen Shahbazyan,Middleweight,1830.7,122.7,10-6,2026-09-19,1585.4
 0d65c432720accb9,Michal Oleksiejczuk,Middleweight,1794.3,115.2,10-8,2026-06-27,1563.9
 7674b836ce0698a0,Yousri Belgaroui,Middleweight,2065.6,255.5,3-1,2026-11-14,1554.6
-6a96ad1bc34fb113,Ismail Naurdiev,Middleweight,1876.5,163.7,5-3,2026-10-03,1549.1
+6a96ad1bc34fb113,Ismail Naurdiev,Middleweight,1876.5,163.7,5-3,2026-10-03,1549.0
 1e719d4b676dc19a,Brunno Ferreira,Middleweight,1827.8,143.9,6-5,2026-09-19,1540.0
 595db60957de51d3,Michel Pereira,Middleweight,1795.1,128.4,10-6,2026-06-27,1538.3
 0c6d9ea8306c029e,Brad Tavares,Middleweight,1752.8,115.4,16-12,2026-03-14,1522.1
@@ -504,10 +504,10 @@ d4270315cbcf2569,Jacob Malkoun,Middleweight,1753.2,165.9,6-4,2026-10-24,1421.5
 71505842fb6455c3,Dustin Stoltzfus,Middleweight,1745.5,163.1,4-7,2026-08-15,1419.4
 260e9e0d4954aea6,Rodolfo Vieira,Middleweight,1697.7,150.0,7-5,2026-09-26,1397.8
 d6c0cdd7e467c440,Kyle Daukaus,Middleweight,1691.3,149.6,4-6,2026-10-17,1392.2
-f14f644d41ade29f,Cody Brundage,Middleweight,1662.3,135.8,6-8-1,2026-05-16,1390.7
+f14f644d41ade29f,Cody Brundage,Middleweight,1662.3,135.8,6-8-1,2026-05-16,1390.6
 147e70aa6cc48cfc,Tresean Gore,Middleweight,1741.9,185.1,4-4,2026-08-15,1371.8
 12ebd7d157e91701,Bruno Silva,Middleweight,1663.5,147.1,4-7,2025-05-10,1369.2
-2f815ed5f8278ba6,Ateba Gautier,Middleweight,1779.9,205.6,5-1,2026-10-03,1368.7
+2f815ed5f8278ba6,Ateba Gautier,Middleweight,1779.9,205.6,5-1,2026-10-03,1368.6
 eae431e70064e046,Abdul Razak Alhassan,Middleweight,1691.7,164.0,6-7,2025-01-11,1363.7
 e463ce0a2ca474f4,Ryan Gandra,Middleweight,1869.2,254.7,3-0,2026-09-19,1359.8
 5f61780fe5e9b6d0,Andre Petroski,Middleweight,1631.7,136.0,9-5,2026-11-07,1359.7
@@ -535,7 +535,7 @@ d5bab53a1a603aac,Ryan Loder,Middleweight,1491.3,262.8,1-2,2025-11-22,965.8
 b12fb759e02378de,Gilbert Urbina,Middleweight,1431.7,237.9,2-3,2026-08-01,955.8
 b7c5eb7cdbac6a63,Danny Barlow,Middleweight,1420.5,250.3,2-2,2025-10-18,919.8
 312f7d7b2b2f7de4,Djorden Santos,Middleweight,1433.1,272.3,1-3,2026-09-12,888.4
-x-joe-kropschot,Joe Kropschot,Middleweight,1636.2,377.3,1-0,2026-10-31,881.5
+x-joe-kropschot,Joe Kropschot,Middleweight,1636.2,377.4,1-0,2026-10-31,881.5
 x-matthieu-letho-duclos,Matthieu Letho-Duclos,Middleweight,1644.9,396.8,1-0,2026-12-05,851.4
 6967153c7edb4d87,Ozzy Diaz,Middleweight,1378.4,271.3,1-3,2026-09-19,835.8
 3cc506f115cbb9d5,Mantas Kondratavicius,Middleweight,1360.1,272.8,1-1,2026-11-07,814.5
@@ -554,7 +554,7 @@ x-yisak-lee,YiSak Lee,Middleweight,1258.5,397.6,0-1,2026-05-30,463.3
 x-ben-johnston,Ben Johnston,Middleweight,1122.6,388.2,0-1,2026-05-02,346.1
 cd0dfd9846bd03b9,Julien Leblanc,Middleweight,1012.3,335.7,0-2,2026-10-17,340.9
 d802174b0c0c1f4e,Magomed Ankalaev,Light Heavyweight,2187.6,121.4,13-2-1,2026-07-25,1944.7
-e1147d3d2dabe1ce,Robert Whittaker,Light Heavyweight,2155.4,115.7,18-7,2026-07-11,1924.0
+e1147d3d2dabe1ce,Robert Whittaker,Light Heavyweight,2155.4,115.7,18-7,2026-07-11,1923.9
 9014c02eff8b3d62,Carlos Ulberg,Light Heavyweight,2125.8,137.0,10-1,2026-04-11,1851.7
 2e5c2aa8e4ab9d82,Paulo Costa,Light Heavyweight,2106.5,134.6,8-4,2026-04-11,1837.4
 2e19380f34871c6a,Dominick Reyes,Light Heavyweight,2062.3,118.6,11-5,2026-10-24,1825.1
@@ -578,9 +578,9 @@ fdd22e895a70e4a8,Damian Pinas,Light Heavyweight,2038.1,253.1,4-0,2026-12-12,1532
 70e1f8a821b72c8b,Jimmy Crute,Light Heavyweight,1804.3,142.9,6-4-2,2025-09-27,1518.6
 6ac9bc2953c47345,Gerald Meerschaert,Light Heavyweight,1696.8,105.9,12-15,2026-10-10,1485.0
 476fe566d2df676e,Modestas Bukauskas,Light Heavyweight,1737.6,129.5,9-5,2026-09-05,1478.7
-cd13728ae1151f46,Ion Cutelaba,Light Heavyweight,1695.1,116.4,9-12-1,2026-12-05,1462.2
+cd13728ae1151f46,Ion Cutelaba,Light Heavyweight,1695.1,116.5,9-12-1,2026-12-05,1462.2
 x-muhammad-saidov,Muhammad Saidov,Light Heavyweight,2186.7,381.0,1-0,2026-07-25,1424.7
-1c23ec2f1b71be40,Iwo Baraniewski,Light Heavyweight,1829.4,216.4,3-1,2026-09-19,1396.5
+1c23ec2f1b71be40,Iwo Baraniewski,Light Heavyweight,1829.4,216.5,3-1,2026-09-19,1396.5
 8a65fd9ba31fd3f7,Zhang Mingyang,Light Heavyweight,1779.2,192.3,3-2,2026-05-30,1394.7
 f5d82eccdea4e2dd,Christian Edwards,Light Heavyweight,1844.8,263.3,1-1,2026-09-26,1318.2
 6add18754930182b,Julius Walker,Light Heavyweight,1702.4,205.4,2-3,2026-10-10,1291.7
@@ -632,18 +632,18 @@ e2f6b2769aaedd6c,Serghei Spivac,Heavyweight,1902.3,125.4,9-7,2026-08-22,1651.5
 a67f5afa8d6a1b80,Ryan Spann,Heavyweight,1857.8,123.3,10-7,2026-09-05,1611.1
 39d309957c5c210d,Mario Pinto,Heavyweight,2005.9,211.1,4-0,2026-09-05,1583.7
 c62fbc117d57b943,Tai Tuivasa,Heavyweight,1831.5,128.8,8-11,2026-09-19,1573.9
-71171fc96445bf65,Vitor Petrino,Heavyweight,1844.3,143.8,8-2,2026-08-22,1556.6
+71171fc96445bf65,Vitor Petrino,Heavyweight,1844.3,143.9,8-2,2026-08-22,1556.6
 f5779a2303ed76ec,Valter Walker,Heavyweight,1918.0,186.1,5-1,2026-07-25,1545.7
-17923f676f100e16,Tallison Teixeira,Heavyweight,1886.3,183.2,3-2,2026-11-21,1520.0
+17923f676f100e16,Tallison Teixeira,Heavyweight,1886.3,183.2,3-2,2026-11-21,1519.9
 6747ccd6d1acd266,Shamil Gaziev,Heavyweight,1797.9,152.9,4-4,2026-11-21,1492.1
 d0fd0d9ee560dae7,Brando Pericic,Heavyweight,1999.4,262.6,3-0,2026-05-02,1474.1
 8667caa0451d245b,Kennedy Nzechukwu,Heavyweight,1701.0,124.5,8-7-1,2026-08-22,1452.0
-04c8b08b16a5b99e,Tanner Boser,Heavyweight,1737.0,151.0,6-6,2026-10-17,1435.0
+04c8b08b16a5b99e,Tanner Boser,Heavyweight,1737.0,151.0,6-6,2026-10-17,1434.9
 0d5cc0170c1a7e71,Mick Parkin,Heavyweight,1769.4,187.7,4-2,2026-10-03,1393.9
 x-tyrell-fortune,Tyrell Fortune,Heavyweight,1969.2,314.6,1-1,2026-07-25,1340.1
 8eb046f83e82bf26,Martin Buday,Heavyweight,1718.9,192.2,7-1,2025-07-26,1334.4
 1a97a3ef4c758fae,Gokhan Saricam,Heavyweight,1961.1,342.8,1-0,2026-04-18,1275.5
-764d39074a352e33,Thomas Petersen,Heavyweight,1600.6,171.8,4-4,2026-11-07,1257.1
+764d39074a352e33,Thomas Petersen,Heavyweight,1600.6,171.8,4-4,2026-11-07,1257.0
 7d8435c56043b0ae,Ante Delija,Heavyweight,1742.3,263.6,1-2,2026-02-21,1215.2
 25f9a5f3e8a52618,Jhonata Diniz,Heavyweight,1570.9,183.2,3-3,2026-10-17,1204.4
 1a9480fc288e55d7,Don'Tale Mayes,Heavyweight,1520.1,163.7,4-7,2025-05-03,1192.7
@@ -652,7 +652,7 @@ da7f113b5ea39c43,Mohammed Usman,Heavyweight,1618.7,217.0,4-2,2025-06-21,1184.7
 e13abac8089a801a,Justin Tafa,Heavyweight,1536.1,180.0,4-5,2025-02-08,1176.1
 b34976c022b24568,Anthony Wint,Heavyweight,1859.3,345.3,2-0,2026-10-03,1168.7
 4e30f2761b6bd3b5,Jose Montanha,Heavyweight,1877.4,364.9,1-0,2026-08-08,1147.5
-e56cee1ad697db04,Steven Asplund,Heavyweight,1630.7,244.8,2-1,2026-08-08,1141.2
+e56cee1ad697db04,Steven Asplund,Heavyweight,1630.7,244.8,2-1,2026-08-08,1141.1
 3329d692aea4dc28,Hamdy Abdelwahab,Heavyweight,1576.1,237.2,2-1,2025-10-25,1101.7
 095854a135e6db55,Marcus Buchecha,Heavyweight,1538.5,244.5,0-2-1,2026-04-25,1049.5
 140567899d98978a,Robelis Despaigne,Heavyweight,1529.7,241.8,2-2,2026-09-19,1046.2
@@ -661,7 +661,7 @@ f41b9f5efc7162d6,Jamal Pogues,Heavyweight,1511.7,266.9,2-2,2025-02-01,978.0
 cdb7b38b1b357f26,Louie Sutherland,Heavyweight,1541.2,285.0,1-3,2026-08-08,971.1
 6188ad39d85a8bf8,Joel Faglier,Heavyweight,1741.5,397.0,1-0,2026-10-17,947.5
 182a73d5b4e57871,Jovan Leka,Heavyweight,1741.5,397.3,1-0,2026-08-01,946.8
-0c25d0a5e8cdbf19,Lukasz Brzeski,Heavyweight,1363.6,213.7,1-6,2025-07-19,936.3
+0c25d0a5e8cdbf19,Lukasz Brzeski,Heavyweight,1363.6,213.7,1-6,2025-07-19,936.2
 ba15006c804a8de0,Guilherme Pat,Heavyweight,1423.0,249.5,1-2,2026-08-08,923.9
 b5c19c34f12c917e,Denzel Freeman,Heavyweight,1488.0,327.1,1-1,2026-01-24,833.9
 0f3a990526c5e706,Sean Sharaf,Heavyweight,1378.1,283.2,1-2,2026-09-19,811.6
@@ -676,10 +676,10 @@ e9f9add1481fc11c,Javad Mahjoub,Heavyweight,1258.5,397.0,0-1,2026-10-17,464.6
 56bf3ed155bd0fcd,Alexander Poppeck,Heavyweight,1258.5,397.3,0-1,2026-08-01,463.9
 6a311920edd73c85,Max Gimenis,Heavyweight,1258.5,398.5,0-1,2025-11-08,461.4
 87e4a3a5080ee7ce,Elisha Ellison,Heavyweight,1140.2,346.5,0-2,2026-07-11,447.3
-b08012bbe542592a,Tatiana Suarez,Women's Strawweight,2021.5,148.0,10-1,2026-11-07,1725.6
+b08012bbe542592a,Tatiana Suarez,Women's Strawweight,2021.5,148.0,10-1,2026-11-07,1725.5
 7dda2cf308f24a02,Virna Jandiroba,Women's Strawweight,1833.6,121.7,9-5,2026-11-07,1590.2
 7447e9f28508106a,Mackenzie Dern,Women's Strawweight,1797.2,115.8,12-5,2026-08-15,1565.6
-38c7f72747f4f712,Gillian Robertson,Women's Strawweight,1784.9,116.5,14-7,2026-08-15,1552.0
+38c7f72747f4f712,Gillian Robertson,Women's Strawweight,1784.9,116.5,14-7,2026-08-15,1551.9
 6a1901c62ab3870f,Jessica Andrade,Women's Strawweight,1752.7,111.1,17-13,2025-08-16,1530.6
 3df5493bb279226f,Amanda Lemos,Women's Strawweight,1737.1,119.3,9-7,2026-08-08,1498.4
 c41d426cc7326d1b,Yan Xiaonan,Women's Strawweight,1744.2,126.7,9-5,2026-08-29,1490.8
@@ -688,7 +688,7 @@ cffb87059e645bd1,Denise Gomes,Women's Strawweight,1774.0,149.6,7-2,2026-08-29,14
 d25240135aee03e5,Tabatha Ricci,Women's Strawweight,1725.2,127.6,7-5,2026-07-18,1470.0
 31ef8b67e13495b3,Tecia Pennington,Women's Strawweight,1727.9,129.2,11-8,2025-11-08,1469.5
 745fa7b605f8e2da,Fatima Kline,Women's Strawweight,1802.2,186.1,4-1,2026-07-18,1430.0
-beecb672a279223e,Amanda Ribas,Women's Strawweight,1680.7,132.0,7-6,2025-07-26,1416.6
+beecb672a279223e,Amanda Ribas,Women's Strawweight,1680.7,132.1,7-6,2025-07-26,1416.6
 f0feeb2192937424,Angela Hill,Women's Strawweight,1629.4,106.9,15-16,2026-12-12,1415.5
 abcf2cc6efc42031,Iasmin Lucindo,Women's Strawweight,1712.8,154.2,6-2,2026-10-24,1404.4
 8e5d953bdb9ae5e7,Loopy Godinez,Women's Strawweight,1646.7,122.1,10-6,2026-10-10,1402.4
@@ -701,10 +701,10 @@ d7c3816669784109,Karolina Kowalkiewicz,Women's Strawweight,1487.9,130.0,9-10,202
 1b35af4d1529adf6,Stephanie Luciano,Women's Strawweight,1711.4,242.2,3-1,2026-08-01,1227.1
 abb68e3c7ca128f2,Julia Polastri,Women's Strawweight,1575.6,174.9,3-3,2026-08-29,1225.8
 a3a542074109b347,Luana Pinheiro,Women's Strawweight,1512.3,162.7,3-4,2025-05-17,1186.8
-e94085e821bd81de,Sam Hughes,Women's Strawweight,1473.1,151.3,6-6,2026-03-14,1170.4
+e94085e821bd81de,Sam Hughes,Women's Strawweight,1473.1,151.4,6-6,2026-03-14,1170.4
 43a59ce3bb40449e,Mizuki,Women's Strawweight,1627.2,231.8,3-1,2025-10-25,1163.5
 51018a31ddf31eb2,Molly McCann,Women's Strawweight,1445.4,152.0,7-7,2025-03-22,1141.4
-4e30e4250cb08b61,Loma Lookboonmee,Women's Strawweight,1449.8,158.7,7-4,2026-05-30,1132.5
+4e30e4250cb08b61,Loma Lookboonmee,Women's Strawweight,1449.8,158.7,7-4,2026-05-30,1132.4
 40cb680ae1cd331f,Yazmin Jauregui,Women's Strawweight,1506.6,193.9,4-2,2026-09-26,1118.7
 cfbb3edab781dfd2,Shanelle Dyer,Women's Strawweight,1586.7,239.3,2-1,2026-12-12,1108.1
 87f8699fdcc2c404,Alice Ardelean,Women's Strawweight,1513.8,211.8,3-2,2026-05-16,1090.1
@@ -735,15 +735,15 @@ efc67b07eed39794,Istela Nunes,Women's Strawweight,1074.5,245.2,0-5,2025-04-05,58
 262d32ebda89efc4,Natalia Silva,Women's Flyweight,2007.0,156.0,9-0,2026-10-03,1695.0
 34ff304266360297,Manon Fiorot,Women's Flyweight,1961.4,144.5,8-2,2026-09-12,1672.3
 47b63240018d5d86,Rose Namajunas,Women's Flyweight,1914.2,122.6,12-7,2026-01-24,1669.0
-e8b731feff72294b,Alexa Grasso,Women's Flyweight,1888.9,123.2,10-5-1,2026-09-12,1642.5
+e8b731feff72294b,Alexa Grasso,Women's Flyweight,1888.9,123.2,10-5-1,2026-09-12,1642.4
 a9e260472d321361,Jasmine Jasudavicius,Women's Flyweight,1891.2,130.1,10-3,2026-10-17,1631.0
 6a740daf1b279661,Maycee Barber,Women's Flyweight,1803.5,134.1,10-3,2026-03-28,1535.2
 e872e9a9a902c045,Katlyn Cerminara,Women's Flyweight,1744.4,131.5,12-6,2026-10-17,1481.4
 f29a6350c69f4a33,Miranda Maverick,Women's Flyweight,1760.6,144.5,8-4,2025-06-14,1471.5
 36541f1e6c5d4955,Viviane Araujo,Women's Flyweight,1712.3,133.5,7-6,2025-06-28,1445.3
 04835018f90b118c,Casey O'Neill,Women's Flyweight,1753.5,155.8,7-2,2026-09-19,1441.9
-9d62c2d8ee151f08,Karine Silva,Women's Flyweight,1733.1,151.6,6-3,2026-11-07,1430.0
-68d4a891e5cf2029,Tracy Cortez,Women's Flyweight,1718.4,154.5,6-3,2026-07-11,1409.5
+9d62c2d8ee151f08,Karine Silva,Women's Flyweight,1733.1,151.6,6-3,2026-11-07,1429.9
+68d4a891e5cf2029,Tracy Cortez,Women's Flyweight,1718.4,154.5,6-3,2026-07-11,1409.4
 2997e7fe3c9d3d4a,Wang Cong,Women's Flyweight,1718.5,169.3,5-2,2026-10-03,1379.9
 05fa626cb33d15b8,Andrea Lee,Women's Flyweight,1627.0,133.9,5-9,2025-03-01,1359.1
 6fd953151d981979,JJ Aldrich,Women's Flyweight,1608.2,128.2,11-7,2026-09-12,1351.8
@@ -774,7 +774,7 @@ c3d2b9bcb4cead6b,Yuneisy Duben,Women's Flyweight,1260.5,332.2,0-2,2026-06-06,596
 1af1170ed937cba7,Kayla Harrison,Women's Bantamweight,2165.0,200.7,4-0,2026-11-14,1763.7
 80fa8218c99f9c58,Amanda Nunes,Women's Bantamweight,1981.3,140.1,16-3,2026-11-14,1701.2
 5078e1dacf9d25f4,Luana Santos,Women's Bantamweight,1846.0,161.8,7-1,2026-10-31,1522.4
-b9706f80d005036c,Ketlen Vieira,Women's Bantamweight,1772.8,125.6,10-5,2026-05-16,1521.6
+b9706f80d005036c,Ketlen Vieira,Women's Bantamweight,1772.8,125.6,10-5,2026-05-16,1521.5
 3253b16d38ae087d,Julianna Pena,Women's Bantamweight,1821.3,153.9,8-4,2025-06-07,1513.5
 eff9074bc066f0f2,Bia Mesquita,Women's Bantamweight,1952.6,228.4,4-0,2026-11-14,1495.8
 d3f5d33d61cd00c9,Norma Dumont,Women's Bantamweight,1743.1,130.5,9-4,2026-09-26,1482.1
