@@ -395,9 +395,9 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910127,2027,R,2026-12-17 01:00:00+00:00,OKC,SAC,113.0,102.0,4.0,False,Paycom Center,Oklahoma City,OK
 401910128,2027,R,2026-12-17 01:30:00+00:00,HOU,MIL,122.0,111.0,4.0,False,Toyota Center (Houston),Houston,TX
 401910129,2027,R,2026-12-17 02:47:00+00:00,MIN,LAL,118.0,121.0,4.0,False,Target Center,Minneapolis,MN
-401910130,2027,R,2026-12-18 00:00:00+00:00,IND,POR,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401910131,2027,R,2026-12-18 00:00:00+00:00,PHI,DAL,,,,False,Xfinity Mobile Arena,Philadelphia,PA
-401910132,2027,R,2026-12-18 02:00:00+00:00,DEN,ATL,,,,False,Ball Arena,Denver,CO
+401910130,2027,R,2026-12-18 00:00:00+00:00,IND,POR,100.0,108.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401910131,2027,R,2026-12-18 00:00:00+00:00,PHI,DAL,111.0,108.0,4.0,False,Xfinity Mobile Arena,Philadelphia,PA
+401910132,2027,R,2026-12-18 02:00:00+00:00,DEN,ATL,115.0,122.0,4.0,False,Ball Arena,Denver,CO
 401910133,2027,R,2026-12-19 00:00:00+00:00,CHA,OKC,,,,False,Spectrum Center,Charlotte,NC
 401910135,2027,R,2026-12-19 00:00:00+00:00,WAS,NYK,,,,False,Capital One Arena,Washington,DC
 401910139,2027,R,2026-12-19 00:00:00+00:00,TOR,GSW,,,,False,Scotiabank Arena,Toronto,ON
