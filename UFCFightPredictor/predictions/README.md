@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Thu Dec 17, 2026 01:37 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Fri Dec 18, 2026 01:22 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -106,7 +106,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 5 | Curtis Blaydes | 2161 | 240 | 15-6 | 2026-09-12 |
 | Women's Strawweight | 1 | Tatiana Suarez | 2021 | 296 | 10-1 | 2026-11-07 |
 |  | 2 | Virna Jandiroba | 1834 | 243 | 9-5 | 2026-11-07 |
-|  | 3 | Mackenzie Dern | 1797 | 231 | 12-5 | 2026-08-15 |
+|  | 3 | Mackenzie Dern | 1797 | 232 | 12-5 | 2026-08-15 |
 |  | 4 | Gillian Robertson | 1785 | 233 | 14-7 | 2026-08-15 |
 |  | 5 | Jessica Andrade | 1753 | 222 | 17-13 | 2025-08-16 |
 | Women's Flyweight | 1 | Valentina Shevchenko | 1998 | 256 | 15-3-1 | 2025-11-15 |
