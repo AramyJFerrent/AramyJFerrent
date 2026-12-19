@@ -398,18 +398,18 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910130,2027,R,2026-12-18 00:00:00+00:00,IND,POR,100.0,108.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
 401910131,2027,R,2026-12-18 00:00:00+00:00,PHI,DAL,111.0,108.0,4.0,False,Xfinity Mobile Arena,Philadelphia,PA
 401910132,2027,R,2026-12-18 02:00:00+00:00,DEN,ATL,115.0,122.0,4.0,False,Ball Arena,Denver,CO
-401910133,2027,R,2026-12-19 00:00:00+00:00,CHA,OKC,,,,False,Spectrum Center,Charlotte,NC
-401910135,2027,R,2026-12-19 00:00:00+00:00,WAS,NYK,,,,False,Capital One Arena,Washington,DC
-401910139,2027,R,2026-12-19 00:00:00+00:00,TOR,GSW,,,,False,Scotiabank Arena,Toronto,ON
-401910136,2027,R,2026-12-19 00:30:00+00:00,BOS,UTA,,,,False,TD Garden,Boston,MA
-401910137,2027,R,2026-12-19 00:30:00+00:00,BKN,ORL,,,,False,Barclays Center,Brooklyn,NY
-401910138,2027,R,2026-12-19 00:30:00+00:00,DET,CLE,,,,False,Little Caesars Arena,Detroit,MI
-401910134,2027,R,2026-12-19 01:00:00+00:00,MIA,LAC,,,,False,Kaseya Center,Miami,FL
-401910140,2027,R,2026-12-19 01:00:00+00:00,MEM,HOU,,,,False,FedExForum,Memphis,TN
-401910141,2027,R,2026-12-19 01:00:00+00:00,MIL,PHX,,,,False,Fiserv Forum,Milwaukee,WI
-401910142,2027,R,2026-12-19 01:00:00+00:00,MIN,LAL,,,,False,Target Center,Minneapolis,MN
-401910143,2027,R,2026-12-19 01:00:00+00:00,NOP,SAC,,,,False,Smoothie King Center,New Orleans,LA
-401910144,2027,R,2026-12-19 01:00:00+00:00,SAS,CHI,,,,False,Frost Bank Center,San Antonio,TX
+401910133,2027,R,2026-12-19 00:00:00+00:00,CHA,OKC,121.0,109.0,4.0,False,Spectrum Center,Charlotte,NC
+401910135,2027,R,2026-12-19 00:00:00+00:00,WAS,NYK,108.0,105.0,4.0,False,Capital One Arena,Washington,DC
+401910139,2027,R,2026-12-19 00:00:00+00:00,TOR,GSW,115.0,112.0,4.0,False,Scotiabank Arena,Toronto,ON
+401910136,2027,R,2026-12-19 00:30:00+00:00,BOS,UTA,144.0,129.0,4.0,False,TD Garden,Boston,MA
+401910137,2027,R,2026-12-19 00:30:00+00:00,BKN,ORL,97.0,101.0,4.0,False,Barclays Center,Brooklyn,NY
+401910138,2027,R,2026-12-19 00:30:00+00:00,DET,CLE,118.0,109.0,4.0,False,Little Caesars Arena,Detroit,MI
+401910134,2027,R,2026-12-19 01:00:00+00:00,MIA,LAC,117.0,106.0,4.0,False,Kaseya Center,Miami,FL
+401910140,2027,R,2026-12-19 01:00:00+00:00,MEM,HOU,104.0,131.0,4.0,False,FedExForum,Memphis,TN
+401910141,2027,R,2026-12-19 01:00:00+00:00,MIL,PHX,113.0,119.0,4.0,False,Fiserv Forum,Milwaukee,WI
+401910142,2027,R,2026-12-19 01:00:00+00:00,MIN,LAL,116.0,131.0,4.0,False,Target Center,Minneapolis,MN
+401910143,2027,R,2026-12-19 01:00:00+00:00,NOP,SAC,112.0,123.0,4.0,False,Smoothie King Center,New Orleans,LA
+401910144,2027,R,2026-12-19 01:00:00+00:00,SAS,CHI,107.0,111.0,4.0,False,Frost Bank Center,San Antonio,TX
 401910145,2027,R,2026-12-19 23:00:00+00:00,CHA,POR,,,,False,Spectrum Center,Charlotte,NC
 401910146,2027,R,2026-12-20 00:00:00+00:00,ATL,ORL,,,,False,State Farm Arena,Atlanta,GA
 401910147,2027,R,2026-12-20 01:00:00+00:00,DAL,CHI,,,,False,American Airlines Center,Dallas,TX
@@ -585,10 +585,10 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910312,2027,R,2027-01-11 02:00:00+00:00,SAC,CHA,,,,False,Golden 1 Center,Sacramento,CA
 401910313,2027,R,2027-01-12 00:00:00+00:00,IND,BKN,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
 401910314,2027,R,2027-01-12 00:00:00+00:00,WAS,ATL,,,,False,Capital One Arena,Washington,DC
+401910316,2027,R,2027-01-12 00:00:00+00:00,NYK,DEN,,,,False,Madison Square Garden,New York,NY
 401910315,2027,R,2027-01-12 00:30:00+00:00,BOS,HOU,,,,False,TD Garden,Boston,MA
-401910316,2027,R,2027-01-12 00:30:00+00:00,NYK,DEN,,,,False,Madison Square Garden,New York,NY
-401910317,2027,R,2027-01-12 01:00:00+00:00,MIN,CLE,,,,False,Target Center,Minneapolis,MN
-401910318,2027,R,2027-01-12 03:00:00+00:00,LAC,LAL,,,,False,Intuit Dome,Inglewood,CA
+401910317,2027,R,2027-01-12 02:30:00+00:00,MIN,CLE,,,,False,Target Center,Minneapolis,MN
+401910318,2027,R,2027-01-12 03:30:00+00:00,LAC,LAL,,,,False,Intuit Dome,Inglewood,CA
 401910319,2027,R,2027-01-13 00:30:00+00:00,MIA,BKN,,,,False,Kaseya Center,Miami,FL
 401910320,2027,R,2027-01-13 00:30:00+00:00,TOR,DET,,,,False,Scotiabank Arena,Toronto,ON
 401910321,2027,R,2027-01-13 01:00:00+00:00,PHI,WAS,,,,False,Xfinity Mobile Arena,Philadelphia,PA
