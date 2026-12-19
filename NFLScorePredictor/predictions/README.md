@@ -1,6 +1,6 @@
 # NFL score predictions
 
-Updated Fri Dec 18, 2026 01:07 PM ET. Refreshed automatically every day of the season; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team.
+Updated Sat Dec 19, 2026 12:37 PM ET. Refreshed automatically every day of the season; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees.
 
@@ -12,42 +12,42 @@ The edge columns price every side of the spread, moneyline and total with the fi
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | QBs | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/19 5:00 PM | SEA @ PHI | SEA 23, PHI 13 | SEA 82% | SEA -470 / PHI +470 | 24.8 – 13.7 | 13–37 / 3–24 | SEA -8.6 / SEA -11.5 | 38.6 / 38.5 | no edge | no edge | no edge | Sam Darnold / Joe Milton III |  |
-| Sat 12/19 8:20 PM | CHI @ BUF | CHI 27, BUF 30 | BUF 59% | CHI +145 / BUF -145 | 26.7 – 29.7 | 14–39 / 17–42 | BUF -2.7 / BUF -3.0 | 50.1 / 56.5 | no edge | no edge | no edge | Caleb Williams / Josh Allen |  |
-| Sun 12/20 1:00 PM | ATL @ WAS | ATL 17, WAS 23 | WAS 67% | ATL +205 / WAS -205 | 18.0 – 23.5 | 7–30 / 12–36 | WAS -5.5 / WAS -5.5 | 43.9 / 41.5 | no edge | no edge | no edge | Andy Dalton / Jayden Daniels |  |
-| Sun 12/20 1:00 PM | BAL @ PIT | BAL 17, PIT 20 | PIT 57% | BAL +130 / PIT -130 | 18.6 – 20.8 | 7–30 / 10–32 | BAL -0.6 / PIT -2.5 | 41.7 / 39.5 | no edge | no edge | no edge | Jacoby Brissett / Mason Rudolph |  |
-| Sun 12/20 1:00 PM | CIN @ CAR | CIN 30, CAR 27 | CIN 60% | CIN -150 / CAR +150 | 29.4 – 26.1 | 17–42 / 14–38 | CIN -1.5 / CIN -3.5 | 53.7 / 55.5 | no edge | no edge | no edge | Joe Burrow / Bryce Young |  |
-| Sun 12/20 1:00 PM | CLE @ NYG | CLE 20, NYG 23 | NYG 60% | CLE +150 / NYG -150 | 19.3 – 22.2 | 9–31 / 10–34 | NYG -2.5 / NYG -3.0 | 39.8 / 41.5 | no edge | no edge | no edge | Shedeur Sanders / J.J. McCarthy |  |
-| Sun 12/20 1:00 PM | IND @ TEN | IND 27, TEN 24 | IND 54% | IND -115 / TEN +115 | 25.0 – 23.5 | 13–37 / 12–36 | IND -1.2 / IND -1.5 | 44.3 / 48.5 | no edge | no edge | no edge | Anthony Richardson / Cam Ward |  |
-| Sun 12/20 1:00 PM | JAX @ HOU | JAX 17, HOU 20 | HOU 59% | JAX +145 / HOU -145 | 18.7 – 21.8 | 9–30 / 10–34 | JAX -0.7 / HOU -3.5 | 43.8 / 40.5 | no edge | no edge | no edge | Trevor Lawrence / C.J. Stroud |  |
-| Sun 12/20 1:00 PM | MIA @ GB | MIA 13, GB 27 | GB 87% | MIA +665 / GB -665 | 14.3 – 27.7 | 6–25 / 16–41 | GB -11.9 / GB -13.5 | 44.4 / 42.5 | no edge | no edge | no edge | Kyle McCord / Jordan Love | wind 13 mph |
-| Sun 12/20 1:00 PM | NO @ TB | NO 17, TB 23 | TB 70% | NO +235 / TB -235 | 17.9 – 24.5 | 7–30 / 13–37 | TB -7.5 / TB -6.5 | 41.6 / 42.5 | no edge | no edge | no edge | Spencer Rattler / Baker Mayfield |  |
-| Sun 12/20 4:05 PM | NYJ @ ARI | NYJ 23, ARI 20 | NYJ 65% | NYJ -185 / ARI +185 | 24.3 – 19.2 | 13–37 / 9–31 | NYJ -1.8 / NYJ -5.5 | 43.9 / 43.5 | no edge | no edge | no edge | Geno Smith / Kedon Slovis |  |
-| Sun 12/20 4:25 PM | DAL @ LA | DAL 24, LA 27 | LA 61% | DAL +155 / LA -155 | 24.0 – 27.5 | 13–37 / 16–40 | LA -3.4 / LA -3.5 | 53.1 / 51.5 | no edge | no edge | no edge | Dak Prescott / Matthew Stafford |  |
-| Sun 12/20 4:25 PM | DEN @ LV | DEN 27, LV 20 | DEN 72% | DEN -255 / LV +255 | 26.3 – 19.2 | 14–38 / 9–31 | DEN -8.1 / DEN -7.0 | 40.2 / 45.5 | no edge | no edge | no edge | Bo Nix / Fernando Mendoza |  |
-| Sun 12/20 8:20 PM | DET @ MIN | DET 20, MIN 23 | MIN 64% | DET +180 / MIN -180 | 20.1 – 24.4 | 9–31 / 13–37 | MIN -2.5 / MIN -4.5 | 44.4 / 44.5 | no edge | no edge | no edge | Jared Goff / Kirk Cousins |  |
-| Mon 12/21 8:15 PM | NE @ KC | NE 13, KC 23 | KC 80% | NE +400 / KC -400 | 12.7 – 22.8 | 3–23 / 10–35 | KC -6.7 / KC -10.5 | 43.3 / 37.5 | no edge | no edge | Under 37.5 (-110): EV +10.0%, 58%, stake 2.8u | Tommy DeVito / Patrick Mahomes | wind 21 mph |
+| Sat 12/19 5:00 PM | SEA @ PHI | SEA 27, PHI 13 | SEA 82% | SEA -465 / PHI +465 | 25.3 – 14.1 | 13–38 / 3–24 | SEA -8.6 / SEA -11.5 | 38.6 / 39.5 | no edge | PHI (+550): EV +3.7%, 16%, stake 0.2u | no edge | Sam Darnold / Joe Milton III |  |
+| Sat 12/19 8:20 PM | CHI @ BUF | CHI 27, BUF 30 | BUF 59% | CHI +140 / BUF -140 | 26.7 – 29.7 | 14–39 / 17–42 | BUF -2.7 / BUF -3.0 | 50.1 / 56.5 | no edge | no edge | no edge | Caleb Williams / Josh Allen |  |
+| Sun 12/20 1:00 PM | ATL @ WAS | ATL 20, WAS 23 | WAS 67% | ATL +205 / WAS -205 | 18.1 – 23.5 | 7–30 / 12–36 | WAS -4.7 / WAS -5.5 | 44.7 / 41.5 | no edge | no edge | no edge | Andy Dalton / Jayden Daniels |  |
+| Sun 12/20 1:00 PM | BAL @ PIT | BAL 17, PIT 20 | PIT 58% | BAL +140 / PIT -140 | 18.6 – 21.0 | 7–30 / 10–33 | PIT -1.7 / PIT -2.5 | 44.4 / 39.5 | no edge | no edge | no edge | Jacoby Brissett / Mason Rudolph |  |
+| Sun 12/20 1:00 PM | CIN @ CAR | CIN 30, CAR 27 | CIN 61% | CIN -155 / CAR +155 | 29.5 – 26.0 | 17–42 / 14–38 | CIN -4.1 / CIN -3.5 | 55.0 / 55.5 | no edge | no edge | no edge | Joe Burrow / Bryce Young |  |
+| Sun 12/20 1:00 PM | CLE @ NYG | CLE 20, NYG 23 | NYG 60% | CLE +145 / NYG -145 | 19.3 – 22.2 | 9–31 / 10–34 | NYG -2.2 / NYG -3.0 | 38.2 / 41.5 | no edge | no edge | no edge | Shedeur Sanders / J.J. McCarthy |  |
+| Sun 12/20 1:00 PM | IND @ TEN | IND 27, TEN 24 | IND 53% | IND -115 / TEN +115 | 24.8 – 23.5 | 13–37 / 12–36 | IND -0.1 / IND -1.5 | 44.6 / 48.5 | no edge | no edge | no edge | Anthony Richardson / Cam Ward |  |
+| Sun 12/20 1:00 PM | JAX @ HOU | JAX 17, HOU 20 | HOU 59% | JAX +145 / HOU -145 | 18.3 – 21.2 | 7–30 / 10–33 | JAX -2.3 / HOU -3.5 | 43.9 / 39.5 | no edge | no edge | no edge | Trevor Lawrence / C.J. Stroud |  |
+| Sun 12/20 1:00 PM | MIA @ GB | MIA 13, GB 27 | GB 86% | MIA +635 / GB -635 | 14.5 – 28.0 | 6–25 / 16–41 | GB -9.5 / GB -14.0 | 46.9 / 42.5 | no edge | MIA (+650): EV +6.8%, 14%, stake 0.3u | no edge | Kyle McCord / Jordan Love |  |
+| Sun 12/20 1:00 PM | NO @ TB | NO 17, TB 23 | TB 69% | NO +225 / TB -225 | 18.0 – 24.6 | 7–30 / 13–37 | TB -7.5 / TB -6.5 | 44.0 / 42.5 | no edge | no edge | no edge | Spencer Rattler / Baker Mayfield |  |
+| Sun 12/20 4:05 PM | NYJ @ ARI | NYJ 23, ARI 20 | NYJ 66% | NYJ -195 / ARI +195 | 24.3 – 19.2 | 13–37 / 9–31 | NYJ -1.6 / NYJ -5.5 | 44.1 / 43.5 | no edge | no edge | no edge | Geno Smith / Kedon Slovis |  |
+| Sun 12/20 4:25 PM | DAL @ LA | DAL 24, LA 27 | LA 60% | DAL +150 / LA -150 | 24.1 – 27.4 | 13–36 / 16–40 | LA -2.0 / LA -3.5 | 54.6 / 51.5 | no edge | no edge | no edge | Dak Prescott / Matthew Stafford |  |
+| Sun 12/20 4:25 PM | DEN @ LV | DEN 27, LV 20 | DEN 71% | DEN -245 / LV +245 | 26.3 – 19.2 | 14–39 / 9–31 | DEN -7.8 / DEN -7.0 | 40.8 / 45.5 | no edge | no edge | no edge | Bo Nix / Fernando Mendoza |  |
+| Sun 12/20 8:20 PM | DET @ MIN | DET 20, MIN 23 | MIN 65% | DET +190 / MIN -190 | 20.0 – 24.5 | 9–31 / 13–37 | MIN -4.4 / MIN -4.5 | 43.8 / 44.5 | no edge | no edge | no edge | Jared Goff / Kirk Cousins |  |
+| Mon 12/21 8:15 PM | NE @ KC | NE 13, KC 23 | KC 80% | NE +410 / KC -410 | 12.6 – 22.7 | 3–23 / 10–34 | KC -6.7 / KC -10.5 | 43.3 / 37.5 | no edge | no edge | Under 37.5 (-114): EV +8.6%, 58%, stake 2.4u | Tommy DeVito / Patrick Mahomes | wind 21 mph |
 
 ## 2026 Week 16
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | QBs | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Thu 12/24 8:15 PM | HOU @ PHI | HOU 24, PHI 17 | HOU 69% | HOU -225 / PHI +225 | 23.9 – 17.6 | 13–36 / 7–29 | HOU -4.3 / HOU -6.5 | 38.1 / 41.5 | no edge | no edge | no edge | C.J. Stroud / Joe Milton III |  |
-| Fri 12/25 1:00 PM | GB @ CHI | GB 24, CHI 27 | CHI 64% | GB +180 / CHI -180 | 22.1 – 26.6 | 10–34 / 15–38 | CHI -4.6 / CHI -4.5 | 48.8 / 49.5 | no edge | no edge | no edge | Jordan Love / Caleb Williams | wind 14 mph |
-| Fri 12/25 4:30 PM | BUF @ DEN | BUF 27, DEN 24 | BUF 58% | BUF -135 / DEN +135 | 25.0 – 22.5 | 13–37 / 10–34 | BUF -1.9 / BUF -2.5 | 47.2 / 47.5 | no edge | no edge | no edge | Josh Allen / Bo Nix |  |
+| Thu 12/24 8:15 PM | HOU @ PHI | HOU 24, PHI 17 | HOU 70% | HOU -230 / PHI +230 | 23.9 – 17.6 | 13–36 / 7–29 | HOU -4.3 / HOU -6.5 | 38.1 / 41.5 | no edge | no edge | no edge | C.J. Stroud / Joe Milton III |  |
+| Fri 12/25 1:00 PM | GB @ CHI | GB 24, CHI 27 | CHI 63% | GB +170 / CHI -170 | 22.1 – 26.6 | 10–34 / 15–38 | CHI -4.6 / CHI -4.5 | 48.8 / 49.5 | no edge | no edge | no edge | Jordan Love / Caleb Williams | wind 14 mph |
+| Fri 12/25 4:30 PM | BUF @ DEN | BUF 27, DEN 24 | BUF 58% | BUF -135 / DEN +135 | 25.5 – 23.0 | 14–38 / 12–35 | BUF -1.9 / BUF -2.5 | 47.2 / 48.5 | no edge | no edge | no edge | Josh Allen / Bo Nix |  |
 | Fri 12/25 8:15 PM | LA @ SEA | LA 17, SEA 20 | SEA 64% | LA +180 / SEA -180 | 18.0 – 22.5 | 7–29 / 10–34 | SEA -4.7 / SEA -4.5 | 43.3 / 40.5 | no edge | no edge | no edge | Matthew Stafford / Sam Darnold |  |
-| Sat 12/26 4:30 PM | CIN @ IND | CIN 30, IND 24 | CIN 71% | CIN -245 / IND +245 | 29.3 – 22.2 | 17–42 / 10–34 | CIN -3.7 / CIN -7.5 | 48.7 / 51.5 | no edge | IND (+368): EV +5.0%, 22%, stake 0.3u | no edge | Joe Burrow / Anthony Richardson |  |
-| Sat 12/26 8:00 PM | WAS @ MIN | WAS 17, MIN 24 | MIN 70% | WAS +235 / MIN -235 | 18.5 – 25.0 | 7–30 / 13–37 | MIN -6.5 / MIN -6.5 | 42.0 / 43.5 | no edge | no edge | no edge | Jayden Daniels / Kirk Cousins |  |
-| Sun 12/27 1:00 PM | ARI @ NO | ARI 20, NO 23 | NO 61% | ARI +155 / NO -155 | 20.0 – 23.5 | 9–31 / 12–36 | NO -3.1 / NO -3.5 | 40.6 / 43.5 | no edge | no edge | no edge | Kedon Slovis / Spencer Rattler |  |
-| Sun 12/27 1:00 PM | CAR @ PIT | CAR 20, PIT 23 | PIT 54% | CAR +120 / PIT -120 | 21.0 – 22.2 | 10–33 / 10–34 | CAR -0.8 / PIT -1.5 | 44.1 / 43.5 | no edge | no edge | no edge | Bryce Young / Mason Rudolph |  |
-| Sun 12/27 1:00 PM | CLE @ BAL | CLE 20, BAL 23 | BAL 59% | CLE +145 / BAL -145 | 19.8 – 22.5 | 9–31 / 10–34 | BAL -3.8 / BAL -2.5 | 40.7 / 42.5 | no edge | no edge | no edge | Shedeur Sanders / Jacoby Brissett |  |
-| Sun 12/27 1:00 PM | LAC @ MIA | LAC 20, MIA 17 | LAC 62% | LAC -165 / MIA +165 | 21.7 – 18.2 | 10–34 / 7–30 | LAC -3.7 / LAC -3.5 | 39.1 / 41.5 | no edge | no edge | Under 41.5 (-110): EV +5.0%, 55%, stake 1.4u | Justin Herbert / Kyle McCord | wind 18 mph |
-| Sun 12/27 1:00 PM | NE @ NYJ | NE 20, NYJ 23 | NYJ 58% | NE +135 / NYJ -135 | 19.3 – 21.8 | 9–31 / 10–34 | NYJ -2.1 / NYJ -2.5 | 42.2 / 41.5 | no edge | no edge | no edge | Tommy DeVito / Geno Smith | wind 12 mph |
+| Sat 12/26 4:30 PM | CIN @ IND | CIN 30, IND 24 | CIN 71% | CIN -245 / IND +245 | 29.3 – 22.2 | 17–42 / 10–34 | CIN -3.7 / CIN -7.5 | 48.7 / 51.5 | no edge | IND (+369): EV +3.2%, 22%, stake 0.2u | no edge | Joe Burrow / Anthony Richardson |  |
+| Sat 12/26 8:00 PM | WAS @ MIN | WAS 17, MIN 24 | MIN 70% | WAS +230 / MIN -230 | 18.5 – 25.0 | 7–30 / 13–37 | MIN -6.5 / MIN -6.5 | 42.0 / 43.5 | no edge | no edge | no edge | Jayden Daniels / Kirk Cousins |  |
+| Sun 12/27 1:00 PM | ARI @ NO | ARI 20, NO 23 | NO 61% | ARI +160 / NO -160 | 20.0 – 23.5 | 9–31 / 13–36 | NO -3.1 / NO -3.5 | 40.6 / 43.5 | no edge | no edge | no edge | Kedon Slovis / Spencer Rattler |  |
+| Sun 12/27 1:00 PM | CAR @ PIT | CAR 20, PIT 23 | PIT 54% | CAR +120 / PIT -120 | 20.9 – 22.1 | 10–33 / 10–34 | CAR -0.8 / PIT -1.5 | 44.1 / 43.5 | no edge | no edge | no edge | Bryce Young / Mason Rudolph | wind 13 mph |
+| Sun 12/27 1:00 PM | CLE @ BAL | CLE 20, BAL 23 | BAL 59% | CLE +140 / BAL -140 | 19.6 – 22.3 | 9–31 / 10–34 | BAL -3.8 / BAL -2.5 | 40.7 / 42.5 | no edge | no edge | no edge | Shedeur Sanders / Jacoby Brissett | wind 13 mph |
+| Sun 12/27 1:00 PM | LAC @ MIA | LAC 23, MIA 20 | LAC 62% | LAC -165 / MIA +165 | 22.1 – 18.6 | 10–34 / 7–30 | LAC -3.7 / LAC -3.5 | 39.1 / 41.5 | no edge | no edge | no edge | Justin Herbert / Kyle McCord | wind 14 mph |
+| Sun 12/27 1:00 PM | NE @ NYJ | NE 17, NYJ 20 | NYJ 58% | NE +140 / NYJ -140 | 19.1 – 21.6 | 9–31 / 10–34 | NYJ -2.1 / NYJ -2.5 | 42.2 / 41.5 | no edge | no edge | no edge | Tommy DeVito / Geno Smith | wind 14 mph |
 | Sun 12/27 1:00 PM | TB @ ATL | TB 23, ATL 20 | TB 61% | TB -155 / ATL +155 | 23.4 – 20.0 | 13–35 / 9–31 | TB -2.7 / TB -3.5 | 41.7 / 43.5 | no edge | no edge | no edge | Baker Mayfield / Andy Dalton |  |
-| Sun 12/27 4:05 PM | TEN @ LV | TEN 24, LV 27 | LV 56% | TEN +130 / LV -130 | 23.6 – 25.8 | 13–35 / 14–38 | TEN -0.5 / LV -2.5 | 43.4 / 49.5 | no edge | no edge | no edge | Cam Ward / Fernando Mendoza |  |
-| Sun 12/27 4:25 PM | SF @ KC | SF 26, KC 23 | SF 58% | SF -135 / KC +135 | 25.5 – 23.0 | 14–38 / 12–35 | SF -2.3 / SF -2.5 | 54.1 / 48.5 | no edge | no edge | no edge | Brock Purdy / Patrick Mahomes |  |
-| Sun 12/27 8:20 PM | JAX @ DAL | JAX 30, DAL 27 | JAX 61% | JAX -155 / DAL +155 | 29.0 – 25.5 | 17–41 / 13–38 | JAX -3.2 / JAX -3.5 | 52.5 / 54.5 | no edge | no edge | no edge | Trevor Lawrence / Dak Prescott |  |
-| Mon 12/28 8:15 PM | NYG @ DET | NYG 20, DET 27 | DET 70% | NYG +230 / DET -230 | 21.4 – 28.1 | 10–34 / 16–41 | DET -7.6 / DET -6.5 | 48.5 / 49.5 | no edge | no edge | no edge | J.J. McCarthy / Jared Goff |  |
+| Sun 12/27 4:05 PM | TEN @ LV | TEN 24, LV 27 | LV 56% | TEN +125 / LV -125 | 23.6 – 25.8 | 13–36 / 14–38 | TEN -0.5 / LV -2.5 | 43.4 / 49.5 | no edge | no edge | no edge | Cam Ward / Fernando Mendoza |  |
+| Sun 12/27 4:25 PM | SF @ KC | SF 27, KC 24 | SF 57% | SF -135 / KC +135 | 25.5 – 23.0 | 13–38 / 12–35 | SF -2.3 / SF -2.5 | 54.1 / 48.5 | no edge | no edge | no edge | Brock Purdy / Patrick Mahomes |  |
+| Sun 12/27 8:20 PM | JAX @ DAL | JAX 30, DAL 27 | JAX 60% | JAX -155 / DAL +155 | 29.0 – 25.5 | 17–41 / 13–38 | JAX -3.2 / JAX -3.5 | 52.5 / 54.5 | no edge | no edge | no edge | Trevor Lawrence / Dak Prescott |  |
+| Mon 12/28 8:15 PM | NYG @ DET | NYG 20, DET 27 | DET 70% | NYG +235 / DET -235 | 21.4 – 28.1 | 10–34 / 16–41 | DET -7.6 / DET -6.5 | 48.5 / 49.5 | no edge | no edge | no edge | J.J. McCarthy / Jared Goff |  |
 
 ## How the 2026 predictions have done
 
