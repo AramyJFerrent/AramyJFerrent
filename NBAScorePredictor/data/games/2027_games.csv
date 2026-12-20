@@ -410,10 +410,10 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910142,2027,R,2026-12-19 01:00:00+00:00,MIN,LAL,116.0,131.0,4.0,False,Target Center,Minneapolis,MN
 401910143,2027,R,2026-12-19 01:00:00+00:00,NOP,SAC,112.0,123.0,4.0,False,Smoothie King Center,New Orleans,LA
 401910144,2027,R,2026-12-19 01:00:00+00:00,SAS,CHI,107.0,111.0,4.0,False,Frost Bank Center,San Antonio,TX
-401910145,2027,R,2026-12-19 23:00:00+00:00,CHA,POR,,,,False,Spectrum Center,Charlotte,NC
-401910146,2027,R,2026-12-20 00:00:00+00:00,ATL,ORL,,,,False,State Farm Arena,Atlanta,GA
-401910147,2027,R,2026-12-20 01:00:00+00:00,DAL,CHI,,,,False,American Airlines Center,Dallas,TX
-401910148,2027,R,2026-12-20 02:00:00+00:00,DEN,LAL,,,,False,Ball Arena,Denver,CO
+401910145,2027,R,2026-12-19 23:00:00+00:00,CHA,POR,108.0,119.0,5.0,False,Spectrum Center,Charlotte,NC
+401910146,2027,R,2026-12-20 00:00:00+00:00,ATL,ORL,99.0,91.0,4.0,False,State Farm Arena,Atlanta,GA
+401910147,2027,R,2026-12-20 01:00:00+00:00,DAL,CHI,128.0,107.0,4.0,False,American Airlines Center,Dallas,TX
+401910148,2027,R,2026-12-20 02:00:00+00:00,DEN,LAL,106.0,114.0,4.0,False,Ball Arena,Denver,CO
 401910149,2027,R,2026-12-20 20:00:00+00:00,BKN,WAS,,,,False,Barclays Center,Brooklyn,NY
 401910150,2027,R,2026-12-20 20:30:00+00:00,TOR,HOU,,,,False,Scotiabank Arena,Toronto,ON
 401910151,2027,R,2026-12-20 21:00:00+00:00,MEM,PHX,,,,False,FedExForum,Memphis,TN
