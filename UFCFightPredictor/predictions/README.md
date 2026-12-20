@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Fri Dec 18, 2026 06:04 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Sun Dec 20, 2026 12:55 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -95,7 +95,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 4 | Nassourdine Imavov | 2173 | 278 | 9-2 | 2025-09-06 |
 |  | 5 | Brendan Allen | 2123 | 230 | 16-4 | 2026-10-10 |
 | Light Heavyweight | 1 | Magomed Ankalaev | 2188 | 243 | 13-2-1 | 2026-07-25 |
-|  | 2 | Robert Whittaker | 2155 | 231 | 18-7 | 2026-07-11 |
+|  | 2 | Robert Whittaker | 2155 | 232 | 18-7 | 2026-07-11 |
 |  | 3 | Carlos Ulberg | 2126 | 274 | 10-1 | 2026-04-11 |
 |  | 4 | Paulo Costa | 2106 | 269 | 8-4 | 2026-04-11 |
 |  | 5 | Dominick Reyes | 2062 | 237 | 11-5 | 2026-10-24 |
