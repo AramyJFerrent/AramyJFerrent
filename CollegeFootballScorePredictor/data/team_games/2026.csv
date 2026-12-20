@@ -3151,6 +3151,8 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401934114,2026,15,regular,Stephen F. Austin,Austin Peay,1,False,fcs,fcs,Southland,UAC,69,69.0000,19.8174,36.0000,37.0000,21.1336,32.0000,-1.3162,3.7316,12,2,0,0.0000
 401874295,2026,17,postseason,BYU,Indiana,1,False,fbs,fbs,Big 12,Big Ten,63,63.0000,8.1916,30.0000,23.0000,7.6994,40.0000,0.4922,0.8801,7,1,0,0.0000
 401874295,2026,17,postseason,Indiana,BYU,0,False,fbs,fbs,Big Ten,Big 12,55,55.0000,7.3740,24.0000,25.0000,3.8937,30.0000,3.4803,-0.8801,9,0,0,0.0000
+401874296,2026,17,postseason,Iowa,Tennessee,0,False,fbs,fbs,Big Ten,SEC,60,60.0000,-5.8990,21.0000,24.0000,0.6426,36.0000,-6.5416,-4.6573,13,2,0,0.0000
+401874296,2026,17,postseason,Tennessee,Iowa,1,False,fbs,fbs,SEC,Big Ten,77,77.0000,3.8236,32.0000,46.0000,-1.9306,31.0000,5.7543,4.6573,13,1,0,0.0000
 401874403,2026,17,postseason,Kennesaw State,Tulsa,0,True,fbs,fbs,Conference USA,American Athletic,69,69.0000,17.4023,30.0000,49.0000,23.0804,20.0000,-5.6782,0.4258,10,3,0,0.0000
 401874403,2026,17,postseason,Tulsa,Kennesaw State,1,True,fbs,fbs,American Athletic,Conference USA,71,71.0000,10.4784,34.0000,33.0000,9.7642,38.0000,0.7142,-0.4258,10,0,0,0.0000
 401874404,2026,17,postseason,Buffalo,North Texas,0,True,fbs,fbs,Mid-American,American Athletic,73,73.0000,0.6574,27.0000,34.0000,-3.6608,39.0000,4.3182,2.3955,14,3,0,0.0000

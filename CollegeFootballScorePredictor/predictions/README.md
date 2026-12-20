@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Sat Dec 19, 2026 04:41 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Sat Dec 19, 2026 07:53 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,39 +12,38 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12/19 7:30 PM | Texas Tech @ Miami | Texas Tech 28, Miami 35 | Miami 68% | Texas Tech +215 / Miami -215 | 26.4 – 33.9 | 13–41 / 20–49 | Miami -5.2 / Miami -7.8 | 54.6 / 61.5 | no edge | no edge | no edge |  |
-| Mon 12/21 11:00 AM | App State vs Middle Tennessee | App State 31, Middle Tennessee 24 | App State 67% | App State -200 / Middle Tennessee +200 | 29.1 – 22.6 | 15–44 / 10–36 | App State -1.9 / App State -7.0 | 52.9 / 51.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Mon 12/21 2:30 PM | Western Michigan vs Texas State | Western Michigan 21, Texas State 35 | Texas State 81% | Western Michigan +415 / Texas State -415 | 22.3 – 35.2 | 10–36 / 20–51 | Texas State -5.2 / Texas State -13.8 | 62.8 / 56.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Tue 12/22 1:30 PM | Delaware vs Miami (OH) | Delaware 27, Miami (OH) 24 | Delaware 56% | Delaware -125 / Miami (OH) +125 | 28.9 – 26.4 | 14–43 / 13–41 | Miami (OH) -2.4 / Delaware -3.0 | 54.8 / 55.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Tue 12/22 5:00 PM | Toledo vs Georgia Southern | Toledo 24, Georgia Southern 31 | Georgia Southern 74% | Toledo +285 / Georgia Southern -285 | 21.6 – 31.4 | 10–35 / 17–47 | Georgia Southern -0.2 / Georgia Southern -10.8 | 50.2 / 53.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Mon 12/21 11:00 AM | App State vs Middle Tennessee | App State 31, Middle Tennessee 24 | App State 66% | App State -195 / Middle Tennessee +195 | 29.1 – 22.6 | 14–44 / 10–36 | App State -1.9 / App State -7.0 | 52.9 / 51.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Mon 12/21 2:30 PM | Western Michigan vs Texas State | Western Michigan 20, Texas State 34 | Texas State 80% | Western Michigan +400 / Texas State -400 | 22.3 – 35.2 | 10–36 / 20–51 | Texas State -5.2 / Texas State -13.8 | 62.8 / 56.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/22 1:30 PM | Delaware vs Miami (OH) | Delaware 31, Miami (OH) 28 | Delaware 56% | Delaware -125 / Miami (OH) +125 | 28.9 – 26.4 | 14–44 / 13–41 | Miami (OH) -2.4 / Delaware -3.0 | 54.8 / 55.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/22 5:00 PM | Toledo vs Georgia Southern | Toledo 24, Georgia Southern 31 | Georgia Southern 74% | Toledo +285 / Georgia Southern -285 | 21.7 – 31.4 | 10–35 / 17–47 | Georgia Southern -0.2 / Georgia Southern -10.8 | 50.2 / 53.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 
 ## 2026 Bowls and playoff
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Tue 12/22 8:30 PM | Arizona State vs Washington | Arizona State 20, Washington 27 | Washington 73% | Arizona State +275 / Washington -275 | 20.2 – 29.4 | 7–34 / 15–44 | Washington -6.6 / Washington -9.5 | 49.7 / 49.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Wed 12/23 2:00 PM | Louisiana vs Jacksonville State | Louisiana 27, Jacksonville State 24 | Louisiana 56% | Louisiana -130 / Jacksonville State +130 | 25.7 – 23.3 | 13–39 / 10–37 | Jacksonville State -4.0 / Louisiana -3.0 | 51.5 / 48.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Wed 12/23 5:30 PM | UTSA vs Air Force | UTSA 24, Air Force 31 | Air Force 70% | UTSA +235 / Air Force -235 | 23.4 – 31.5 | 10–38 / 17–46 | UTSA -6.3 / Air Force -9.5 | 56.9 / 54.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Wed 12/23 7:30 PM | Stanford vs Oregon State | Stanford 31, Oregon State 34 | Oregon State 54% | Stanford +115 / Oregon State -115 | 31.2 – 32.9 | 17–45 / 17–48 | Oregon State -6.4 / Oregon State -1.2 | 61.3 / 64.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Wed 12/23 9:00 PM | Liberty vs New Mexico | Liberty 24, New Mexico 21 | Liberty 59% | Liberty -140 / New Mexico +140 | 23.7 – 20.5 | 10–38 / 7–34 | Liberty -2.5 / Liberty -3.2 | 47.7 / 43.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Thu 12/24 2:30 PM | Wyoming vs Tulane | Wyoming 24, Tulane 21 | Wyoming 54% | Wyoming -115 / Tulane +115 | 23.9 – 22.1 | 10–38 / 10–35 | Tulane -4.8 / Wyoming -2.5 | 47.9 / 45.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Thu 12/24 7:00 PM | San Diego State vs UNLV | San Diego State 24, UNLV 27 | UNLV 55% | San Diego State +125 / UNLV -125 | 24.6 – 26.6 | 10–38 / 14–41 | PK / UNLV -2.2 | 51.2 / 51.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 12/26 12:00 PM | Virginia vs Northwestern | Virginia 21, Northwestern 24 | Northwestern 57% | Virginia +130 / Northwestern -130 | 21.0 – 23.5 | 9–34 / 10–37 | Northwestern -1.8 / Northwestern -2.5 | 50.3 / 43.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/22 8:30 PM | Arizona State vs Washington | Arizona State 21, Washington 28 | Washington 74% | Arizona State +285 / Washington -285 | 20.2 – 29.4 | 7–34 / 16–45 | Washington -6.5 / Washington -9.5 | 49.7 / 49.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Wed 12/23 2:00 PM | Louisiana vs Jacksonville State | Louisiana 27, Jacksonville State 24 | Louisiana 56% | Louisiana -130 / Jacksonville State +130 | 25.7 – 23.3 | 13–40 / 10–37 | Jacksonville State -4.0 / Louisiana -3.0 | 51.5 / 48.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Wed 12/23 5:30 PM | UTSA vs Air Force | UTSA 24, Air Force 31 | Air Force 69% | UTSA +220 / Air Force -220 | 23.3 – 31.5 | 10–38 / 17–46 | UTSA -6.3 / Air Force -9.8 | 56.9 / 54.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Wed 12/23 7:30 PM | Stanford vs Oregon State | Stanford 31, Oregon State 34 | Oregon State 55% | Stanford +125 / Oregon State -125 | 31.0 – 33.2 | 17–45 / 19–48 | Oregon State -6.3 / Oregon State -1.8 | 61.3 / 64.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Wed 12/23 9:00 PM | Liberty vs New Mexico | Liberty 24, New Mexico 21 | Liberty 59% | Liberty -145 / New Mexico +145 | 23.7 – 20.5 | 10–38 / 7–34 | Liberty -2.5 / Liberty -3.2 | 47.7 / 43.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Thu 12/24 2:30 PM | Wyoming vs Tulane | Wyoming 24, Tulane 21 | Wyoming 55% | Wyoming -120 / Tulane +120 | 23.6 – 22.3 | 10–37 / 10–35 | Tulane -4.8 / Wyoming -2.0 | 47.9 / 45.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Thu 12/24 7:00 PM | San Diego State vs UNLV | San Diego State 24, UNLV 27 | UNLV 55% | San Diego State +125 / UNLV -125 | 24.6 – 26.6 | 10–38 / 13–41 | PK / UNLV -2.2 | 51.2 / 51.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 12/26 12:00 PM | Virginia vs Northwestern | Virginia 21, Northwestern 24 | Northwestern 56% | Virginia +130 / Northwestern -130 | 21.0 – 23.5 | 9–34 / 10–38 | Northwestern -1.7 / Northwestern -2.5 | 50.2 / 43.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 | Sat 12/26 2:00 PM | James Madison vs Pittsburgh | James Madison 27, Pittsburgh 24 | James Madison 63% | James Madison -170 / Pittsburgh +170 | 28.1 – 23.0 | 14–42 / 10–37 | James Madison -4.0 / James Madison -5.2 | 49.0 / 51.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 12/26 3:30 PM | Illinois vs North Carolina | Illinois 24, North Carolina 27 | North Carolina 66% | Illinois +190 / North Carolina -190 | 21.7 – 27.6 | 10–35 / 14–42 | North Carolina -0.3 / North Carolina -6.5 | 56.1 / 47.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 12/26 5:30 PM | Marshall vs Central Michigan | Marshall 24, Central Michigan 21 | Marshall 59% | Marshall -145 / Central Michigan +145 | 25.8 – 22.3 | 13–40 / 10–35 | Marshall -0.7 / Marshall -3.8 | 50.9 / 47.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 12/26 7:30 PM | Minnesota vs UCF | Minnesota 21, UCF 24 | UCF 58% | Minnesota +135 / UCF -135 | 19.7 – 22.6 | 7–33 / 10–35 | UCF -1.4 / UCF -3.0 | 45.9 / 41.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Mon 12/28 2:00 PM | Army vs Virginia Tech | Army 24, Virginia Tech 27 | Virginia Tech 57% | Army +130 / Virginia Tech -130 | 23.9 – 26.5 | 10–38 / 13–41 | Virginia Tech -3.9 / Virginia Tech -2.5 | 54.9 / 49.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Mon 12/28 5:00 PM | Duke vs Arizona | Duke 24, Arizona 27 | Arizona 65% | Duke +185 / Arizona -185 | 23.2 – 28.4 | 10–37 / 14–43 | Arizona -7.9 / Arizona -5.0 | 53.4 / 51.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Tue 12/29 2:00 PM | East Carolina vs South Carolina | East Carolina 17, South Carolina 31 | South Carolina 84% | East Carolina +540 / South Carolina -540 | 16.3 – 30.6 | 6–28 / 17–45 | South Carolina -13.2 / South Carolina -14.5 | 49.2 / 46.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 12/26 3:30 PM | Illinois vs North Carolina | Illinois 24, North Carolina 27 | North Carolina 66% | Illinois +190 / North Carolina -190 | 21.6 – 27.6 | 10–35 / 14–42 | North Carolina -0.4 / North Carolina -6.5 | 56.1 / 47.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 12/26 5:30 PM | Marshall vs Central Michigan | Marshall 24, Central Michigan 21 | Marshall 59% | Marshall -145 / Central Michigan +145 | 25.8 – 22.3 | 13–40 / 10–36 | Marshall -0.7 / Marshall -3.8 | 50.9 / 47.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 12/26 7:30 PM | Minnesota vs UCF | Minnesota 17, UCF 20 | UCF 58% | Minnesota +140 / UCF -140 | 19.7 – 22.6 | 7–32 / 10–36 | UCF -1.4 / UCF -3.0 | 45.9 / 41.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Mon 12/28 2:00 PM | Army vs Virginia Tech | Army 24, Virginia Tech 27 | Virginia Tech 58% | Army +140 / Virginia Tech -140 | 23.9 – 26.5 | 10–38 / 13–41 | Virginia Tech -3.9 / Virginia Tech -2.5 | 54.9 / 49.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Mon 12/28 5:00 PM | Duke vs Arizona | Duke 24, Arizona 27 | Arizona 63% | Duke +175 / Arizona -175 | 23.2 – 28.4 | 10–37 / 14–42 | Arizona -7.9 / Arizona -5.0 | 53.4 / 51.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Tue 12/29 2:00 PM | East Carolina vs South Carolina | East Carolina 17, South Carolina 31 | South Carolina 85% | East Carolina +555 / South Carolina -555 | 16.4 – 30.8 | 6–28 / 17–46 | South Carolina -13.3 / South Carolina -14.5 | 49.1 / 46.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 
 ## How the 2026 predictions have done
 
 | Predictor | Games | Margin MAE | Total MAE | Team-score MAE | Winners | Brier | 80% range hit |
 |---|---|---|---|---|---|---|---|
-| Final prediction | 908 | 11.72 | 12.12 | 8.48 | 77.9% | 0.153 | 82.0% |
-| Model only (before blending) | 908 | 12.30 | 12.50 | 8.72 | 75.4% | – | – |
-| Betting line when predicted | 906 | 11.71 | 12.08 | 8.47 | 77.9% | – | – |
+| Final prediction | 909 | 11.71 | 12.12 | 8.47 | 77.8% | 0.153 | 82.1% |
+| Model only (before blending) | 909 | 12.30 | 12.50 | 8.72 | 75.4% | – | – |
+| Betting line when predicted | 907 | 11.70 | 12.08 | 8.47 | 77.8% | – | – |
 
 MAE is mean absolute error in points (lower is better). Brier scores the win chances (lower is better, 0.25 is a coin flip). Even the closing betting line misses the final margin of an FBS game by about 12.5 points.
 
@@ -72,6 +71,7 @@ Every edge logged before kickoff at the stake and price logged with it (backfill
 | UConn @ Florida Atlantic | 34–31 | 42–17 | 53% | no |
 | Cincinnati vs Alabama | 20–34 | 27–37 | 82% | yes |
 | Indiana @ BYU | 24–21 | 21–31 | 46% | yes |
+| Iowa @ Tennessee | 17–20 | 25–24 | 38% | yes |
 
 ## FBS power ratings
 
@@ -79,48 +79,48 @@ Points per game better than an average FBS team on a neutral field, from opponen
 
 | # | Team | Conference | Net | Offense | Defense | Special teams | Results (Elo) | Elo rating |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Georgia | SEC | +30.0 | +10.4 | +12.6 | +0.9 | +6.1 | 1993 |
-| 2 | Notre Dame | FBS Independents | +27.2 | +10.9 | +11.5 | -0.2 | +5.0 | 1910 |
+| 1 | Georgia | SEC | +30.1 | +10.4 | +12.6 | +0.9 | +6.1 | 1993 |
+| 2 | Notre Dame | FBS Independents | +27.2 | +10.8 | +11.5 | -0.2 | +5.1 | 1910 |
 | 3 | Utah | Big 12 | +23.9 | +12.5 | +6.1 | +0.4 | +4.9 | 1900 |
-| 4 | Ohio State | Big Ten | +23.9 | +11.5 | +8.5 | +0.1 | +3.7 | 1806 |
+| 4 | Ohio State | Big Ten | +23.8 | +11.5 | +8.5 | +0.1 | +3.7 | 1806 |
 | 5 | Miami | ACC | +23.4 | +15.1 | +3.9 | -0.1 | +4.5 | 1864 |
 | 6 | LSU | SEC | +23.4 | +8.3 | +12.8 | -0.2 | +2.4 | 1701 |
 | 7 | Wake Forest | ACC | +23.1 | +9.7 | +8.9 | +0.4 | +4.1 | 1838 |
 | 8 | Indiana | Big Ten | +21.9 | +7.0 | +9.9 | +0.3 | +4.7 | 1882 |
-| 9 | Texas | SEC | +21.8 | +3.1 | +13.3 | +1.1 | +4.2 | 1845 |
-| 10 | Alabama | SEC | +21.0 | +8.0 | +8.3 | +1.1 | +3.6 | 1793 |
+| 9 | Texas | SEC | +21.8 | +3.2 | +13.3 | +1.1 | +4.2 | 1845 |
+| 10 | Alabama | SEC | +21.1 | +8.0 | +8.4 | +1.1 | +3.6 | 1793 |
 | 11 | Oregon | Big Ten | +20.8 | +7.1 | +9.7 | +0.5 | +3.5 | 1787 |
-| 12 | Texas Tech | Big 12 | +20.1 | +3.0 | +11.3 | +2.0 | +3.9 | 1819 |
-| 13 | Tennessee | SEC | +20.0 | +3.1 | +12.2 | +0.9 | +3.9 | 1822 |
-| 14 | Oklahoma | SEC | +18.8 | +2.6 | +12.5 | +0.8 | +2.9 | 1740 |
+| 12 | Tennessee | SEC | +20.3 | +3.4 | +12.2 | +1.0 | +3.8 | 1810 |
+| 13 | Texas Tech | Big 12 | +20.1 | +3.0 | +11.3 | +2.0 | +3.9 | 1819 |
+| 14 | Oklahoma | SEC | +18.9 | +2.6 | +12.5 | +0.8 | +2.9 | 1740 |
 | 15 | Ole Miss | SEC | +17.9 | +10.5 | +3.9 | +0.6 | +2.9 | 1740 |
-| 16 | BYU | Big 12 | +17.4 | +6.9 | +5.9 | +0.5 | +4.1 | 1832 |
-| 17 | Iowa | Big Ten | +17.0 | +2.5 | +9.5 | +0.9 | +4.1 | 1833 |
+| 16 | BYU | Big 12 | +17.3 | +6.9 | +5.9 | +0.5 | +4.1 | 1832 |
+| 17 | Iowa | Big Ten | +16.7 | +2.5 | +9.2 | +0.8 | +4.2 | 1845 |
 | 18 | Louisville | ACC | +16.5 | +8.1 | +5.7 | +0.2 | +2.4 | 1702 |
-| 19 | Auburn | SEC | +16.1 | +6.8 | +6.7 | +0.6 | +2.0 | 1665 |
+| 19 | Auburn | SEC | +16.2 | +6.8 | +6.7 | +0.7 | +2.0 | 1665 |
 | 20 | USC | Big Ten | +15.2 | +11.0 | +0.7 | -0.1 | +3.5 | 1790 |
-| 21 | UCLA | Big Ten | +14.2 | +3.0 | +9.2 | +0.4 | +1.6 | 1638 |
+| 21 | UCLA | Big Ten | +14.2 | +3.0 | +9.2 | +0.3 | +1.6 | 1638 |
 | 22 | Arizona | Big 12 | +13.3 | +6.1 | +3.8 | +0.5 | +2.9 | 1739 |
 | 23 | Florida | SEC | +13.0 | +5.3 | +5.4 | +0.7 | +1.6 | 1636 |
-| 24 | Missouri | SEC | +12.7 | +4.4 | +6.1 | +0.1 | +2.0 | 1670 |
+| 24 | Missouri | SEC | +12.7 | +4.4 | +6.1 | +0.2 | +2.0 | 1670 |
 | 25 | Penn State | Big Ten | +12.4 | +4.6 | +6.2 | -0.1 | +1.8 | 1649 |
-| 26 | Nebraska | Big Ten | +12.4 | +4.7 | +6.7 | -0.2 | +1.2 | 1605 |
-| 27 | Washington | Big Ten | +12.2 | +4.3 | +5.0 | +0.0 | +3.0 | 1746 |
-| 28 | Wisconsin | Big Ten | +10.4 | +1.2 | +7.2 | +0.5 | +1.6 | 1634 |
-| 29 | Houston | Big 12 | +10.3 | +9.0 | -1.0 | +0.5 | +1.7 | 1648 |
-| 30 | Northwestern | Big Ten | +9.6 | +5.8 | +2.4 | +0.2 | +1.2 | 1604 |
-| 31 | Oklahoma State | Big 12 | +9.6 | +9.0 | -0.3 | +0.2 | +0.8 | 1570 |
-| 32 | Michigan | Big Ten | +9.6 | +0.7 | +8.3 | -0.4 | +1.0 | 1586 |
+| 26 | Nebraska | Big Ten | +12.4 | +4.6 | +6.7 | -0.2 | +1.2 | 1605 |
+| 27 | Washington | Big Ten | +12.2 | +4.3 | +4.9 | +0.0 | +3.0 | 1746 |
+| 28 | Wisconsin | Big Ten | +10.3 | +1.2 | +7.2 | +0.4 | +1.6 | 1634 |
+| 29 | Houston | Big 12 | +10.3 | +9.0 | -1.0 | +0.5 | +1.8 | 1648 |
+| 30 | Oklahoma State | Big 12 | +9.6 | +9.0 | -0.3 | +0.2 | +0.8 | 1570 |
+| 31 | Northwestern | Big Ten | +9.6 | +5.8 | +2.4 | +0.2 | +1.2 | 1604 |
+| 32 | Michigan | Big Ten | +9.5 | +0.7 | +8.3 | -0.4 | +1.0 | 1586 |
 | 33 | Iowa State | Big 12 | +8.4 | +5.7 | +1.7 | +0.7 | +0.4 | 1538 |
 | 34 | Texas A&M | SEC | +8.0 | -0.8 | +8.1 | +0.6 | +0.2 | 1522 |
 | 35 | SMU | ACC | +7.9 | +5.7 | +0.9 | -0.0 | +1.3 | 1613 |
 | 36 | Baylor | Big 12 | +7.9 | +0.3 | +6.2 | +0.6 | +0.8 | 1569 |
 | 37 | Virginia | ACC | +7.9 | +0.8 | +5.6 | +0.2 | +1.2 | 1601 |
 | 38 | Kansas | Big 12 | +7.4 | +4.8 | +3.0 | +0.0 | -0.4 | 1478 |
-| 39 | Kentucky | SEC | +7.1 | +2.6 | +2.8 | +0.6 | +1.1 | 1597 |
+| 39 | Kentucky | SEC | +7.2 | +2.6 | +2.8 | +0.6 | +1.1 | 1597 |
 | 40 | Boise State | Pac-12 | +7.0 | +6.8 | -2.3 | -0.1 | +2.6 | 1717 |
-| 41 | Colorado | Big 12 | +6.7 | +3.3 | +4.2 | -0.3 | -0.6 | 1464 |
-| 42 | South Carolina | SEC | +6.7 | +3.2 | +2.1 | +0.5 | +0.8 | 1570 |
+| 41 | South Carolina | SEC | +6.7 | +3.2 | +2.1 | +0.6 | +0.8 | 1570 |
+| 42 | Colorado | Big 12 | +6.7 | +3.3 | +4.2 | -0.3 | -0.6 | 1464 |
 | 43 | Duke | ACC | +5.9 | +3.1 | +1.3 | +0.1 | +1.4 | 1618 |
 | 44 | Clemson | ACC | +5.8 | -5.1 | +8.7 | +0.8 | +1.5 | 1626 |
 | 45 | Arizona State | Big 12 | +5.4 | +0.9 | +3.8 | +0.2 | +0.5 | 1549 |
@@ -128,21 +128,21 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 47 | North Carolina | ACC | +4.4 | +4.3 | -0.2 | -0.2 | +0.5 | 1550 |
 | 48 | Cincinnati | Big 12 | +4.2 | +9.1 | -5.0 | +0.1 | -0.1 | 1501 |
 | 49 | Kansas State | Big 12 | +4.2 | +3.0 | +2.2 | +0.4 | -1.4 | 1398 |
-| 50 | Illinois | Big Ten | +3.8 | +4.7 | -1.7 | +0.2 | +0.6 | 1553 |
-| 51 | Mississippi State | SEC | +3.5 | +1.3 | +3.0 | +0.1 | -0.9 | 1438 |
-| 52 | Vanderbilt | SEC | +3.4 | +1.4 | +1.4 | +0.8 | -0.2 | 1496 |
+| 50 | Illinois | Big Ten | +3.7 | +4.7 | -1.7 | +0.2 | +0.6 | 1553 |
+| 51 | Mississippi State | SEC | +3.6 | +1.3 | +3.0 | +0.1 | -0.9 | 1438 |
+| 52 | Vanderbilt | SEC | +3.5 | +1.4 | +1.5 | +0.8 | -0.2 | 1496 |
 | 53 | Liberty | Conference USA | +3.3 | +3.7 | -1.3 | +0.0 | +0.8 | 1575 |
 | 54 | James Madison | Sun Belt | +3.1 | +0.7 | +0.1 | +0.7 | +1.6 | 1639 |
-| 55 | Arkansas | SEC | +2.5 | +1.3 | +1.2 | +0.1 | -0.2 | 1496 |
+| 55 | Arkansas | SEC | +2.5 | +1.3 | +1.3 | +0.1 | -0.2 | 1496 |
 | 56 | UCF | Big 12 | +2.4 | +2.2 | +1.0 | -0.1 | -0.7 | 1454 |
-| 57 | Maryland | Big Ten | +2.4 | +0.9 | +2.8 | +0.1 | -1.4 | 1396 |
-| 58 | Oregon State | Pac-12 | +2.3 | +5.0 | -2.7 | -0.3 | +0.2 | 1521 |
+| 57 | Maryland | Big Ten | +2.3 | +0.9 | +2.8 | +0.1 | -1.4 | 1396 |
+| 58 | Oregon State | Pac-12 | +2.3 | +5.0 | -2.6 | -0.3 | +0.2 | 1521 |
 | 59 | UTSA | American Athletic | +2.2 | +1.3 | -1.1 | -0.0 | +2.1 | 1672 |
 | 60 | Florida State | ACC | +2.2 | +3.0 | +0.2 | -0.2 | -0.8 | 1445 |
 | 61 | North Texas | American Athletic | +1.9 | +6.3 | -5.1 | -0.6 | +1.3 | 1615 |
 | 62 | NC State | ACC | +1.8 | +4.9 | -2.4 | -0.5 | -0.3 | 1482 |
 | 63 | Texas State | Pac-12 | +1.2 | +7.2 | -5.7 | -1.1 | +0.9 | 1580 |
-| 64 | Memphis | American Athletic | +0.7 | +3.5 | -3.0 | -0.5 | +0.7 | 1561 |
+| 64 | Memphis | American Athletic | +0.7 | +3.5 | -2.9 | -0.5 | +0.7 | 1561 |
 | 65 | UConn | FBS Independents | +0.6 | +1.9 | -2.7 | +0.0 | +1.4 | 1618 |
 | 66 | New Mexico | Mountain West | +0.6 | -3.3 | +1.9 | +0.2 | +1.9 | 1657 |
 | 67 | Syracuse | ACC | +0.4 | +1.6 | +1.2 | -0.8 | -1.5 | 1386 |
@@ -164,7 +164,7 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 83 | South Florida | American Athletic | -3.6 | -1.4 | -2.3 | +0.1 | +0.1 | 1514 |
 | 84 | Air Force | Mountain West | -3.7 | +3.4 | -6.7 | -0.4 | +0.0 | 1510 |
 | 85 | Fresno State | Pac-12 | -4.0 | -1.5 | -2.4 | -0.0 | -0.0 | 1508 |
-| 86 | Stanford | ACC | -4.1 | +0.0 | -4.4 | -0.3 | +0.5 | 1552 |
+| 86 | Stanford | ACC | -4.1 | +0.0 | -4.3 | -0.3 | +0.5 | 1552 |
 | 87 | Georgia Tech | ACC | -4.7 | +0.7 | -4.3 | -0.2 | -0.9 | 1437 |
 | 88 | East Carolina | American Athletic | -4.7 | -7.0 | +3.9 | -1.3 | -0.3 | 1487 |
 | 89 | UNLV | Mountain West | -4.8 | -2.0 | -3.7 | +0.2 | +0.7 | 1561 |
@@ -179,7 +179,7 @@ Points per game better than an average FBS team on a neutral field, from opponen
 | 98 | Delaware | Conference USA | -7.1 | +0.4 | -6.1 | +0.1 | -1.4 | 1394 |
 | 99 | Louisiana | Sun Belt | -7.4 | -2.6 | -5.5 | +0.4 | +0.3 | 1536 |
 | 100 | Boston College | ACC | -7.7 | -4.0 | -2.3 | -0.7 | -0.7 | 1454 |
-| 101 | Utah State | Pac-12 | -8.7 | -8.2 | +1.5 | -1.0 | -0.9 | 1434 |
+| 101 | Utah State | Pac-12 | -8.7 | -8.2 | +1.5 | -1.1 | -0.9 | 1434 |
 | 102 | UAB | American Athletic | -9.2 | -8.3 | +0.2 | -0.0 | -1.1 | 1425 |
 | 103 | Kennesaw State | Conference USA | -9.2 | -2.9 | -4.7 | -0.4 | -1.2 | 1412 |
 | 104 | South Alabama | Sun Belt | -10.7 | -0.2 | -9.4 | +0.2 | -1.3 | 1409 |
@@ -220,7 +220,7 @@ Points per game better than an average FBS team on a neutral field, from opponen
 
 ## Current model fit
 
-- Fitted on 4525 games from seasons 2022–2026.
+- Fitted on 4526 games from seasons 2022–2026.
 - Home field on top of the ratings: 3.2 points (1.8 in conference games).
 - Extra FBS edge over FCS opponents beyond their ratings: 14.0 points.
 - Elo weight: 0.20 points of margin per point of Elo spread.
