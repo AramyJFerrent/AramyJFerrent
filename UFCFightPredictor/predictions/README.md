@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sun Dec 20, 2026 12:55 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Mon Dec 21, 2026 04:50 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -69,7 +69,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 3 | Brandon Moreno | 1895 | 231 | 13-7-2 | 2026-12-12 |
 |  | 4 | Alexandre Pantoja | 1894 | 239 | 14-5 | 2026-09-19 |
 |  | 5 | Tatsuro Taira | 1963 | 319 | 8-2 | 2026-05-09 |
-| Bantamweight | 1 | Petr Yan | 2147 | 229 | 13-4 | 2026-10-24 |
+| Bantamweight | 1 | Petr Yan | 2147 | 230 | 13-4 | 2026-10-24 |
 |  | 2 | Merab Dvalishvili | 2128 | 226 | 14-4 | 2026-10-24 |
 |  | 3 | Song Yadong | 2064 | 226 | 13-4-1 | 2026-08-29 |
 |  | 4 | Cory Sandhagen | 2059 | 233 | 11-6 | 2026-07-11 |
@@ -109,7 +109,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 3 | Mackenzie Dern | 1797 | 232 | 12-5 | 2026-08-15 |
 |  | 4 | Gillian Robertson | 1785 | 233 | 14-7 | 2026-08-15 |
 |  | 5 | Jessica Andrade | 1753 | 222 | 17-13 | 2025-08-16 |
-| Women's Flyweight | 1 | Valentina Shevchenko | 1998 | 256 | 15-3-1 | 2025-11-15 |
+| Women's Flyweight | 1 | Valentina Shevchenko | 1998 | 257 | 15-3-1 | 2025-11-15 |
 |  | 2 | Zhang Weili | 1981 | 259 | 10-3 | 2025-11-15 |
 |  | 3 | Erin Blanchfield | 1984 | 286 | 8-2 | 2026-10-17 |
 |  | 4 | Natalia Silva | 2007 | 312 | 9-0 | 2026-10-03 |
