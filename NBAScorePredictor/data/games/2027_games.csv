@@ -414,16 +414,16 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910146,2027,R,2026-12-20 00:00:00+00:00,ATL,ORL,99.0,91.0,4.0,False,State Farm Arena,Atlanta,GA
 401910147,2027,R,2026-12-20 01:00:00+00:00,DAL,CHI,128.0,107.0,4.0,False,American Airlines Center,Dallas,TX
 401910148,2027,R,2026-12-20 02:00:00+00:00,DEN,LAL,106.0,114.0,4.0,False,Ball Arena,Denver,CO
-401910149,2027,R,2026-12-20 20:00:00+00:00,BKN,WAS,,,,False,Barclays Center,Brooklyn,NY
-401910150,2027,R,2026-12-20 20:30:00+00:00,TOR,HOU,,,,False,Scotiabank Arena,Toronto,ON
-401910151,2027,R,2026-12-20 21:00:00+00:00,MEM,PHX,,,,False,FedExForum,Memphis,TN
-401910152,2027,R,2026-12-20 23:00:00+00:00,CLE,UTA,,,,False,Rocket Arena,Cleveland,OH
-401910153,2027,R,2026-12-20 23:00:00+00:00,MIA,SAC,,,,False,Kaseya Center,Miami,FL
-401910154,2027,R,2026-12-21 00:00:00+00:00,ATL,OKC,,,,False,State Farm Arena,Atlanta,GA
-401910155,2027,R,2026-12-21 00:00:00+00:00,NOP,SAS,,,,False,Smoothie King Center,New Orleans,LA
-401910156,2027,R,2026-12-21 01:00:00+00:00,BOS,DET,,,,False,TD Garden,Boston,MA
-401910157,2027,R,2026-12-21 01:00:00+00:00,MIL,GSW,,,,False,Fiserv Forum,Milwaukee,WI
-401910158,2027,R,2026-12-21 03:00:00+00:00,LAC,IND,,,,False,Intuit Dome,Inglewood,CA
+401910149,2027,R,2026-12-20 20:00:00+00:00,BKN,WAS,105.0,102.0,4.0,False,Barclays Center,Brooklyn,NY
+401910150,2027,R,2026-12-20 20:30:00+00:00,TOR,HOU,108.0,106.0,4.0,False,Scotiabank Arena,Toronto,ON
+401910151,2027,R,2026-12-20 21:00:00+00:00,MEM,PHX,96.0,105.0,4.0,False,FedExForum,Memphis,TN
+401910152,2027,R,2026-12-20 23:00:00+00:00,CLE,UTA,119.0,115.0,4.0,False,Rocket Arena,Cleveland,OH
+401910153,2027,R,2026-12-20 23:00:00+00:00,MIA,SAC,119.0,107.0,4.0,False,Kaseya Center,Miami,FL
+401910154,2027,R,2026-12-21 00:00:00+00:00,ATL,OKC,110.0,120.0,4.0,False,State Farm Arena,Atlanta,GA
+401910155,2027,R,2026-12-21 00:00:00+00:00,NOP,SAS,96.0,109.0,4.0,False,Smoothie King Center,New Orleans,LA
+401910156,2027,R,2026-12-21 01:00:00+00:00,BOS,DET,118.0,115.0,4.0,False,TD Garden,Boston,MA
+401910157,2027,R,2026-12-21 01:00:00+00:00,MIL,GSW,101.0,116.0,4.0,False,Fiserv Forum,Milwaukee,WI
+401910158,2027,R,2026-12-21 03:00:00+00:00,LAC,IND,124.0,132.0,4.0,False,Intuit Dome,Inglewood,CA
 401910159,2027,R,2026-12-22 00:00:00+00:00,CHA,PHI,,,,False,Spectrum Center,Charlotte,NC
 401910160,2027,R,2026-12-22 00:00:00+00:00,CLE,NYK,,,,False,Rocket Arena,Cleveland,OH
 401910161,2027,R,2026-12-22 00:00:00+00:00,ORL,SAC,,,,False,Kia Center,Orlando,FL
@@ -595,8 +595,8 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910322,2027,R,2027-01-13 01:00:00+00:00,MEM,DAL,,,,False,FedExForum,Memphis,TN
 401910323,2027,R,2027-01-13 01:00:00+00:00,MIL,DEN,,,,False,Fiserv Forum,Milwaukee,WI
 401910324,2027,R,2027-01-13 02:00:00+00:00,UTA,CHI,,,,False,Delta Center,Salt Lake City,UT
-401910325,2027,R,2027-01-13 03:00:00+00:00,POR,ORL,,,,False,Moda Center,Portland,OR
-401910326,2027,R,2027-01-13 04:00:00+00:00,GSW,SAC,,,,False,Chase Center,San Francisco,CA
+401910326,2027,R,2027-01-13 03:00:00+00:00,GSW,SAC,,,,False,Chase Center,San Francisco,CA
+401910325,2027,R,2027-01-13 04:00:00+00:00,POR,ORL,,,,False,Moda Center,Portland,OR
 401910327,2027,R,2027-01-14 00:00:00+00:00,ATL,CLE,,,,False,State Farm Arena,Atlanta,GA
 401910328,2027,R,2027-01-14 00:00:00+00:00,BOS,NYK,,,,False,TD Garden,Boston,MA
 401910329,2027,R,2027-01-14 00:00:00+00:00,IND,MIL,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
