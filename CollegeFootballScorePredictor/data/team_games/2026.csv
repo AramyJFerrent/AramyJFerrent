@@ -339,14 +339,14 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874035,2026,1,regular,West Florida,Southern Illinois,1,False,fcs,fcs,UAC,MVFC,56,56.0000,3.5797,23.0000,18.0000,1.0735,38.0000,2.5062,-1.0570,12,0,0,0.0000
 401874042,2026,1,regular,East Texas A&M,Mercer,0,False,fcs,fcs,Southland,Southern,70,64.0000,-7.4408,22.0000,29.0000,-10.7840,35.0000,3.3432,-2.1532,14,0,6,2.1014
 401874042,2026,1,regular,Mercer,East Texas A&M,1,False,fcs,fcs,Southern,Southland,63,63.0000,-6.3113,23.0000,29.0000,-3.1898,34.0000,-3.1215,2.1532,12,3,0,0.0000
-401874421,2026,1,regular,Prairie View A&M,South Carolina State,0,False,fcs,fcs,SWAC,MEAC,66,66.0000,20.4624,25.0000,31.0000,18.0883,35.0000,2.3742,3.6880,14,1,0,0.0000
-401874421,2026,1,regular,South Carolina State,Prairie View A&M,1,False,fcs,fcs,MEAC,SWAC,77,69.0000,-8.0283,28.0000,41.0000,-14.3555,28.0000,6.3272,-3.6880,14,2,8,7.9666
+401874421,2026,1,regular,Prairie View A&M,South Carolina State,0,False,fcs,fcs,SWAC,MEAC,64,64.0000,19.3049,24.0000,28.0000,16.0433,36.0000,3.2616,3.6016,14,1,0,0.0000
+401874421,2026,1,regular,South Carolina State,Prairie View A&M,1,False,fcs,fcs,MEAC,SWAC,77,69.0000,-8.0374,28.0000,41.0000,-14.3646,28.0000,6.3272,-3.6016,14,2,8,7.9666
 401917058,2026,1,regular,Campbell,Western Carolina,1,False,fcs,fcs,Coastal Athletic,Southern,81,81.0000,-5.8253,36.0000,47.0000,-5.8658,34.0000,0.0406,-0.6354,13,0,0,0.0000
 401917058,2026,1,regular,Western Carolina,Campbell,0,False,fcs,fcs,Southern,Coastal Athletic,62,62.0000,-1.2278,25.0000,47.0000,5.5986,15.0000,-6.8264,0.6354,13,2,0,0.0000
-401935634,2026,1,regular,South Dakota,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,63,38.0000,-7.0223,16.0000,21.0000,-9.0080,17.0000,1.9856,-1.6635,10,0,25,6.2362
-401935634,2026,1,regular,South Dakota State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,69,52.0000,8.8557,29.0000,21.0000,2.1051,31.0000,6.7505,1.6635,9,1,17,-0.3352
-401935635,2026,1,regular,Montana State,Stephen F. Austin,1,False,fcs,fcs,Big Sky,Southland,59,59.0000,7.1876,29.0000,28.0000,7.7633,31.0000,-0.5757,6.5991,11,2,0,0.0000
-401935635,2026,1,regular,Stephen F. Austin,Montana State,0,False,fcs,fcs,Southland,Big Sky,78,78.0000,6.0125,37.0000,46.0000,1.4716,32.0000,4.5409,-6.5991,12,0,0,0.0000
+401935634,2026,1,regular,South Dakota,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,63,38.0000,-7.0223,16.0000,21.0000,-9.0080,17.0000,1.9856,-1.6635,10,0,25,6.4190
+401935634,2026,1,regular,South Dakota State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,69,52.0000,8.8166,29.0000,21.0000,2.1085,31.0000,6.7081,1.6635,9,1,17,-0.4546
+401935635,2026,1,regular,Montana State,Stephen F. Austin,1,False,fcs,fcs,Big Sky,Southland,59,59.0000,7.1876,29.0000,28.0000,7.7608,31.0000,-0.5732,6.5991,11,2,0,0.0000
+401935635,2026,1,regular,Stephen F. Austin,Montana State,0,False,fcs,fcs,Southland,Big Sky,78,78.0000,6.0087,37.0000,46.0000,1.4678,32.0000,4.5409,-6.5991,12,0,0,0.0000
 401856670,2026,2,regular,Arkansas,Utah,0,False,fbs,fbs,SEC,Big 12,76,41.0000,-7.3239,12.0000,26.0000,-3.7344,15.0000,-3.5895,-3.2884,11,1,35,4.1893
 401856670,2026,2,regular,Utah,Arkansas,1,False,fbs,fbs,Big 12,SEC,60,36.0000,19.5210,22.0000,19.0000,9.1301,17.0000,10.3909,3.2884,10,0,24,-0.8661
 401856671,2026,2,regular,Auburn,Southern Miss,1,False,fbs,fbs,SEC,Sun Belt,84,68.0000,19.7367,35.0000,30.0000,6.7538,38.0000,12.9830,3.8467,11,2,16,-4.6991
@@ -3153,21 +3153,21 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401934113,2026,15,regular,Tarleton State,South Dakota,1,False,fcs,fcs,UAC,MVFC,72,72.0000,10.7930,32.0000,45.0000,8.2907,27.0000,2.5024,2.8491,12,1,0,0.0000
 401934114,2026,15,regular,Austin Peay,Stephen F. Austin,0,False,fcs,fcs,UAC,Southland,65,56.0000,0.7532,18.0000,35.0000,-1.8013,21.0000,2.5544,-3.7316,13,1,9,6.6605
 401934114,2026,15,regular,Stephen F. Austin,Austin Peay,1,False,fcs,fcs,Southland,UAC,69,69.0000,19.8174,36.0000,37.0000,21.1336,32.0000,-1.3162,3.7316,12,2,0,0.0000
-401874295,2026,17,postseason,BYU,Indiana,1,False,fbs,fbs,Big 12,Big Ten,63,63.0000,8.1916,30.0000,23.0000,7.6994,40.0000,0.4922,0.8801,7,1,0,0.0000
-401874295,2026,17,postseason,Indiana,BYU,0,False,fbs,fbs,Big Ten,Big 12,55,55.0000,7.3740,24.0000,25.0000,3.8937,30.0000,3.4803,-0.8801,9,0,0,0.0000
-401874296,2026,17,postseason,Iowa,Tennessee,0,False,fbs,fbs,Big Ten,SEC,60,60.0000,-5.8990,21.0000,24.0000,0.6426,36.0000,-6.5416,-4.6573,13,2,0,0.0000
-401874296,2026,17,postseason,Tennessee,Iowa,1,False,fbs,fbs,SEC,Big Ten,77,77.0000,3.8236,32.0000,46.0000,-1.9306,31.0000,5.7543,4.6573,13,1,0,0.0000
+401874295,2026,17,postseason,BYU,Indiana,1,False,fbs,fbs,Big 12,Big Ten,63,63.0000,8.1916,30.0000,23.0000,7.6994,40.0000,0.4922,0.9530,7,1,0,0.0000
+401874295,2026,17,postseason,Indiana,BYU,0,False,fbs,fbs,Big Ten,Big 12,55,55.0000,7.3780,24.0000,25.0000,3.8977,30.0000,3.4803,-0.9530,9,0,0,0.0000
+401874296,2026,17,postseason,Iowa,Tennessee,0,False,fbs,fbs,Big Ten,SEC,60,60.0000,-4.5709,21.0000,24.0000,0.6426,36.0000,-5.2134,5.2190,13,2,0,0.0000
+401874296,2026,17,postseason,Tennessee,Iowa,1,False,fbs,fbs,SEC,Big Ten,77,77.0000,3.8236,32.0000,46.0000,-1.9306,31.0000,5.7543,-5.2190,13,1,0,0.0000
 401874297,2026,17,postseason,Boise State,Texas,0,False,fbs,fbs,Pac-12,SEC,70,51.0000,-3.1394,14.0000,37.0000,1.8445,14.0000,-4.9839,-7.3900,12,0,19,4.2670
-401874297,2026,17,postseason,Texas,Boise State,1,False,fbs,fbs,SEC,Pac-12,71,63.0000,12.2220,34.0000,33.0000,7.2627,30.0000,4.9593,7.3900,12,3,8,-4.9324
-401874298,2026,17,postseason,Miami,Texas Tech,1,False,fbs,fbs,ACC,Big 12,76,76.0000,-3.9155,33.0000,52.0000,6.9191,24.0000,-10.8347,-1.1599,12,2,0,0.0000
-401874298,2026,17,postseason,Texas Tech,Miami,0,False,fbs,fbs,Big 12,ACC,64,64.0000,0.0731,25.0000,34.0000,-5.8836,30.0000,5.9567,1.1599,12,2,0,0.0000
-401874403,2026,17,postseason,Kennesaw State,Tulsa,0,True,fbs,fbs,Conference USA,American Athletic,69,69.0000,17.4023,30.0000,49.0000,23.0804,20.0000,-5.6782,0.4258,10,3,0,0.0000
-401874403,2026,17,postseason,Tulsa,Kennesaw State,1,True,fbs,fbs,American Athletic,Conference USA,71,71.0000,10.4784,34.0000,33.0000,9.7642,38.0000,0.7142,-0.4258,10,0,0,0.0000
+401874297,2026,17,postseason,Texas,Boise State,1,False,fbs,fbs,SEC,Pac-12,70,62.0000,17.8449,34.0000,33.0000,7.2621,29.0000,10.5828,7.3900,12,3,8,-4.9324
+401874298,2026,17,postseason,Miami,Texas Tech,1,False,fbs,fbs,ACC,Big 12,76,76.0000,-3.9155,33.0000,52.0000,6.9191,24.0000,-10.8347,0.3200,12,2,0,0.0000
+401874298,2026,17,postseason,Texas Tech,Miami,0,False,fbs,fbs,Big 12,ACC,65,65.0000,3.1223,25.0000,34.0000,-5.7856,31.0000,8.9079,-0.3200,12,2,0,0.0000
+401874403,2026,17,postseason,Kennesaw State,Tulsa,0,True,fbs,fbs,Conference USA,American Athletic,70,70.0000,17.5025,30.0000,50.0000,23.1807,20.0000,-5.6782,0.8056,10,3,0,0.0000
+401874403,2026,17,postseason,Tulsa,Kennesaw State,1,True,fbs,fbs,American Athletic,Conference USA,71,71.0000,10.4784,34.0000,33.0000,9.7638,38.0000,0.7146,-0.8056,10,0,0,0.0000
 401874404,2026,17,postseason,Buffalo,North Texas,0,True,fbs,fbs,Mid-American,American Athletic,73,73.0000,0.6574,27.0000,34.0000,-3.6608,39.0000,4.3182,2.3955,14,3,0,0.0000
-401874404,2026,17,postseason,North Texas,Buffalo,1,True,fbs,fbs,American Athletic,Mid-American,66,66.0000,13.1566,28.0000,39.0000,4.5261,27.0000,8.6306,-2.3955,14,1,0,0.0000
+401874404,2026,17,postseason,North Texas,Buffalo,1,True,fbs,fbs,American Athletic,Mid-American,66,66.0000,13.1566,29.0000,39.0000,4.5261,27.0000,8.6306,-2.3955,14,1,0,0.0000
 401874405,2026,17,postseason,Florida Atlantic,UConn,1,False,fbs,fbs,American Athletic,FBS Independents,78,54.0000,-17.5118,20.0000,37.0000,-7.3641,17.0000,-10.1477,-1.9692,13,1,24,17.2386
 401874405,2026,17,postseason,UConn,Florida Atlantic,0,False,fbs,fbs,FBS Independents,American Athletic,71,58.0000,0.1335,21.0000,26.0000,2.3997,32.0000,-2.2662,1.9692,12,0,13,3.0537
 401874406,2026,17,postseason,Alabama,Cincinnati,1,True,fbs,fbs,SEC,Big 12,70,70.0000,15.3226,36.0000,35.0000,15.2207,35.0000,0.1019,8.3960,10,3,0,0.0000
 401874406,2026,17,postseason,Cincinnati,Alabama,0,True,fbs,fbs,Big 12,SEC,59,59.0000,14.2053,25.0000,32.0000,-2.9058,27.0000,17.1112,-8.3960,11,2,0,0.0000
-401932016,2026,17,postseason,Fresno State,South Alabama,1,True,fbs,fbs,Pac-12,Sun Belt,66,55.0000,10.3987,26.0000,18.0000,7.7185,37.0000,2.6802,0.6208,12,1,11,-0.9289
-401932016,2026,17,postseason,South Alabama,Fresno State,0,True,fbs,fbs,Sun Belt,Pac-12,65,42.0000,-9.1601,11.0000,26.0000,7.0151,16.0000,-16.1752,-0.6208,12,0,23,-10.0168
+401932016,2026,17,postseason,Fresno State,South Alabama,1,True,fbs,fbs,Pac-12,Sun Belt,66,55.0000,10.3987,26.0000,18.0000,7.7222,37.0000,2.6765,0.6951,12,1,11,-0.9289
+401932016,2026,17,postseason,South Alabama,Fresno State,0,True,fbs,fbs,Sun Belt,Pac-12,65,42.0000,-4.6352,11.0000,26.0000,7.0138,16.0000,-11.6490,-0.6951,12,0,23,-9.8680
