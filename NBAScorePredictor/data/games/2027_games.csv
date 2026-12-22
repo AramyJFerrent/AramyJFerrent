@@ -424,16 +424,16 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910156,2027,R,2026-12-21 01:00:00+00:00,BOS,DET,118.0,115.0,4.0,False,TD Garden,Boston,MA
 401910157,2027,R,2026-12-21 01:00:00+00:00,MIL,GSW,101.0,116.0,4.0,False,Fiserv Forum,Milwaukee,WI
 401910158,2027,R,2026-12-21 03:00:00+00:00,LAC,IND,124.0,132.0,4.0,False,Intuit Dome,Inglewood,CA
-401910159,2027,R,2026-12-22 00:00:00+00:00,CHA,PHI,,,,False,Spectrum Center,Charlotte,NC
-401910160,2027,R,2026-12-22 00:00:00+00:00,CLE,NYK,,,,False,Rocket Arena,Cleveland,OH
-401910161,2027,R,2026-12-22 00:00:00+00:00,ORL,SAC,,,,False,Kia Center,Orlando,FL
-401910162,2027,R,2026-12-22 00:30:00+00:00,BKN,POR,,,,False,Barclays Center,Brooklyn,NY
-401910163,2027,R,2026-12-22 00:30:00+00:00,MIA,CHI,,,,False,Kaseya Center,Miami,FL
-401910164,2027,R,2026-12-22 01:00:00+00:00,MIN,PHX,,,,False,Target Center,Minneapolis,MN
-401910165,2027,R,2026-12-22 01:00:00+00:00,NOP,MEM,,,,False,Smoothie King Center,New Orleans,LA
-401910166,2027,R,2026-12-22 01:00:00+00:00,SAS,MIL,,,,False,Frost Bank Center,San Antonio,TX
-401910167,2027,R,2026-12-22 03:00:00+00:00,LAL,IND,,,,False,crypto.com Arena,Los Angeles,CA
-401910168,2027,R,2026-12-22 03:30:00+00:00,LAC,DEN,,,,False,Intuit Dome,Inglewood,CA
+401910159,2027,R,2026-12-22 00:00:00+00:00,CHA,PHI,107.0,96.0,4.0,False,Spectrum Center,Charlotte,NC
+401910160,2027,R,2026-12-22 00:00:00+00:00,CLE,NYK,107.0,100.0,4.0,False,Rocket Arena,Cleveland,OH
+401910161,2027,R,2026-12-22 00:00:00+00:00,ORL,SAC,136.0,103.0,4.0,False,Kia Center,Orlando,FL
+401910162,2027,R,2026-12-22 00:30:00+00:00,BKN,POR,112.0,95.0,4.0,False,Barclays Center,Brooklyn,NY
+401910163,2027,R,2026-12-22 00:30:00+00:00,MIA,CHI,128.0,122.0,4.0,False,Kaseya Center,Miami,FL
+401910164,2027,R,2026-12-22 01:00:00+00:00,MIN,PHX,113.0,119.0,4.0,False,Target Center,Minneapolis,MN
+401910165,2027,R,2026-12-22 01:00:00+00:00,NOP,MEM,90.0,102.0,4.0,False,Smoothie King Center,New Orleans,LA
+401910166,2027,R,2026-12-22 01:00:00+00:00,SAS,MIL,118.0,103.0,4.0,False,Frost Bank Center,San Antonio,TX
+401910167,2027,R,2026-12-22 03:00:00+00:00,LAL,IND,109.0,108.0,4.0,False,crypto.com Arena,Los Angeles,CA
+401910168,2027,R,2026-12-22 03:30:00+00:00,LAC,DEN,88.0,126.0,4.0,False,Intuit Dome,Inglewood,CA
 401910169,2027,R,2026-12-23 00:00:00+00:00,WAS,TOR,,,,False,Capital One Arena,Washington,DC
 401910170,2027,R,2026-12-23 01:00:00+00:00,OKC,DET,,,,False,Paycom Center,Oklahoma City,OK
 401910171,2027,R,2026-12-23 03:30:00+00:00,GSW,DAL,,,,False,Chase Center,San Francisco,CA
