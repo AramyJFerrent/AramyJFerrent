@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Mon Dec 21, 2026 04:50 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Tue Dec 22, 2026 03:00 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -84,7 +84,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 3 | Charles Oliveira | 2118 | 205 | 25-12 | 2026-12-12 |
 |  | 4 | Arman Tsarukyan | 2148 | 269 | 11-2 | 2026-09-19 |
 |  | 5 | Dustin Poirier | 2096 | 231 | 22-9 | 2025-07-19 |
-| Welterweight | 1 | Islam Makhachev | 2278 | 234 | 18-1 | 2026-08-15 |
+| Welterweight | 1 | Islam Makhachev | 2278 | 235 | 18-1 | 2026-08-15 |
 |  | 2 | Max Holloway | 2190 | 213 | 24-9 | 2026-07-11 |
 |  | 3 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
 |  | 4 | Michael Morales | 2245 | 324 | 7-0 | 2025-11-15 |
@@ -105,7 +105,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 4 | Tom Aspinall | 2279 | 303 | 8-1 | 2025-10-25 |
 |  | 5 | Curtis Blaydes | 2161 | 240 | 15-6 | 2026-09-12 |
 | Women's Strawweight | 1 | Tatiana Suarez | 2021 | 296 | 10-1 | 2026-11-07 |
-|  | 2 | Virna Jandiroba | 1834 | 243 | 9-5 | 2026-11-07 |
+|  | 2 | Virna Jandiroba | 1834 | 244 | 9-5 | 2026-11-07 |
 |  | 3 | Mackenzie Dern | 1797 | 232 | 12-5 | 2026-08-15 |
 |  | 4 | Gillian Robertson | 1785 | 233 | 14-7 | 2026-08-15 |
 |  | 5 | Jessica Andrade | 1753 | 222 | 17-13 | 2025-08-16 |
