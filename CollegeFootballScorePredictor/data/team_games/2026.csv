@@ -3169,5 +3169,9 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874405,2026,17,postseason,UConn,Florida Atlantic,0,False,fbs,fbs,FBS Independents,American Athletic,71,58.0000,0.1335,21.0000,26.0000,2.3997,32.0000,-2.2662,1.9692,12,0,13,3.0537
 401874406,2026,17,postseason,Alabama,Cincinnati,1,True,fbs,fbs,SEC,Big 12,70,70.0000,15.3226,36.0000,35.0000,15.2207,35.0000,0.1019,8.3960,10,3,0,0.0000
 401874406,2026,17,postseason,Cincinnati,Alabama,0,True,fbs,fbs,Big 12,SEC,59,59.0000,14.2053,25.0000,32.0000,-2.9058,27.0000,17.1112,-8.3960,11,2,0,0.0000
+401874407,2026,17,postseason,App State,Middle Tennessee,0,True,fbs,fbs,Sun Belt,Conference USA,69,50.0000,22.1355,29.0000,24.0000,8.2748,26.0000,13.8608,1.3986,10,1,19,-2.6538
+401874407,2026,17,postseason,Middle Tennessee,App State,1,True,fbs,fbs,Conference USA,Sun Belt,66,43.0000,-4.3001,16.0000,25.0000,-6.5212,18.0000,2.2210,-1.3986,11,1,23,4.1164
+401874408,2026,17,postseason,Texas State,Western Michigan,1,True,fbs,fbs,Pac-12,Mid-American,62,48.0000,14.7838,28.0000,22.0000,2.1185,26.0000,12.6653,1.6515,13,0,14,8.4987
+401874408,2026,17,postseason,Western Michigan,Texas State,0,True,fbs,fbs,Mid-American,Pac-12,67,48.0000,3.4754,16.0000,24.0000,9.8042,24.0000,-6.3288,-1.6515,14,1,19,2.4333
 401932016,2026,17,postseason,Fresno State,South Alabama,1,True,fbs,fbs,Pac-12,Sun Belt,66,55.0000,10.3987,26.0000,18.0000,7.7222,37.0000,2.6765,0.6951,12,1,11,-0.9289
 401932016,2026,17,postseason,South Alabama,Fresno State,0,True,fbs,fbs,Sun Belt,Pac-12,65,42.0000,-4.6352,11.0000,26.0000,7.0138,16.0000,-11.6490,-0.6951,12,0,23,-9.8680
