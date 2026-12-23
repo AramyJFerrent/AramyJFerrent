@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Tue Dec 22, 2026 03:00 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Wed Dec 23, 2026 02:41 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -77,7 +77,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 | Featherweight | 1 | Alexander Volkanovski | 2214 | 227 | 16-3 | 2026-10-24 |
 |  | 2 | Diego Lopes | 2188 | 252 | 8-3 | 2026-12-12 |
 |  | 3 | Aljamain Sterling | 2073 | 222 | 18-6 | 2026-11-21 |
-|  | 4 | Jean Silva | 2075 | 302 | 7-1 | 2026-09-12 |
+|  | 4 | Jean Silva | 2075 | 303 | 7-1 | 2026-09-12 |
 |  | 5 | Jose Aldo | 2015 | 248 | 14-9 | 2025-05-10 |
 | Lightweight | 1 | Ilia Topuria | 2274 | 298 | 9-1 | 2026-06-14 |
 |  | 2 | Justin Gaethje | 2193 | 241 | 11-5 | 2026-06-14 |
