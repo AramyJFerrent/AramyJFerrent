@@ -3173,5 +3173,11 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874407,2026,17,postseason,Middle Tennessee,App State,1,True,fbs,fbs,Conference USA,Sun Belt,66,43.0000,-4.3001,16.0000,25.0000,-6.5212,18.0000,2.2210,-1.3986,11,1,23,4.1164
 401874408,2026,17,postseason,Texas State,Western Michigan,1,True,fbs,fbs,Pac-12,Mid-American,62,48.0000,14.7838,28.0000,22.0000,2.1185,26.0000,12.6653,1.6515,13,0,14,8.4987
 401874408,2026,17,postseason,Western Michigan,Texas State,0,True,fbs,fbs,Mid-American,Pac-12,67,48.0000,3.4754,16.0000,24.0000,9.8042,24.0000,-6.3288,-1.6515,14,1,19,2.4333
+401874409,2026,17,postseason,Delaware,Miami (OH),0,True,fbs,fbs,Conference USA,Mid-American,83,83.0000,-3.5721,30.0000,54.0000,3.1576,29.0000,-6.7297,-5.0595,12,1,0,0.0000
+401874409,2026,17,postseason,Miami (OH),Delaware,1,True,fbs,fbs,Mid-American,Conference USA,46,46.0000,8.4251,16.0000,17.0000,-4.9157,29.0000,13.3407,5.0595,11,0,0,0.0000
+401874410,2026,17,postseason,Georgia Southern,Toledo,1,True,fbs,fbs,Sun Belt,Mid-American,56,56.0000,-0.8817,21.0000,35.0000,1.6851,21.0000,-2.5667,-9.3451,11,0,0,0.0000
+401874410,2026,17,postseason,Toledo,Georgia Southern,0,True,fbs,fbs,Mid-American,Sun Belt,73,73.0000,-18.0791,22.0000,34.0000,-11.0074,39.0000,-7.0717,9.3451,12,2,0,0.0000
 401932016,2026,17,postseason,Fresno State,South Alabama,1,True,fbs,fbs,Pac-12,Sun Belt,66,55.0000,10.3987,26.0000,18.0000,7.7222,37.0000,2.6765,0.6951,12,1,11,-0.9289
 401932016,2026,17,postseason,South Alabama,Fresno State,0,True,fbs,fbs,Sun Belt,Pac-12,65,42.0000,-4.6352,11.0000,26.0000,7.0138,16.0000,-11.6490,-0.6951,12,0,23,-9.8680
+401874411,2026,18,postseason,Arizona State,Washington,0,True,fbs,fbs,Big 12,Big Ten,61,61.0000,-7.2730,20.0000,31.0000,-16.1244,30.0000,8.8515,-0.3404,14,1,0,0.0000
+401874411,2026,18,postseason,Washington,Arizona State,1,True,fbs,fbs,Big Ten,Big 12,70,70.0000,-3.4000,25.0000,40.0000,3.2358,30.0000,-6.6357,0.3404,13,2,0,0.0000

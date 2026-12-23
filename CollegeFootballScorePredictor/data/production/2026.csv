@@ -312,40 +312,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5306766,Arizona,0,0,0,1
 5377779,Arizona,0,0,0,3
 4432765,Arizona State,0,0,0,2
-4597499,Arizona State,218,0,2,0
+4597499,Arizona State,232,0,2,0
 4602193,Arizona State,0,0,0,3
 4685626,Arizona State,0,0,0,1
 4804883,Arizona State,0,23,0,0
 4869551,Arizona State,0,0,0,3
 4870850,Arizona State,0,507,0,0
-4870992,Arizona State,0,0,0,10
-4900771,Arizona State,0,8,136,0
+4870992,Arizona State,0,0,0,11
+4900771,Arizona State,0,23,143,0
 4917619,Arizona State,0,21,0,0
 4923268,Arizona State,0,0,0,4
 5027539,Arizona State,0,0,0,3
 5031157,Arizona State,0,1202,9,0
-5077117,Arizona State,0,0,0,10
+5077117,Arizona State,0,0,0,11
 5078918,Arizona State,0,0,0,11
 5079305,Arizona State,0,0,0,5
-5110535,Arizona State,6,89,367,0
+5110535,Arizona State,6,89,382,0
 5110569,Arizona State,0,64,0,0
 5127743,Arizona State,0,0,0,1
+5141026,Arizona State,0,0,0,1
 5141378,Arizona State,1236,6,144,0
 5141480,Arizona State,0,40,0,0
 5145591,Arizona State,0,0,0,3
 5147229,Arizona State,0,0,0,5
 5147693,Arizona State,0,0,0,3
-5159831,Arizona State,28,143,26,0
-5164354,Arizona State,0,29,1,0
-5164362,Arizona State,0,198,0,0
+5159831,Arizona State,28,145,26,0
+5164354,Arizona State,0,42,1,0
+5164362,Arizona State,0,205,0,0
 5207782,Arizona State,0,0,0,5
-5209295,Arizona State,1071,9,175,0
-5209382,Arizona State,9,151,797,0
+5209295,Arizona State,1200,9,255,0
+5209382,Arizona State,9,154,863,0
+5211162,Arizona State,0,0,0,1
 5216317,Arizona State,0,13,15,0
-5219133,Arizona State,0,0,0,4
-5257046,Arizona State,0,54,20,0
+5219133,Arizona State,0,0,0,5
+5257046,Arizona State,0,132,25,0
 5264247,Arizona State,0,0,0,4
-5282578,Arizona State,0,0,0,1
+5282578,Arizona State,0,0,0,2
 5310169,Arizona State,0,0,0,1
 5331412,Arizona State,0,0,0,1
 3116099,Arkansas,5,130,0,0
@@ -1611,29 +1613,29 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5298694,Dayton,0,0,0,3
 5308786,Dayton,0,0,0,6
 5439412,Dayton,0,0,0,1
-4680024,Delaware,0,437,0,0
+4680024,Delaware,0,534,0,0
 4870585,Delaware,0,0,0,1
-4887640,Delaware,0,354,228,0
+4887640,Delaware,0,386,236,0
 4917133,Delaware,0,0,0,2
-5086952,Delaware,0,122,513,0
+5086952,Delaware,0,124,519,0
 5086956,Delaware,0,208,0,0
 5086960,Delaware,0,0,0,2
-5087158,Delaware,0,0,0,6
-5153846,Delaware,2789,0,238,0
+5087158,Delaware,0,0,0,7
+5153846,Delaware,3118,0,264,0
 5153851,Delaware,0,0,0,3
-5153857,Delaware,0,0,0,4
+5153857,Delaware,0,0,0,5
 5153858,Delaware,0,0,0,2
-5153870,Delaware,0,431,0,0
-5157266,Delaware,15,612,20,0
-5161800,Delaware,75,107,192,0
+5153870,Delaware,0,458,0,0
+5157266,Delaware,15,757,20,0
+5161800,Delaware,75,123,209,0
 5166833,Delaware,0,0,0,8
 5224762,Delaware,68,0,6,0
-5224764,Delaware,0,863,0,0
+5224764,Delaware,0,924,0,0
 5224768,Delaware,0,0,0,3
 5224774,Delaware,0,0,0,1
 5224777,Delaware,0,0,0,1
 5224783,Delaware,0,33,0,0
-5289314,Delaware,311,15,59,0
+5289314,Delaware,369,15,69,0
 5295765,Delaware,0,80,0,0
 5296312,Delaware,143,0,18,0
 5296317,Delaware,0,0,0,10
@@ -1642,7 +1644,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5296322,Delaware,0,0,0,3
 5296324,Delaware,0,0,0,1
 5296326,Delaware,0,0,0,1
-5296328,Delaware,0,139,0,0
+5296328,Delaware,0,146,0,0
 5327493,Delaware,0,0,0,4
 4429242,Delaware State,0,0,0,2
 4606658,Delaware State,0,0,70,0
@@ -2418,42 +2420,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5263766,Georgia,0,441,0,0
 5291727,Georgia,0,0,0,1
 4685348,Georgia Southern,0,84,84,0
-4685364,Georgia Southern,0,336,0,0
-4685740,Georgia Southern,3179,0,119,0
-4698179,Georgia Southern,0,507,0,0
-4838527,Georgia Southern,0,680,20,0
-4838553,Georgia Southern,0,0,0,6
+4685364,Georgia Southern,0,381,0,0
+4685740,Georgia Southern,3385,0,136,0
+4698179,Georgia Southern,0,570,0,0
+4838527,Georgia Southern,0,702,20,0
+4838553,Georgia Southern,0,0,0,8
 4869962,Georgia Southern,0,202,0,0
-4876754,Georgia Southern,0,0,0,12
+4876754,Georgia Southern,0,0,0,13
 4879816,Georgia Southern,0,0,0,1
-4912238,Georgia Southern,211,0,2,0
-5079736,Georgia Southern,26,832,0,0
+4912238,Georgia Southern,253,0,2,0
+5079736,Georgia Southern,26,911,0,0
 5081203,Georgia Southern,0,0,0,1
-5083242,Georgia Southern,0,0,0,4
+5083242,Georgia Southern,0,0,0,5
 5085349,Georgia Southern,0,0,0,1
-5085445,Georgia Southern,0,0,0,3
+5085445,Georgia Southern,0,0,0,5
 5086528,Georgia Southern,0,0,0,5
 5091788,Georgia Southern,0,0,0,1
-5102931,Georgia Southern,0,0,0,7
-5123988,Georgia Southern,32,50,3,0
+5102931,Georgia Southern,0,0,0,8
+5123988,Georgia Southern,32,77,3,0
 5146901,Georgia Southern,0,0,0,2
-5148358,Georgia Southern,0,0,0,4
-5151111,Georgia Southern,0,22,70,0
-5151112,Georgia Southern,0,158,372,0
+5148358,Georgia Southern,0,0,0,5
+5151111,Georgia Southern,0,22,71,0
+5151112,Georgia Southern,0,159,388,0
 5153807,Georgia Southern,0,0,0,3
-5155780,Georgia Southern,0,174,207,0
+5155780,Georgia Southern,0,185,207,0
 5209398,Georgia Southern,0,0,0,5
-5212641,Georgia Southern,145,0,374,0
+5212641,Georgia Southern,145,0,390,0
 5223093,Georgia Southern,0,385,0,0
-5224703,Georgia Southern,0,0,0,4
+5224703,Georgia Southern,0,0,0,7
 5258304,Georgia Southern,0,0,0,2
 5258306,Georgia Southern,0,0,0,2
 5291806,Georgia Southern,0,20,45,0
 5301238,Georgia Southern,0,0,0,4
 5303239,Georgia Southern,0,31,0,0
 5327280,Georgia Southern,0,0,0,2
-5390042,Georgia Southern,0,0,0,2
-5390044,Georgia Southern,0,81,310,0
+5390042,Georgia Southern,0,0,0,3
+5390044,Georgia Southern,0,81,330,0
 4611768,Georgia State,0,0,0,1
 4812474,Georgia State,50,372,0,0
 4888163,Georgia State,0,47,0,0
@@ -4028,13 +4030,14 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4876642,Miami (OH),0,621,0,0
 4893102,Miami (OH),0,0,0,17
 4916956,Miami (OH),0,0,0,5
-5079772,Miami (OH),0,379,0,0
+5079772,Miami (OH),0,440,0,0
 5080561,Miami (OH),0,0,0,3
 5085354,Miami (OH),0,317,0,0
-5086467,Miami (OH),0,0,0,2
+5086467,Miami (OH),0,0,0,3
 5101111,Miami (OH),0,0,0,4
 5101122,Miami (OH),0,0,0,2
-5136179,Miami (OH),0,0,0,4
+5136179,Miami (OH),0,0,0,5
+5136181,Miami (OH),0,0,0,1
 5139055,Miami (OH),0,38,5,0
 5140696,Miami (OH),0,0,0,1
 5141549,Miami (OH),1096,0,97,0
@@ -4043,18 +4046,19 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5151444,Miami (OH),0,0,0,1
 5151445,Miami (OH),0,0,0,2
 5151675,Miami (OH),0,0,0,4
-5153885,Miami (OH),0,73,570,0
+5153885,Miami (OH),0,88,694,0
 5157328,Miami (OH),0,0,0,1
 5164357,Miami (OH),0,97,0,0
-5189534,Miami (OH),0,0,0,3
+5189534,Miami (OH),0,0,0,7
 5191893,Miami (OH),0,0,0,1
-5193270,Miami (OH),0,21,560,0
-5193312,Miami (OH),0,0,2,1
-5209576,Miami (OH),0,96,0,0
-5214639,Miami (OH),0,0,110,0
+5193270,Miami (OH),0,21,627,0
+5193312,Miami (OH),0,0,2,2
+5209576,Miami (OH),0,109,0,0
+5214639,Miami (OH),0,0,111,0
+5215012,Miami (OH),0,0,0,1
 5215267,Miami (OH),0,0,0,3
-5280838,Miami (OH),445,0,191,0
-5293035,Miami (OH),15,242,188,0
+5280838,Miami (OH),534,0,295,0
+5293035,Miami (OH),15,242,213,0
 5388435,Miami (OH),789,0,302,0
 4603101,Michigan,0,0,0,1
 4794102,Michigan,0,0,0,5
@@ -7309,7 +7313,8 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4882061,Toledo,0,70,0,0
 4941014,Toledo,0,0,0,3
 5076049,Toledo,0,0,0,6
-5078063,Toledo,0,174,703,0
+5078063,Toledo,0,184,725,0
+5079699,Toledo,0,3,24,0
 5082330,Toledo,3148,0,98,0
 5083458,Toledo,0,28,0,0
 5092811,Toledo,0,117,1004,0
@@ -7317,22 +7322,24 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5092826,Toledo,0,0,0,3
 5109511,Toledo,0,50,0,0
 5153289,Toledo,0,0,0,3
-5153399,Toledo,0,902,0,0
-5153403,Toledo,0,0,0,6
+5153399,Toledo,0,946,0,0
+5153403,Toledo,0,0,0,7
 5153404,Toledo,0,0,0,4
 5157388,Toledo,0,0,0,2
-5162858,Toledo,0,638,0,0
-5164730,Toledo,0,23,483,0
+5162858,Toledo,0,672,-8,0
+5164730,Toledo,0,23,525,0
 5165982,Toledo,0,0,0,3
+5200190,Toledo,62,0,9,0
 5220128,Toledo,0,0,0,9
 5220133,Toledo,0,222,0,0
-5222609,Toledo,0,0,0,11
+5222609,Toledo,0,0,0,12
 5224269,Toledo,0,0,0,7
 5225646,Toledo,0,167,0,0
 5227167,Toledo,0,0,0,14
-5230932,Toledo,0,441,-4,0
+5230932,Toledo,0,468,-4,0
 5252597,Toledo,0,0,0,3
-5300317,Toledo,0,0,0,2
+5300317,Toledo,0,0,0,3
+5394415,Toledo,64,0,22,0
 4876663,Towson,0,0,0,8
 4880840,Towson,0,0,0,2
 5092663,Towson,0,263,0,0
@@ -8280,38 +8287,39 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5382529,Wake Forest,0,139,488,0
 5382532,Wake Forest,0,0,0,1
 4601283,Washington,0,19,175,0
-4685239,Washington,0,0,0,2
+4685239,Washington,0,0,0,3
 4816094,Washington,0,0,0,1
-4870868,Washington,0,64,240,0
+4870868,Washington,0,69,234,0
 4871068,Washington,0,403,0,0
 4896317,Washington,0,0,0,2
 4911674,Washington,0,0,0,4
-4918439,Washington,0,0,0,3
+4918439,Washington,0,0,0,5
 4923299,Washington,0,0,0,7
 5077303,Washington,0,0,0,2
-5079318,Washington,608,0,-5,0
+5077668,Washington,0,6,17,0
+5079318,Washington,610,0,-5,0
 5079343,Washington,0,0,0,4
-5079373,Washington,0,318,0,0
-5079653,Washington,2466,0,520,0
-5120377,Washington,0,0,0,5
-5141559,Washington,0,1071,3,0
+5079373,Washington,0,370,0,0
+5079653,Washington,2751,0,555,0
+5120377,Washington,0,0,0,6
+5141559,Washington,0,1137,3,0
 5142595,Washington,0,0,0,5
-5152504,Washington,0,0,0,12
+5152504,Washington,0,0,0,13
 5152808,Washington,0,0,0,1
-5158960,Washington,0,72,0,0
-5164338,Washington,0,289,0,0
+5158960,Washington,0,74,0,0
+5164338,Washington,0,317,0,0
 5165125,Washington,0,0,0,1
-5166797,Washington,58,724,33,0
+5166797,Washington,74,820,40,0
 5167175,Washington,0,0,0,8
 5198507,Washington,0,29,0,0
-5200430,Washington,0,57,368,0
-5201879,Washington,0,0,0,7
+5200430,Washington,0,69,386,0
+5201879,Washington,0,0,0,8
 5209302,Washington,0,4,28,0
 5209396,Washington,0,0,0,2
-5274332,Washington,0,48,-6,0
+5274332,Washington,0,83,-6,0
 5276964,Washington,0,0,0,1
 5276974,Washington,0,0,0,5
-5277004,Washington,0,0,0,1
+5277004,Washington,0,0,0,2
 4431200,Washington State,0,0,0,4
 4431227,Washington State,0,0,0,2
 4685297,Washington State,0,218,0,0
