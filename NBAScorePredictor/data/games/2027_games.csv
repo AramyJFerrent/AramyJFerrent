@@ -434,9 +434,9 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910166,2027,R,2026-12-22 01:00:00+00:00,SAS,MIL,118.0,103.0,4.0,False,Frost Bank Center,San Antonio,TX
 401910167,2027,R,2026-12-22 03:00:00+00:00,LAL,IND,109.0,108.0,4.0,False,crypto.com Arena,Los Angeles,CA
 401910168,2027,R,2026-12-22 03:30:00+00:00,LAC,DEN,88.0,126.0,4.0,False,Intuit Dome,Inglewood,CA
-401910169,2027,R,2026-12-23 00:00:00+00:00,WAS,TOR,,,,False,Capital One Arena,Washington,DC
-401910170,2027,R,2026-12-23 01:00:00+00:00,OKC,DET,,,,False,Paycom Center,Oklahoma City,OK
-401910171,2027,R,2026-12-23 03:30:00+00:00,GSW,DAL,,,,False,Chase Center,San Francisco,CA
+401910169,2027,R,2026-12-23 00:00:00+00:00,WAS,TOR,109.0,102.0,4.0,False,Capital One Arena,Washington,DC
+401910170,2027,R,2026-12-23 01:00:00+00:00,OKC,DET,117.0,127.0,4.0,False,Paycom Center,Oklahoma City,OK
+401910171,2027,R,2026-12-23 03:30:00+00:00,GSW,DAL,118.0,128.0,4.0,False,Chase Center,San Francisco,CA
 401910172,2027,R,2026-12-24 00:00:00+00:00,ATL,DET,,,,False,State Farm Arena,Atlanta,GA
 401910173,2027,R,2026-12-24 00:00:00+00:00,ORL,CHA,,,,False,Kia Center,Orlando,FL
 401910174,2027,R,2026-12-24 00:00:00+00:00,WAS,CLE,,,,False,Capital One Arena,Washington,DC
