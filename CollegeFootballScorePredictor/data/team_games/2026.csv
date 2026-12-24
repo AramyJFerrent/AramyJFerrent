@@ -3181,3 +3181,11 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401932016,2026,17,postseason,South Alabama,Fresno State,0,True,fbs,fbs,Sun Belt,Pac-12,65,42.0000,-4.6352,11.0000,26.0000,7.0138,16.0000,-11.6490,-0.6951,12,0,23,-9.8680
 401874411,2026,18,postseason,Arizona State,Washington,0,True,fbs,fbs,Big 12,Big Ten,61,61.0000,-7.2730,20.0000,31.0000,-16.1244,30.0000,8.8515,-0.3404,14,1,0,0.0000
 401874411,2026,18,postseason,Washington,Arizona State,1,True,fbs,fbs,Big Ten,Big 12,70,70.0000,-3.4000,25.0000,40.0000,3.2358,30.0000,-6.6357,0.3404,13,2,0,0.0000
+401874412,2026,18,postseason,Jacksonville State,Louisiana,1,True,fbs,fbs,Conference USA,Sun Belt,46,46.0000,-2.9105,18.0000,33.0000,-0.9804,13.0000,-1.9302,-0.2104,12,1,0,0.0000
+401874412,2026,18,postseason,Louisiana,Jacksonville State,0,True,fbs,fbs,Sun Belt,Conference USA,77,77.0000,-5.5266,31.0000,20.0000,-8.1440,57.0000,2.6174,0.2104,12,1,0,0.0000
+401874413,2026,18,postseason,Air Force,UTSA,1,True,fbs,fbs,Mountain West,American Athletic,60,37.0000,15.9596,19.0000,4.0000,4.1400,33.0000,11.8197,-1.1561,8,1,23,-12.1045
+401874413,2026,18,postseason,UTSA,Air Force,0,True,fbs,fbs,American Athletic,Mountain West,51,25.0000,-7.7476,6.0000,16.0000,-4.0777,9.0000,-3.6699,1.1561,8,0,26,14.4227
+401874414,2026,18,postseason,Liberty,New Mexico,0,True,fbs,fbs,Conference USA,Mountain West,78,78.0000,3.1642,33.0000,45.0000,-9.0546,33.0000,12.2188,-3.2652,11,2,0,0.0000
+401874414,2026,18,postseason,New Mexico,Liberty,1,True,fbs,fbs,Mountain West,Conference USA,55,55.0000,12.1777,24.0000,30.0000,2.6428,25.0000,9.5348,3.2652,11,4,0,0.0000
+401915245,2026,18,postseason,Oregon State,Stanford,1,True,fbs,fbs,Pac-12,ACC,65,65.0000,9.6146,30.0000,39.0000,3.4934,26.0000,6.1213,-6.3748,12,0,0,0.0000
+401915245,2026,18,postseason,Stanford,Oregon State,0,True,fbs,fbs,ACC,Pac-12,69,69.0000,9.9061,30.0000,35.0000,11.2402,34.0000,-1.3341,6.3748,13,5,0,0.0000
