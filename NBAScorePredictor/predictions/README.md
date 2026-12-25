@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Thu Dec 24, 2026 05:12 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Thu Dec 24, 2026 08:37 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -16,9 +16,9 @@ The edge columns check every side of the spread, the moneyline and the total for
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12:00 PM | SAS @ NYK | SAS 109, NYK 105 | SAS 65% | SAS -185 / NYK +185<br>posted SAS -216 / NYK +180 | SAS -4.7 / SAS -5.5 (fav covers 49%) | 213.7 / 213.5 (over 49%) | 95–123 / 91–119 | 5% | SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.5)<br>NYK: Landry Shamet (out); Miles McBride (out) (-0.6) | no edge | no edge | no edge |
 | 2:30 PM | MIA @ BOS | MIA 110, BOS 117 | BOS 69% | MIA +225 / BOS -225<br>posted MIA +190 / BOS -229 | BOS -6.9 / BOS -6.5 (fav covers 51%) | 226.5 / 226.5 (over 50%) | 95–124 / 103–131 | 5% | – | no edge | no edge | no edge |
-| 5:00 PM | PHI @ LAL | PHI 110, LAL 114 | LAL 62% | PHI +160 / LAL -160<br>posted PHI +126 / LAL -149 | LAL -3.9 / LAL -3.5 (fav covers 53%) | 223.8 / 223.5 (over 50%) | 95–125 / 100–128 | 5% | PHI: LeBron James (day-to-day); Joel Embiid (out) (-1.9)<br>LAL: Luka Doncic (day-to-day) (-0.8) | no edge | no edge | no edge |
-| 8:00 PM | OKC @ MIN | OKC 110, MIN 115 | MIN 66% | OKC +190 / MIN -190<br>posted OKC +184 / MIN -221 | MIN -5.4 / MIN -5.5 (fav covers 51%) | 224.5 / 224.5 (over 49%) | 95–124 / 100–129 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Ajay Mitchell (out); Cason Wallace (out); Jaylin Williams (out) (-1.0)<br>MIN: Anthony Edwards (out); Terrence Shannon Jr. (day-to-day); Joan Beringer (out) (-0.1) | no edge | no edge | no edge |
-| 10:30 PM | DEN @ GSW | DEN 119, GSW 117 | DEN 58% | DEN -135 / GSW +135<br>posted DEN -146 / GSW +123 | DEN -2.5 / DEN -2.5 (fav covers 52%) | 235.6 / 235.5 (over 49%) | 104–134 / 102–131 | 5% | DEN: Trevon Brazile (out) (+1.6)<br>GSW: Moses Moody (out); Jimmy Butler III (out); Kristaps Porzingis (out); De'Anthony Melton (out) (-1.8) | no edge | no edge | no edge |
+| 5:00 PM | PHI @ LAL | PHI 111, LAL 110 | PHI 52% | PHI -105 / LAL +105<br>posted PHI -114 / LAL -104 | PHI -0.6 / PHI -1.5 (fav covers 49%) | 220.9 / 220.5 (over 50%) | 96–125 / 96–124 | 5% | PHI: LeBron James (day-to-day); Joel Embiid (out); Adem Bona (day-to-day) (-1.9)<br>LAL: Luka Doncic (out) (-3.3) | no edge | no edge | no edge |
+| 8:00 PM | OKC @ MIN | OKC 109, MIN 115 | MIN 66% | OKC +195 / MIN -195<br>posted OKC +177 / MIN -213 | MIN -5.5 / MIN -5.5 (fav covers 51%) | 223.5 / 223.5 (over 49%) | 95–124 / 100–129 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Ajay Mitchell (out); Cason Wallace (out); Jaylin Williams (out) (-1.0)<br>MIN: Anthony Edwards (out); Jonathan Kuminga (day-to-day); Terrence Shannon Jr. (out); Bones Hyland (out); Donte DiVincenzo (out); Joan Beringer (out) (+0.6) | no edge | no edge | no edge |
+| 10:30 PM | DEN @ GSW | DEN 120, GSW 115 | DEN 63% | DEN -170 / GSW +170<br>posted DEN -191 / GSW +160 | DEN -4.5 / DEN -4.5 (fav covers 52%) | 234.6 / 234.5 (over 50%) | 105–134 / 100–130 | 5% | DEN: Trevon Brazile (out); DeMar DeRozan (out) (+2.6)<br>GSW: Stephen Curry (day-to-day); Moses Moody (out); Draymond Green (out); Jimmy Butler III (out); Kristaps Porzingis (out); De'Anthony Melton (out) (-3.0) | no edge | no edge | no edge |
 
 ## Saturday, December 26
 
@@ -89,18 +89,18 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 | 1 | BOS | +8.4 | +8.4 | +2.5 | +5.9 | 99.5 | +0.0 | 1695 |
 | 2 | HOU | +7.2 | +7.3 | +4.3 | +2.9 | 100.5 | +0.4 | 1660 |
 | 3 | SAS | +6.3 | +6.2 | +1.4 | +4.9 | 98.9 | +0.5 | 1710 |
-| 4 | MIN | +4.0 | +4.1 | +1.5 | +2.5 | 101.8 | -0.1 | 1600 |
-| 5 | LAL | +3.3 | +3.3 | +2.7 | +0.6 | 100.3 | -0.8 | 1616 |
+| 4 | MIN | +4.0 | +4.1 | +1.5 | +2.5 | 101.8 | +0.6 | 1600 |
+| 5 | LAL | +3.3 | +3.3 | +2.7 | +0.6 | 100.3 | -3.4 | 1616 |
 | 6 | DET | +3.2 | +3.1 | +1.8 | +1.4 | 96.6 | -1.5 | 1583 |
 | 7 | NYK | +2.8 | +2.7 | +0.4 | +2.4 | 95.9 | -0.6 | 1573 |
 | 8 | OKC | +1.9 | +1.8 | +0.2 | +1.6 | 96.7 | -1.0 | 1577 |
 | 9 | MIA | +1.8 | +1.8 | +1.8 | -0.1 | 105.0 | +0.0 | 1538 |
 | 10 | POR | +1.7 | +1.7 | -0.5 | +2.2 | 102.2 | -1.1 | 1528 |
 | 11 | CLE | +1.6 | +1.6 | +2.7 | -1.0 | 99.7 | +0.2 | 1510 |
-| 12 | DEN | +1.2 | +1.2 | +1.6 | -0.4 | 103.8 | +1.7 | 1574 |
+| 12 | DEN | +1.2 | +1.2 | +1.6 | -0.4 | 103.8 | +2.7 | 1574 |
 | 13 | IND | +1.1 | +1.1 | +1.4 | -0.3 | 100.8 | +0.7 | 1501 |
 | 14 | ORL | +0.8 | +0.8 | -0.6 | +1.4 | 97.2 | -0.7 | 1522 |
-| 15 | GSW | +0.5 | +0.5 | +0.5 | +0.0 | 100.3 | -1.8 | 1464 |
+| 15 | GSW | +0.5 | +0.5 | +0.5 | +0.0 | 100.3 | -2.9 | 1464 |
 | 16 | MEM | +0.5 | +0.5 | +0.5 | +0.0 | 98.9 | +0.0 | 1529 |
 | 17 | DAL | +0.3 | +0.3 | +0.6 | -0.3 | 99.1 | -2.6 | 1529 |
 | 18 | PHI | +0.1 | +0.1 | +0.2 | -0.1 | 97.2 | -1.9 | 1496 |
