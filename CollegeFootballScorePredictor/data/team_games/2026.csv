@@ -3187,5 +3187,9 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874413,2026,18,postseason,UTSA,Air Force,0,True,fbs,fbs,American Athletic,Mountain West,51,25.0000,-7.7476,6.0000,16.0000,-4.0777,9.0000,-3.6699,1.1561,8,0,26,14.4227
 401874414,2026,18,postseason,Liberty,New Mexico,0,True,fbs,fbs,Conference USA,Mountain West,78,78.0000,3.1642,33.0000,45.0000,-9.0546,33.0000,12.2188,-3.2652,11,2,0,0.0000
 401874414,2026,18,postseason,New Mexico,Liberty,1,True,fbs,fbs,Mountain West,Conference USA,55,55.0000,12.1777,24.0000,30.0000,2.6428,25.0000,9.5348,3.2652,11,4,0,0.0000
+401874415,2026,18,postseason,Tulane,Wyoming,1,True,fbs,fbs,American Athletic,Mountain West,69,65.0000,4.7550,24.0000,41.0000,6.0824,24.0000,-1.3273,-7.6816,10,1,4,7.8788
+401874415,2026,18,postseason,Wyoming,Tulane,0,True,fbs,fbs,Mountain West,American Athletic,58,58.0000,9.7673,28.0000,30.0000,10.4305,28.0000,-0.6632,7.6816,9,2,0,0.0000
+401874416,2026,18,postseason,San Diego State,UNLV,0,True,fbs,fbs,Pac-12,Mountain West,61,61.0000,7.7231,19.0000,28.0000,-5.2134,33.0000,12.9365,0.9651,13,1,0,0.0000
+401874416,2026,18,postseason,UNLV,San Diego State,1,True,fbs,fbs,Mountain West,Pac-12,71,71.0000,25.4844,34.0000,31.0000,14.9814,40.0000,10.5031,-0.9651,13,0,0,0.0000
 401915245,2026,18,postseason,Oregon State,Stanford,1,True,fbs,fbs,Pac-12,ACC,65,65.0000,9.6146,30.0000,39.0000,3.4934,26.0000,6.1213,-6.3748,12,0,0,0.0000
 401915245,2026,18,postseason,Stanford,Oregon State,0,True,fbs,fbs,ACC,Pac-12,69,69.0000,9.9061,30.0000,35.0000,11.2402,34.0000,-1.3341,6.3748,13,5,0,0.0000
