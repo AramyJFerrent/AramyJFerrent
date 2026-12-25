@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Thu Dec 24, 2026 02:39 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Fri Dec 25, 2026 02:27 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -81,14 +81,14 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 5 | Jose Aldo | 2015 | 248 | 14-9 | 2025-05-10 |
 | Lightweight | 1 | Ilia Topuria | 2274 | 298 | 9-1 | 2026-06-14 |
 |  | 2 | Justin Gaethje | 2193 | 241 | 11-5 | 2026-06-14 |
-|  | 3 | Charles Oliveira | 2118 | 205 | 25-12 | 2026-12-12 |
+|  | 3 | Charles Oliveira | 2118 | 206 | 25-12 | 2026-12-12 |
 |  | 4 | Arman Tsarukyan | 2148 | 269 | 11-2 | 2026-09-19 |
 |  | 5 | Dustin Poirier | 2096 | 231 | 22-9 | 2025-07-19 |
 | Welterweight | 1 | Islam Makhachev | 2278 | 235 | 18-1 | 2026-08-15 |
 |  | 2 | Max Holloway | 2190 | 213 | 24-9 | 2026-07-11 |
 |  | 3 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
 |  | 4 | Michael Morales | 2245 | 324 | 7-0 | 2025-11-15 |
-|  | 5 | Ian Machado Garry | 2178 | 260 | 11-2 | 2026-12-05 |
+|  | 5 | Ian Machado Garry | 2178 | 261 | 11-2 | 2026-12-05 |
 | Middleweight | 1 | Dricus Du Plessis | 2231 | 255 | 10-1 | 2026-07-18 |
 |  | 2 | Khamzat Chimaev | 2255 | 279 | 9-1 | 2026-05-09 |
 |  | 3 | Kamaru Usman | 2181 | 241 | 16-4 | 2026-07-18 |
