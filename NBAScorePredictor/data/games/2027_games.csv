@@ -452,11 +452,11 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910184,2027,R,2026-12-24 03:00:00+00:00,LAL,DEN,110.0,132.0,4.0,False,crypto.com Arena,Los Angeles,CA
 401910185,2027,R,2026-12-24 03:00:00+00:00,SAC,DAL,111.0,117.0,4.0,False,Golden 1 Center,Sacramento,CA
 401910186,2027,R,2026-12-24 03:30:00+00:00,LAC,GSW,114.0,109.0,4.0,False,Intuit Dome,Inglewood,CA
-401909097,2027,R,2026-12-25 17:00:00+00:00,NYK,SAS,,,,False,Madison Square Garden,New York,NY
-401909098,2027,R,2026-12-25 19:30:00+00:00,BOS,MIA,,,,False,TD Garden,Boston,MA
-401909099,2027,R,2026-12-25 22:00:00+00:00,LAL,PHI,,,,False,crypto.com Arena,Los Angeles,CA
-401909100,2027,R,2026-12-26 01:00:00+00:00,MIN,OKC,,,,False,Target Center,Minneapolis,MN
-401909101,2027,R,2026-12-26 03:30:00+00:00,GSW,DEN,,,,False,Chase Center,San Francisco,CA
+401909097,2027,R,2026-12-25 17:00:00+00:00,NYK,SAS,91.0,93.0,4.0,False,Madison Square Garden,New York,NY
+401909098,2027,R,2026-12-25 19:30:00+00:00,BOS,MIA,131.0,85.0,4.0,False,TD Garden,Boston,MA
+401909099,2027,R,2026-12-25 22:00:00+00:00,LAL,PHI,104.0,126.0,4.0,False,crypto.com Arena,Los Angeles,CA
+401909100,2027,R,2026-12-26 01:00:00+00:00,MIN,OKC,107.0,114.0,4.0,False,Target Center,Minneapolis,MN
+401909101,2027,R,2026-12-26 03:30:00+00:00,GSW,DEN,108.0,116.0,4.0,False,Chase Center,San Francisco,CA
 401910187,2027,R,2026-12-26 18:00:00+00:00,WAS,POR,,,,False,Capital One Arena,Washington,DC
 401910188,2027,R,2026-12-26 20:30:00+00:00,ATL,CHA,,,,False,State Farm Arena,Atlanta,GA
 401910189,2027,R,2026-12-26 22:00:00+00:00,UTA,IND,,,,False,Delta Center,Salt Lake City,UT
