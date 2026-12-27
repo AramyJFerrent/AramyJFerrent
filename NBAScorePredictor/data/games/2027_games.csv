@@ -457,14 +457,14 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401909099,2027,R,2026-12-25 22:00:00+00:00,LAL,PHI,104.0,126.0,4.0,False,crypto.com Arena,Los Angeles,CA
 401909100,2027,R,2026-12-26 01:00:00+00:00,MIN,OKC,107.0,114.0,4.0,False,Target Center,Minneapolis,MN
 401909101,2027,R,2026-12-26 03:30:00+00:00,GSW,DEN,108.0,116.0,4.0,False,Chase Center,San Francisco,CA
-401910187,2027,R,2026-12-26 18:00:00+00:00,WAS,POR,,,,False,Capital One Arena,Washington,DC
-401910188,2027,R,2026-12-26 20:30:00+00:00,ATL,CHA,,,,False,State Farm Arena,Atlanta,GA
-401910189,2027,R,2026-12-26 22:00:00+00:00,UTA,IND,,,,False,Delta Center,Salt Lake City,UT
-401910190,2027,R,2026-12-26 23:00:00+00:00,BKN,NOP,,,,False,Barclays Center,Brooklyn,NY
-401910191,2027,R,2026-12-27 00:00:00+00:00,ORL,TOR,,,,False,Kia Center,Orlando,FL
-401910192,2027,R,2026-12-27 01:00:00+00:00,CHI,DET,,,,False,United Center,Chicago,IL
-401910193,2027,R,2026-12-27 01:00:00+00:00,DAL,PHX,,,,False,American Airlines Center,Dallas,TX
-401910194,2027,R,2026-12-27 03:30:00+00:00,LAC,MEM,,,,False,Intuit Dome,Inglewood,CA
+401910187,2027,R,2026-12-26 18:00:00+00:00,WAS,POR,123.0,113.0,4.0,False,Capital One Arena,Washington,DC
+401910188,2027,R,2026-12-26 20:30:00+00:00,ATL,CHA,107.0,111.0,4.0,False,State Farm Arena,Atlanta,GA
+401910189,2027,R,2026-12-26 22:00:00+00:00,UTA,IND,114.0,118.0,4.0,False,Delta Center,Salt Lake City,UT
+401910190,2027,R,2026-12-26 23:00:00+00:00,BKN,NOP,113.0,110.0,4.0,False,Barclays Center,Brooklyn,NY
+401910191,2027,R,2026-12-27 00:00:00+00:00,ORL,TOR,94.0,84.0,4.0,False,Kia Center,Orlando,FL
+401910192,2027,R,2026-12-27 01:00:00+00:00,CHI,DET,106.0,115.0,4.0,False,United Center,Chicago,IL
+401910193,2027,R,2026-12-27 01:00:00+00:00,DAL,PHX,117.0,109.0,4.0,False,American Airlines Center,Dallas,TX
+401910194,2027,R,2026-12-27 03:30:00+00:00,LAC,MEM,100.0,122.0,4.0,False,Intuit Dome,Inglewood,CA
 401910195,2027,R,2026-12-27 20:30:00+00:00,HOU,OKC,,,,False,Toyota Center (Houston),Houston,TX
 401910196,2027,R,2026-12-27 23:00:00+00:00,CLE,WAS,,,,False,Rocket Arena,Cleveland,OH
 401910197,2027,R,2026-12-27 23:00:00+00:00,MIA,CHA,,,,False,Kaseya Center,Miami,FL
