@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sat Dec 26, 2026 01:21 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Sun Dec 27, 2026 01:35 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -83,7 +83,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Justin Gaethje | 2193 | 241 | 11-5 | 2026-06-14 |
 |  | 3 | Charles Oliveira | 2118 | 206 | 25-12 | 2026-12-12 |
 |  | 4 | Arman Tsarukyan | 2148 | 269 | 11-2 | 2026-09-19 |
-|  | 5 | Dustin Poirier | 2096 | 231 | 22-9 | 2025-07-19 |
+|  | 5 | Dustin Poirier | 2096 | 232 | 22-9 | 2025-07-19 |
 | Welterweight | 1 | Islam Makhachev | 2278 | 235 | 18-1 | 2026-08-15 |
 |  | 2 | Max Holloway | 2190 | 213 | 24-9 | 2026-07-11 |
 |  | 3 | Carlos Prates | 2236 | 283 | 7-1 | 2026-05-02 |
@@ -98,7 +98,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Robert Whittaker | 2155 | 232 | 18-7 | 2026-07-11 |
 |  | 3 | Carlos Ulberg | 2126 | 274 | 10-1 | 2026-04-11 |
 |  | 4 | Paulo Costa | 2106 | 269 | 8-4 | 2026-04-11 |
-|  | 5 | Dominick Reyes | 2062 | 237 | 11-5 | 2026-10-24 |
+|  | 5 | Dominick Reyes | 2062 | 238 | 11-5 | 2026-10-24 |
 | Heavyweight | 1 | Ciryl Gane | 2349 | 261 | 12-2 | 2026-11-14 |
 |  | 2 | Alex Pereira | 2299 | 243 | 11-3 | 2026-12-12 |
 |  | 3 | Alexander Volkov | 2246 | 232 | 15-5 | 2026-10-24 |
