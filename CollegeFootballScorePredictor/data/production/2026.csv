@@ -2855,40 +2855,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5405708,Idaho State,0,0,0,6
 5405721,Idaho State,8,228,8,0
 5444160,Idaho State,0,0,0,1
-4689721,Illinois,0,174,0,0
+4689721,Illinois,0,276,0,0
 4795295,Illinois,2441,0,204,0
-4826636,Illinois,0,25,245,0
-4827047,Illinois,0,114,750,0
+4826636,Illinois,0,25,348,0
+4827047,Illinois,0,123,774,0
 4870728,Illinois,0,162,0,0
 4912120,Illinois,0,0,0,3
 4915710,Illinois,0,0,0,1
 4917004,Illinois,0,0,0,6
 4923226,Illinois,0,1141,15,0
 4923255,Illinois,0,0,0,5
-5076651,Illinois,0,59,0,0
-5077284,Illinois,0,0,0,12
+5076651,Illinois,0,77,0,0
+5077284,Illinois,0,0,0,13
 5077504,Illinois,0,0,0,1
 5084423,Illinois,0,0,0,3
-5087240,Illinois,0,26,0,0
+5087240,Illinois,0,31,0,0
 5100582,Illinois,0,602,0,0
 5106299,Illinois,0,46,216,0
-5125740,Illinois,0,0,0,3
+5125740,Illinois,0,0,0,4
 5146980,Illinois,0,0,0,1
 5148652,Illinois,0,0,0,1
-5154729,Illinois,0,73,0,0
-5196352,Illinois,40,0,88,0
+5154729,Illinois,0,85,0,0
+5196352,Illinois,40,0,104,0
 5196972,Illinois,0,0,0,4
 5198286,Illinois,158,0,11,0
 5203604,Illinois,0,0,141,0
-5211769,Illinois,0,332,0,0
+5203609,Illinois,0,0,80,0
+5211749,Illinois,0,0,0,2
+5211769,Illinois,0,374,0,0
 5214494,Illinois,0,0,0,1
 5218892,Illinois,0,0,0,2
 5220661,Illinois,0,0,0,1
 5220917,Illinois,0,0,29,0
-5294102,Illinois,0,0,0,5
+5294102,Illinois,0,0,0,6
 5369891,Illinois,0,0,0,2
-5369892,Illinois,140,0,4,0
-5369901,Illinois,0,20,0,0
+5369892,Illinois,366,0,23,0
+5369901,Illinois,0,58,0,0
 5369903,Illinois,0,0,0,1
 4833241,Illinois State,876,0,52,0
 4878994,Illinois State,0,63,616,0
@@ -3157,39 +3159,39 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5327515,Jacksonville State,0,0,0,1
 5327519,Jacksonville State,0,0,0,1
 4685494,James Madison,0,57,745,0
-4869310,James Madison,0,6,0,8
+4869310,James Madison,0,6,0,11
 4869399,James Madison,0,0,0,2
 4891192,James Madison,0,0,0,2
-4912356,James Madison,0,0,0,2
+4912356,James Madison,0,0,0,3
 5078227,James Madison,0,473,9,0
 5079770,James Madison,0,0,0,3
-5083535,James Madison,0,0,0,3
-5147168,James Madison,0,0,0,8
+5083535,James Madison,0,0,0,6
+5147168,James Madison,0,0,0,9
 5153978,James Madison,1666,0,144,0
-5154021,James Madison,0,0,0,1
+5154021,James Madison,0,0,0,2
 5154927,James Madison,0,0,0,1
 5165174,James Madison,0,62,0,0
-5165803,James Madison,0,574,-1,0
-5172036,James Madison,1056,0,284,0
+5165803,James Madison,0,643,-1,0
+5172036,James Madison,1254,0,383,0
 5214955,James Madison,0,374,49,0
-5225335,James Madison,0,150,0,0
-5225435,James Madison,0,97,487,0
+5225335,James Madison,0,185,0,0
+5225435,James Madison,0,103,533,0
 5227191,James Madison,0,0,0,2
 5227231,James Madison,0,76,0,0
 5257958,James Madison,0,19,42,0
 5258038,James Madison,0,0,0,1
 5258337,James Madison,0,0,0,2
 5265457,James Madison,0,0,0,3
-5271367,James Madison,0,0,0,3
+5271367,James Madison,0,0,0,4
 5295448,James Madison,0,0,0,12
 5295796,James Madison,0,22,0,0
-5298748,James Madison,0,56,235,0
-5301871,James Madison,0,399,0,0
-5301873,James Madison,0,310,0,0
-5328370,James Madison,0,0,0,7
+5298748,James Madison,0,61,246,0
+5301871,James Madison,0,402,0,0
+5301873,James Madison,0,380,0,0
+5328370,James Madison,0,0,0,8
 5390278,James Madison,0,0,0,1
-5390279,James Madison,0,0,0,7
-5390284,James Madison,0,28,0,0
+5390279,James Madison,0,0,0,8
+5390284,James Madison,0,38,0,0
 5390286,James Madison,0,0,0,1
 4837267,Kansas,0,0,0,2
 4840113,Kansas,0,34,87,0
@@ -4891,17 +4893,18 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5442000,North Alabama,0,0,0,1
 5442002,North Alabama,0,0,0,1
 4592532,North Carolina,2256,0,156,0
-4683224,North Carolina,0,0,0,3
+4683224,North Carolina,0,0,0,4
 4781738,North Carolina,0,0,0,4
 4812367,North Carolina,0,0,0,2
+4870671,North Carolina,0,0,0,1
 4870709,North Carolina,0,179,0,0
 4871039,North Carolina,0,612,0,0
 4877894,North Carolina,0,0,0,1
-5008017,North Carolina,0,161,514,0
-5077266,North Carolina,0,357,0,0
+5008017,North Carolina,0,161,525,0
+5077266,North Carolina,0,372,0,0
 5078061,North Carolina,0,0,0,3
 5079439,North Carolina,0,0,0,2
-5079687,North Carolina,0,930,0,0
+5079687,North Carolina,0,1043,0,0
 5086966,North Carolina,0,0,0,1
 5127733,North Carolina,0,0,0,3
 5127877,North Carolina,0,0,0,2
@@ -4909,18 +4912,19 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5146756,North Carolina,0,23,0,0
 5146953,North Carolina,0,0,0,2
 5149828,North Carolina,0,0,0,1
-5152717,North Carolina,0,118,0,0
+5152717,North Carolina,0,134,0,0
 5159039,North Carolina,0,128,0,0
 5159086,North Carolina,0,31,0,0
 5161835,North Carolina,0,126,293,0
 5181309,North Carolina,0,0,0,8
-5199937,North Carolina,617,0,192,0
+5198251,North Carolina,0,0,27,0
+5199937,North Carolina,761,0,248,0
 5209388,North Carolina,0,0,0,2
 5214654,North Carolina,0,51,0,0
-5215379,North Carolina,0,39,0,0
+5215379,North Carolina,0,39,31,0
 5218248,North Carolina,0,0,0,1
 5226835,North Carolina,0,0,0,9
-5228607,North Carolina,0,118,434,0
+5228607,North Carolina,0,118,464,0
 5245067,North Carolina,0,0,0,1
 5280069,North Carolina,0,0,0,1
 5294564,North Carolina,0,0,0,7
@@ -5241,30 +5245,32 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5442915,Northern Iowa,0,194,0,0
 4569262,Northwestern,0,288,0,0
 4685448,Northwestern,0,0,0,5
-4685459,Northwestern,720,0,177,0
+4685459,Northwestern,847,0,241,0
 4685545,Northwestern,0,31,225,0
-4699437,Northwestern,0,0,0,9
+4699437,Northwestern,0,0,0,11
 4738818,Northwestern,0,0,0,4
-4816307,Northwestern,0,120,400,0
+4816307,Northwestern,0,125,394,0
 4833594,Northwestern,0,0,0,5
-4836465,Northwestern,0,0,0,6
+4836465,Northwestern,0,0,0,7
 4868925,Northwestern,0,0,0,6
-4899672,Northwestern,0,0,0,3
+4899672,Northwestern,0,0,0,6
 4912163,Northwestern,0,0,0,9
 4921291,Northwestern,0,74,0,0
 4923270,Northwestern,0,0,0,4
 4924145,Northwestern,0,0,0,1
 5075805,Northwestern,1875,0,371,0
-5078244,Northwestern,0,185,907,0
+5078244,Northwestern,0,191,1012,0
 5084772,Northwestern,0,158,0,0
 5085616,Northwestern,0,0,0,7
+5145121,Northwestern,0,0,0,1
 5145736,Northwestern,0,0,0,2
 5147071,Northwestern,0,0,0,1
-5154734,Northwestern,0,927,0,0
-5166800,Northwestern,0,0,0,1
+5154734,Northwestern,0,1011,0,0
+5166800,Northwestern,0,0,0,2
 5196355,Northwestern,0,0,0,5
-5222752,Northwestern,0,312,77,0
-5328488,Northwestern,0,496,0,0
+5222253,Northwestern,0,0,0,1
+5222752,Northwestern,0,317,77,0
+5328488,Northwestern,0,523,0,0
 4713335,Northwestern State,0,97,0,0
 4808719,Northwestern State,1601,0,394,0
 4877209,Northwestern State,0,2,33,0
@@ -5658,11 +5664,11 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5442854,Pennsylvania,0,0,0,2
 5442857,Pennsylvania,4,161,22,0
 5442858,Pennsylvania,0,479,0,0
-4683234,Pittsburgh,0,61,292,0
+4683234,Pittsburgh,0,71,300,0
 4714300,Pittsburgh,712,0,50,0
 4806851,Pittsburgh,0,0,0,2
 4870865,Pittsburgh,0,0,0,2
-4917983,Pittsburgh,0,0,0,3
+4917983,Pittsburgh,0,0,0,4
 4921442,Pittsburgh,0,0,0,3
 5075536,Pittsburgh,0,0,0,4
 5075797,Pittsburgh,0,0,0,14
@@ -5671,26 +5677,30 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5079579,Pittsburgh,0,0,0,1
 5079595,Pittsburgh,0,0,0,5
 5081328,Pittsburgh,0,0,0,5
-5083135,Pittsburgh,0,294,2,0
-5089539,Pittsburgh,0,296,2,0
-5089549,Pittsburgh,0,250,-2,0
+5083135,Pittsburgh,0,344,2,0
+5089539,Pittsburgh,0,380,2,0
+5089549,Pittsburgh,0,268,-2,0
 5102556,Pittsburgh,0,672,0,0
-5121617,Pittsburgh,0,0,0,1
+5121617,Pittsburgh,0,0,0,2
 5138653,Pittsburgh,0,0,0,5
-5141677,Pittsburgh,0,169,248,0
+5141677,Pittsburgh,0,169,263,0
 5154305,Pittsburgh,0,0,0,5
-5158978,Pittsburgh,0,133,690,0
+5158978,Pittsburgh,0,143,721,0
 5198312,Pittsburgh,0,11,20,0
-5207640,Pittsburgh,508,0,165,0
+5207640,Pittsburgh,532,0,166,0
 5208095,Pittsburgh,1056,0,146,0
 5210164,Pittsburgh,0,153,0,0
 5212611,Pittsburgh,0,64,22,0
 5214524,Pittsburgh,0,0,0,1
 5214561,Pittsburgh,0,0,0,1
-5216307,Pittsburgh,0,0,0,8
-5281153,Pittsburgh,0,56,14,0
+5216307,Pittsburgh,0,0,0,9
+5264758,Pittsburgh,0,0,0,2
+5278685,Pittsburgh,0,0,0,1
+5281153,Pittsburgh,0,110,14,0
+5290349,Pittsburgh,0,0,0,1
 5296040,Pittsburgh,0,42,0,0
-5296232,Pittsburgh,0,62,150,0
+5296230,Pittsburgh,204,0,26,0
+5296232,Pittsburgh,0,64,150,0
 4613112,Portland State,0,891,0,0
 5075571,Portland State,850,0,26,0
 5085580,Portland State,0,0,0,5
@@ -8157,17 +8167,17 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5402298,Villanova,0,475,0,0
 5402309,Villanova,0,0,0,8
 5402312,Villanova,0,0,37,0
-4685594,Virginia,0,136,0,0
-4685696,Virginia,2008,0,497,0
+4685594,Virginia,0,170,0,0
+4685696,Virginia,2156,0,567,0
 4690121,Virginia,0,0,0,1
-4837327,Virginia,0,0,0,1
+4837327,Virginia,0,0,0,2
 4869804,Virginia,0,0,0,5
 4870713,Virginia,0,158,0,0
 4870783,Virginia,0,0,0,1
 4870819,Virginia,83,0,0,0
-4873442,Virginia,0,135,345,0
-4900879,Virginia,0,204,0,0
-4912224,Virginia,0,0,0,4
+4873442,Virginia,0,135,406,0
+4900879,Virginia,0,227,0,0
+4912224,Virginia,0,0,0,6
 4918427,Virginia,0,0,0,5
 5078110,Virginia,0,6,124,0
 5078423,Virginia,0,0,0,9
@@ -8180,22 +8190,22 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5095116,Virginia,0,0,0,3
 5103804,Virginia,0,0,0,6
 5113180,Virginia,0,0,0,1
-5121721,Virginia,0,249,570,0
+5121721,Virginia,0,269,658,0
 5139080,Virginia,0,0,0,3
-5141657,Virginia,0,93,0,0
+5141657,Virginia,0,100,0,0
 5143920,Virginia,0,186,0,0
-5147376,Virginia,0,215,3,0
+5147376,Virginia,0,224,7,0
 5151319,Virginia,0,0,0,3
 5153257,Virginia,0,0,0,1
 5176070,Virginia,0,0,0,3
-5195479,Virginia,0,0,0,1
+5195479,Virginia,0,0,0,2
 5210560,Virginia,0,0,0,1
 5210729,Virginia,0,63,113,0
 5214353,Virginia,0,0,0,2
 5216634,Virginia,0,0,0,1
-5219693,Virginia,0,34,181,0
-5220493,Virginia,0,0,0,3
-5222394,Virginia,0,425,0,0
+5219693,Virginia,0,34,184,0
+5220493,Virginia,0,0,0,4
+5222394,Virginia,0,434,0,0
 5294115,Virginia,0,0,0,2
 5294501,Virginia,0,58,0,0
 4685366,Virginia Tech,0,33,0,0
