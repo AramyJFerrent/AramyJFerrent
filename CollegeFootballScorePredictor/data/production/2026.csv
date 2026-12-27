@@ -1109,18 +1109,19 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4869694,Central Michigan,0,290,15,0
 4876695,Central Michigan,0,102,0,0
 4878196,Central Michigan,0,0,0,1
-5069279,Central Michigan,0,0,0,6
+5069279,Central Michigan,0,0,0,8
 5077369,Central Michigan,0,0,0,1
 5084769,Central Michigan,403,0,606,0
 5122147,Central Michigan,0,52,188,0
 5139527,Central Michigan,0,0,0,11
-5146689,Central Michigan,0,34,207,0
+5146689,Central Michigan,0,52,209,0
 5146945,Central Michigan,0,0,0,3
 5149056,Central Michigan,800,0,109,0
 5150658,Central Michigan,0,32,0,0
+5151489,Central Michigan,0,0,0,1
 5151494,Central Michigan,0,27,0,0
 5153691,Central Michigan,0,0,0,5
-5157391,Central Michigan,0,22,499,0
+5157391,Central Michigan,0,25,613,0
 5165018,Central Michigan,0,0,0,4
 5193288,Central Michigan,0,229,0,0
 5194671,Central Michigan,0,0,0,1
@@ -1129,11 +1130,12 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5221139,Central Michigan,0,73,2,0
 5229569,Central Michigan,0,0,0,6
 5229975,Central Michigan,0,0,0,3
-5295480,Central Michigan,62,0,-3,0
-5295488,Central Michigan,0,202,0,0
-5305463,Central Michigan,0,25,528,0
+5295480,Central Michigan,171,0,24,0
+5295488,Central Michigan,0,242,0,0
+5295892,Central Michigan,0,0,0,1
+5305463,Central Michigan,0,31,625,0
 5327233,Central Michigan,0,0,0,2
-5327593,Central Michigan,0,24,0,0
+5327593,Central Michigan,0,50,0,0
 5387637,Central Michigan,0,0,0,2
 5387641,Central Michigan,0,0,40,0
 5387649,Central Michigan,0,0,0,2
@@ -3747,35 +3749,35 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5439178,Marist,0,0,0,1
 5439187,Marist,0,0,0,4
 4430746,Marshall,0,0,0,6
-4431322,Marshall,0,0,0,4
-4685697,Marshall,805,0,145,0
+4431322,Marshall,0,0,0,5
+4685697,Marshall,952,0,183,0
 4702750,Marshall,0,0,0,2
-4869602,Marshall,0,280,3,0
+4869602,Marshall,0,299,3,0
 4870739,Marshall,0,73,0,0
-4899472,Marshall,0,273,0,0
+4899472,Marshall,0,316,0,0
 5033015,Marshall,0,0,0,5
-5075566,Marshall,0,0,0,4
+5075566,Marshall,0,0,0,6
 5077339,Marshall,0,0,0,4
-5081172,Marshall,0,487,15,0
-5084210,Marshall,0,69,486,0
-5084528,Marshall,0,0,0,3
+5081172,Marshall,0,572,24,0
+5084210,Marshall,0,88,509,0
+5084528,Marshall,0,0,0,4
 5089262,Marshall,0,0,0,4
-5089545,Marshall,0,161,0,0
+5089545,Marshall,0,165,0,0
 5147685,Marshall,0,78,0,0
 5151374,Marshall,0,0,0,6
 5151813,Marshall,0,0,0,3
 5157331,Marshall,0,315,7,0
 5158251,Marshall,136,99,270,0
-5161776,Marshall,0,169,475,0
+5161776,Marshall,0,169,501,0
 5163083,Marshall,0,0,0,5
 5196575,Marshall,0,0,0,1
 5211697,Marshall,0,25,0,0
-5218180,Marshall,0,0,0,1
+5218180,Marshall,0,0,0,2
 5225343,Marshall,0,340,0,0
-5229438,Marshall,0,0,0,4
+5229438,Marshall,0,0,0,5
 5290597,Marshall,0,0,0,3
 5296702,Marshall,25,0,0,0
-5300926,Marshall,0,82,353,0
+5300926,Marshall,0,82,483,0
 5394434,Marshall,0,0,0,3
 4685393,Maryland,0,252,2,0
 4832851,Maryland,0,0,0,1
@@ -4180,33 +4182,35 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5383051,Middle Tennessee,0,0,0,4
 5383058,Middle Tennessee,0,215,0,0
 4808762,Minnesota,0,0,0,1
-4831976,Minnesota,0,591,20,0
+4831976,Minnesota,0,614,20,0
 4832823,Minnesota,0,0,0,2
 4837371,Minnesota,0,0,0,4
 4870787,Minnesota,0,0,0,3
 4908813,Minnesota,0,0,0,5
-4917620,Minnesota,0,0,0,6
-4920901,Minnesota,0,240,420,0
+4917620,Minnesota,0,0,0,7
+4920901,Minnesota,0,277,434,0
 4923042,Minnesota,0,0,0,4
-4924139,Minnesota,0,0,0,3
+4924139,Minnesota,0,0,0,6
 4941011,Minnesota,0,0,0,4
-5044424,Minnesota,0,22,0,0
+5044424,Minnesota,0,29,0,0
 5076118,Minnesota,0,0,0,4
 5079282,Minnesota,0,0,0,2
 5079377,Minnesota,0,0,0,1
 5082548,Minnesota,0,5,23,0
 5141794,Minnesota,0,0,0,1
 5144959,Minnesota,2189,0,15,0
-5144962,Minnesota,0,440,0,0
+5144962,Minnesota,0,474,0,0
 5146754,Minnesota,0,21,0,0
-5164749,Minnesota,0,511,32,0
-5207988,Minnesota,0,0,0,5
-5210174,Minnesota,0,0,0,1
-5214532,Minnesota,0,0,0,3
-5216702,Minnesota,0,0,0,11
-5224792,Minnesota,0,139,349,0
-5244731,Minnesota,0,149,0,0
-5264245,Minnesota,0,16,96,0
+5146967,Minnesota,0,0,0,1
+5150680,Minnesota,122,0,18,0
+5164749,Minnesota,0,523,32,0
+5207988,Minnesota,0,0,0,6
+5210174,Minnesota,0,0,0,2
+5214532,Minnesota,0,0,0,4
+5216702,Minnesota,0,0,0,12
+5224792,Minnesota,0,139,369,0
+5244731,Minnesota,0,158,-1,0
+5264245,Minnesota,0,16,122,0
 5295954,Minnesota,0,0,0,1
 4251322,Mississippi State,0,0,0,5
 4603193,Mississippi State,0,0,0,6
@@ -7604,14 +7608,14 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4708164,UCF,0,0,0,2
 4709684,UCF,0,0,0,3
 4808748,UCF,0,0,0,7
-4832028,UCF,0,0,0,6
+4832028,UCF,0,0,0,8
 4870659,UCF,0,0,0,4
-4875126,UCF,0,0,0,2
-4911929,UCF,1296,0,171,0
+4875126,UCF,0,0,0,3
+4911929,UCF,1462,0,215,0
 4918127,UCF,0,0,0,4
 4922996,UCF,0,105,0,0
 4941009,UCF,0,0,0,3
-5078144,UCF,0,47,215,0
+5078144,UCF,0,47,220,0
 5079386,UCF,0,147,6,0
 5079427,UCF,0,0,0,2
 5083572,UCF,0,0,0,2
@@ -7619,22 +7623,25 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5085337,UCF,1169,0,98,0
 5086117,UCF,0,0,0,1
 5092328,UCF,0,0,0,1
+5092994,UCF,0,0,0,1
 5103176,UCF,0,0,0,1
-5136049,UCF,0,26,660,0
-5141668,UCF,0,31,203,0
-5142600,UCF,0,252,0,0
-5142612,UCF,0,0,0,2
-5148656,UCF,0,225,0,0
-5151048,UCF,0,79,35,0
-5153889,UCF,0,913,8,0
+5136049,UCF,0,26,709,0
+5141668,UCF,0,40,220,0
+5142600,UCF,0,256,0,0
+5142612,UCF,0,0,0,3
+5148656,UCF,0,227,0,0
+5151048,UCF,0,102,44,0
+5153889,UCF,0,983,8,0
 5156996,UCF,0,0,0,3
 5160072,UCF,0,0,0,11
 5163560,UCF,0,0,0,2
 5168802,UCF,0,27,0,0
 5193217,UCF,0,71,-1,0
-5221393,UCF,0,29,0,0
+5209923,UCF,89,0,30,0
+5221393,UCF,0,129,0,0
 5296084,UCF,0,30,0,0
-5385726,UCF,0,442,7,0
+5331180,UCF,0,0,0,1
+5385726,UCF,0,474,7,0
 4702562,UCLA,0,0,0,7
 4703026,UCLA,0,0,0,3
 4869442,UCLA,0,139,0,0

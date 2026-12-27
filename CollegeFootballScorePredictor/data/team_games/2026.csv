@@ -3197,5 +3197,9 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874418,2026,18,postseason,Pittsburgh,James Madison,1,True,fbs,fbs,ACC,Sun Belt,68,68.0000,-16.9437,20.0000,40.0000,-7.6839,28.0000,-9.2598,-6.2083,12,1,0,0.0000
 401874419,2026,18,postseason,Illinois,North Carolina,0,True,fbs,fbs,Big Ten,ACC,79,79.0000,26.2731,48.0000,25.0000,20.8597,54.0000,5.4134,2.1622,9,0,0,0.0000
 401874419,2026,18,postseason,North Carolina,Illinois,1,True,fbs,fbs,ACC,Big Ten,43,37.0000,1.0919,18.0000,19.0000,0.2343,18.0000,0.8576,-2.1622,9,0,6,6.9246
+401874420,2026,18,postseason,Central Michigan,Marshall,1,True,fbs,fbs,Mid-American,Sun Belt,64,64.0000,4.9991,26.0000,22.0000,-5.3346,42.0000,10.3337,-7.0978,10,1,0,0.0000
+401874420,2026,18,postseason,Marshall,Central Michigan,0,True,fbs,fbs,Sun Belt,Mid-American,50,50.0000,21.0756,24.0000,19.0000,7.0575,31.0000,14.0181,7.0978,11,2,0,0.0000
+401874422,2026,18,postseason,Minnesota,UCF,0,True,fbs,fbs,Big Ten,Big 12,56,56.0000,-23.4098,20.0000,29.0000,-13.9207,27.0000,-9.4892,6.1651,12,1,0,0.0000
+401874422,2026,18,postseason,UCF,Minnesota,1,True,fbs,fbs,Big 12,Big Ten,70,70.0000,-4.0884,25.0000,34.0000,-1.9803,36.0000,-2.1081,-6.1651,13,1,0,0.0000
 401915245,2026,18,postseason,Oregon State,Stanford,1,True,fbs,fbs,Pac-12,ACC,65,65.0000,9.6146,30.0000,39.0000,3.4934,26.0000,6.1213,-6.3748,12,0,0,0.0000
 401915245,2026,18,postseason,Stanford,Oregon State,0,True,fbs,fbs,ACC,Pac-12,69,69.0000,9.9061,30.0000,35.0000,11.2402,34.0000,-1.3341,6.3748,13,5,0,0.0000
