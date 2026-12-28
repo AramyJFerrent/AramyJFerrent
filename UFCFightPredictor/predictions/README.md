@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Sun Dec 27, 2026 01:35 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Mon Dec 28, 2026 06:30 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -91,7 +91,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 5 | Ian Machado Garry | 2178 | 261 | 11-2 | 2026-12-05 |
 | Middleweight | 1 | Dricus Du Plessis | 2231 | 255 | 10-1 | 2026-07-18 |
 |  | 2 | Khamzat Chimaev | 2255 | 279 | 9-1 | 2026-05-09 |
-|  | 3 | Kamaru Usman | 2181 | 241 | 16-4 | 2026-07-18 |
+|  | 3 | Kamaru Usman | 2181 | 242 | 16-4 | 2026-07-18 |
 |  | 4 | Nassourdine Imavov | 2173 | 278 | 9-2 | 2025-09-06 |
 |  | 5 | Brendan Allen | 2123 | 230 | 16-4 | 2026-10-10 |
 | Light Heavyweight | 1 | Magomed Ankalaev | 2188 | 243 | 13-2-1 | 2026-07-25 |
@@ -114,7 +114,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 3 | Erin Blanchfield | 1984 | 286 | 8-2 | 2026-10-17 |
 |  | 4 | Natalia Silva | 2007 | 312 | 9-0 | 2026-10-03 |
 |  | 5 | Manon Fiorot | 1961 | 289 | 8-2 | 2026-09-12 |
-| Women's Bantamweight | 1 | Kayla Harrison | 2165 | 401 | 4-0 | 2026-11-14 |
+| Women's Bantamweight | 1 | Kayla Harrison | 2165 | 402 | 4-0 | 2026-11-14 |
 |  | 2 | Amanda Nunes | 1981 | 280 | 16-3 | 2026-11-14 |
 |  | 3 | Luana Santos | 1846 | 324 | 7-1 | 2026-10-31 |
 |  | 4 | Ketlen Vieira | 1773 | 252 | 10-5 | 2026-05-16 |
