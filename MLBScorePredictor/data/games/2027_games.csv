@@ -80,7 +80,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 852590,2027,R,2027-03-31,2027-03-31T20:10:00+00:00,0,SEA,TEX,scheduled,,,,9,1,SEA03,day,,,,,,,,,0,statsapi
 852666,2027,R,2027-03-31,2027-03-31T19:45:00+00:00,0,SF,ARI,scheduled,,,,9,1,SFO03,day,,,,,,,,,0,statsapi
 852751,2027,R,2027-03-31,2027-03-31T20:10:00+00:00,0,SD,COL,scheduled,,,,9,1,SAN02,day,,,,,,,,,0,statsapi
-852988,2027,R,2027-03-31,2027-03-31T07:33:00+00:00,0,NYY,ATH,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
+852988,2027,R,2027-03-31,2027-03-31T17:35:00+00:00,0,NYY,ATH,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
 853230,2027,R,2027-03-31,2027-03-31T17:40:00+00:00,0,MIL,ATL,scheduled,,,,9,1,MIL06,day,,,,,,,,,0,statsapi
 853307,2027,R,2027-03-31,2027-03-31T16:40:00+00:00,0,MIA,PHI,scheduled,,,,9,1,MIA02,day,,,,,,,,,0,statsapi
 853395,2027,R,2027-03-31,2027-03-31T10:33:00+00:00,0,LAD,MIN,scheduled,,,,9,1,LOS03,day,,,,,,,,,0,statsapi
@@ -729,7 +729,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 854498,2027,R,2027-05-18,2027-05-19T01:40:00+00:00,0,ARI,SEA,scheduled,,,,9,1,PHO01,night,,,,,,,,,0,statsapi
 852321,2027,R,2027-05-19,2027-05-20T00:10:00+00:00,0,TEX,TOR,scheduled,,,,9,1,ARL03,night,,,,,,,,,0,statsapi
 852724,2027,R,2027-05-19,2027-05-19T20:10:00+00:00,0,SD,NYM,scheduled,,,,9,1,SAN02,day,,,,,,,,,0,statsapi
-852879,2027,R,2027-05-19,2027-05-19T17:35:00+00:00,0,PHI,MIA,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
+852879,2027,R,2027-05-19,2027-05-19T17:05:00+00:00,0,PHI,MIA,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
 852965,2027,R,2027-05-19,2027-05-19T23:05:00+00:00,0,NYY,LAA,scheduled,,,,9,1,NYC21,night,,,,,,,,,0,statsapi
 853206,2027,R,2027-05-19,2027-05-19T23:40:00+00:00,0,MIL,CHC,scheduled,,,,9,1,MIL06,night,,,,,,,,,0,statsapi
 853379,2027,R,2027-05-19,2027-05-19T10:33:00+00:00,0,LAD,CIN,scheduled,,,,9,1,LOS03,day,,,,,,,,,0,statsapi
@@ -766,7 +766,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 854182,2027,R,2027-05-21,2027-05-21T07:33:00+00:00,0,BOS,TEX,scheduled,,,,9,1,BOS07,day,,,,,,,,,0,statsapi
 854422,2027,R,2027-05-21,2027-05-22T01:40:00+00:00,0,ATH,HOU,scheduled,,,,9,1,SAC01,night,,,,,,,,,0,statsapi
 854507,2027,R,2027-05-21,2027-05-22T01:40:00+00:00,0,ARI,COL,scheduled,,,,9,1,PHO01,night,,,,,,,,,0,statsapi
-852476,2027,R,2027-05-22,2027-05-22T08:33:00+00:00,0,STL,DET,scheduled,,,,9,1,STL10,day,,,,,,,,,0,statsapi
+852476,2027,R,2027-05-22,2027-05-22T23:15:00+00:00,0,STL,DET,scheduled,,,,9,1,STL10,night,,,,,,,,,0,statsapi
 852555,2027,R,2027-05-22,2027-05-23T02:10:00+00:00,0,SEA,TB,scheduled,,,,9,1,SEA03,night,,,,,,,,,0,statsapi
 852814,2027,R,2027-05-22,2027-05-22T20:05:00+00:00,0,PIT,CWS,scheduled,,,,9,1,PIT08,day,,,,,,,,,0,statsapi
 852873,2027,R,2027-05-22,2027-05-22T20:05:00+00:00,0,PHI,LAA,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
@@ -862,7 +862,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 852242,2027,R,2027-05-29,2027-05-29T19:07:00+00:00,0,TOR,MIN,scheduled,,,,9,1,TOR02,day,,,,,,,,,0,statsapi
 852303,2027,R,2027-05-29,2027-05-29T23:15:00+00:00,0,TEX,PHI,scheduled,,,,9,1,ARL03,night,,,,,,,,,0,statsapi
 852388,2027,R,2027-05-29,2027-05-29T20:10:00+00:00,0,TB,CLE,scheduled,,,,9,1,STP01,day,,,,,,,,,0,statsapi
-852474,2027,R,2027-05-29,2027-05-29T08:33:00+00:00,0,STL,CHC,scheduled,,,,9,1,STL10,day,,,,,,,,,0,statsapi
+852474,2027,R,2027-05-29,2027-05-29T23:15:00+00:00,0,STL,CHC,scheduled,,,,9,1,STL10,night,,,,,,,,,0,statsapi
 852642,2027,R,2027-05-29,2027-05-29T20:05:00+00:00,0,SF,CIN,scheduled,,,,9,1,SFO03,day,,,,,,,,,0,statsapi
 852725,2027,R,2027-05-29,2027-05-30T01:40:00+00:00,0,SD,BOS,scheduled,,,,9,1,SAN02,night,,,,,,,,,0,statsapi
 853053,2027,R,2027-05-29,2027-05-29T20:10:00+00:00,0,NYM,NYY,scheduled,,,,9,1,NYC20,day,,,,,,,,,0,statsapi
@@ -1589,7 +1589,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 853023,2027,R,2027-07-25,2027-07-25T23:10:00+00:00,0,NYM,PHI,scheduled,,,,9,1,NYC20,night,,,,,,,,,0,statsapi
 853107,2027,R,2027-07-25,2027-07-25T18:10:00+00:00,0,MIN,CHC,scheduled,,,,9,1,MIN04,day,,,,,,,,,0,statsapi
 853173,2027,R,2027-07-25,2027-07-25T18:10:00+00:00,0,MIL,MIA,scheduled,,,,9,1,MIL06,day,,,,,,,,,0,statsapi
-853424,2027,R,2027-07-25,2027-07-26T02:07:00+00:00,0,LAA,ATH,scheduled,,,,9,1,ANA01,night,,,,,,,,,0,statsapi
+853424,2027,R,2027-07-25,2027-07-25T20:07:00+00:00,0,LAA,ATH,scheduled,,,,9,1,ANA01,day,,,,,,,,,0,statsapi
 853599,2027,R,2027-07-25,2027-07-25T18:10:00+00:00,0,HOU,COL,scheduled,,,,9,1,HOU03,day,,,,,,,,,0,statsapi
 853665,2027,R,2027-07-25,2027-07-25T17:40:00+00:00,0,DET,CIN,scheduled,,,,9,1,DET05,day,,,,,,,,,0,statsapi
 853985,2027,R,2027-07-25,2027-07-25T08:33:00+00:00,0,CWS,CLE,scheduled,,,,9,1,CHI12,day,,,,,,,,,0,statsapi
@@ -1904,7 +1904,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 852113,2027,R,2027-08-18,2027-08-18T22:45:00+00:00,0,WSH,SF,scheduled,,,,9,1,WAS11,night,,,,,,,,,0,statsapi
 852516,2027,R,2027-08-18,2027-08-18T20:10:00+00:00,0,SEA,LAA,scheduled,,,,9,1,SEA03,day,,,,,,,,,0,statsapi
 852853,2027,R,2027-08-18,2027-08-18T22:40:00+00:00,0,PHI,SD,scheduled,,,,9,1,PHI13,night,,,,,,,,,0,statsapi
-852919,2027,R,2027-08-18,2027-08-18T07:33:00+00:00,0,NYY,BAL,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
+852919,2027,R,2027-08-18,2027-08-18T17:35:00+00:00,0,NYY,BAL,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
 853086,2027,R,2027-08-18,2027-08-18T17:40:00+00:00,0,MIN,CWS,scheduled,,,,9,1,MIN04,day,,,,,,,,,0,statsapi
 853180,2027,R,2027-08-18,2027-08-18T18:10:00+00:00,0,MIL,ATH,scheduled,,,,9,1,MIL06,day,,,,,,,,,0,statsapi
 853236,2027,R,2027-08-18,2027-08-18T22:40:00+00:00,0,MIA,ATL,scheduled,,,,9,1,MIA02,night,,,,,,,,,0,statsapi
@@ -2099,7 +2099,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 854136,2027,R,2027-09-01,2027-09-01T07:33:00+00:00,0,BOS,BAL,scheduled,,,,9,1,BOS07,day,,,,,,,,,0,statsapi
 852339,2027,R,2027-09-02,2027-09-02T22:40:00+00:00,0,TB,TOR,scheduled,,,,9,1,STP01,night,,,,,,,,,0,statsapi
 852830,2027,R,2027-09-02,2027-09-02T22:40:00+00:00,0,PHI,ATL,scheduled,,,,9,1,PHI13,night,,,,,,,,,0,statsapi
-852928,2027,R,2027-09-02,2027-09-02T07:33:00+00:00,0,NYY,SD,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
+852928,2027,R,2027-09-02,2027-09-02T17:35:00+00:00,0,NYY,SD,scheduled,,,,9,1,NYC21,day,,,,,,,,,0,statsapi
 853088,2027,R,2027-09-02,2027-09-02T17:40:00+00:00,0,MIN,ARI,scheduled,,,,9,1,MIN04,day,,,,,,,,,0,statsapi
 853244,2027,R,2027-09-02,2027-09-02T20:10:00+00:00,0,MIA,NYM,scheduled,,,,9,1,MIA02,day,,,,,,,,,0,statsapi
 853577,2027,R,2027-09-02,2027-09-02T18:10:00+00:00,0,HOU,TEX,scheduled,,,,9,1,HOU03,day,,,,,,,,,0,statsapi
@@ -2155,7 +2155,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 852286,2027,R,2027-09-06,2027-09-06T20:10:00+00:00,0,TEX,NYY,scheduled,,,,9,1,ARL03,day,,,,,,,,,0,statsapi
 852438,2027,R,2027-09-06,2027-09-06T18:15:00+00:00,0,STL,HOU,scheduled,,,,9,1,STL10,day,,,,,,,,,0,statsapi
 852680,2027,R,2027-09-06,2027-09-06T21:10:00+00:00,0,SD,SF,scheduled,,,,9,1,SAN02,day,,,,,,,,,0,statsapi
-852840,2027,R,2027-09-06,2027-09-06T07:33:00+00:00,0,PHI,MIA,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
+852840,2027,R,2027-09-06,2027-09-06T17:05:00+00:00,0,PHI,MIA,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
 853012,2027,R,2027-09-06,2027-09-06T20:10:00+00:00,0,NYM,SEA,scheduled,,,,9,1,NYC20,day,,,,,,,,,0,statsapi
 853153,2027,R,2027-09-06,2027-09-06T23:20:00+00:00,0,MIL,CHC,scheduled,,,,9,1,MIL06,night,,,,,,,,,0,statsapi
 853401,2027,R,2027-09-06,2027-09-07T01:38:00+00:00,0,LAA,WSH,scheduled,,,,9,1,ANA01,night,,,,,,,,,0,statsapi
@@ -2416,7 +2416,7 @@ game_id,season,game_type,date,start,game_number,home_team,away_team,status,home_
 854443,2027,R,2027-09-25,2027-09-26T00:10:00+00:00,0,ARI,LAD,scheduled,,,,9,1,PHO01,night,,,,,,,,,0,statsapi
 852186,2027,R,2027-09-26,2027-09-26T19:07:00+00:00,0,TOR,TB,scheduled,,,,9,1,TOR02,day,,,,,,,,,0,statsapi
 852264,2027,R,2027-09-26,2027-09-26T19:10:00+00:00,0,TEX,MIL,scheduled,,,,9,1,ARL03,day,,,,,,,,,0,statsapi
-852419,2027,R,2027-09-26,2027-09-26T18:15:00+00:00,0,STL,PIT,scheduled,,,,9,1,STL10,day,,,,,,,,,0,statsapi
+852419,2027,R,2027-09-26,2027-09-26T19:15:00+00:00,0,STL,PIT,scheduled,,,,9,1,STL10,day,,,,,,,,,0,statsapi
 852829,2027,R,2027-09-26,2027-09-26T19:05:00+00:00,0,PHI,WSH,scheduled,,,,9,1,PHI13,day,,,,,,,,,0,statsapi
 852990,2027,R,2027-09-26,2027-09-26T19:10:00+00:00,0,NYM,CHC,scheduled,,,,9,1,NYC20,day,,,,,,,,,0,statsapi
 853080,2027,R,2027-09-26,2027-09-26T19:10:00+00:00,0,MIN,DET,scheduled,,,,9,1,MIN04,day,,,,,,,,,0,statsapi
