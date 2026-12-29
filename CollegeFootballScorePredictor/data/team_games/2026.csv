@@ -215,7 +215,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867875,2026,1,regular,St. Thomas (MN),North Dakota,0,False,fcs,fcs,Pioneer,MVFC,60,31.0000,-4.7094,9.0000,21.0000,-0.3879,10.0000,-4.3215,4.3844,13,2,29,8.8151
 401867882,2026,1,regular,Central Connecticut,South Dakota,0,False,fcs,fcs,NEC,MVFC,63,30.0000,-9.1527,10.0000,13.0000,-8.3806,17.0000,-0.7721,-1.5433,12,2,33,7.2948
 401867882,2026,1,regular,South Dakota,Central Connecticut,1,False,fcs,fcs,MVFC,NEC,56,35.0000,27.8019,19.0000,18.0000,17.6530,17.0000,10.1489,1.5433,11,1,21,6.0279
-401867883,2026,1,regular,Northern Colorado,South Dakota,1,False,fcs,fcs,Big Sky,MVFC,73,73.0000,0.7893,25.0000,42.0000,1.5916,31.0000,-0.8023,-5.0175,11,1,0,0.0000
+401867883,2026,1,regular,Northern Colorado,South Dakota,1,False,fcs,fcs,Big Sky,MVFC,71,71.0000,4.5342,25.0000,40.0000,5.3365,31.0000,-0.8023,-5.0175,11,1,0,0.0000
 401867883,2026,1,regular,South Dakota,Northern Colorado,0,False,fcs,fcs,MVFC,Big Sky,54,54.0000,15.4362,27.0000,23.0000,5.5494,31.0000,9.8868,5.0175,11,1,0,0.0000
 401867889,2026,1,regular,Samford,Southern Illinois,1,False,fcs,fcs,Southern,MVFC,61,61.0000,0.5630,18.0000,37.0000,7.1428,24.0000,-6.5797,5.5286,12,1,0,0.0000
 401867889,2026,1,regular,Southern Illinois,Samford,0,False,fcs,fcs,MVFC,Southern,71,71.0000,1.3681,27.0000,31.0000,-3.0476,40.0000,4.4157,-5.5286,12,0,0,0.0000
@@ -280,7 +280,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868149,2026,1,regular,North Alabama,Samford,1,False,fcs,fcs,UAC,Southern,66,66.0000,0.5613,24.0000,21.0000,10.4904,45.0000,-9.9291,-4.3232,12,0,0,0.0000
 401868149,2026,1,regular,Samford,North Alabama,0,False,fcs,fcs,Southern,UAC,57,57.0000,-10.1754,12.0000,38.0000,-0.1532,19.0000,-10.0222,4.3232,13,1,0,0.0000
 401868154,2026,1,regular,Portland State,UC Davis,1,False,fcs,fcs,Big Sky,Big Sky,73,73.0000,-5.9099,32.0000,38.0000,0.7587,35.0000,-6.6686,1.1516,12,1,0,0.0000
-401868154,2026,1,regular,UC Davis,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,65,65.0000,8.8275,32.0000,41.0000,8.7870,24.0000,0.0406,-1.1516,12,0,0,0.0000
+401868154,2026,1,regular,UC Davis,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,64,64.0000,9.9930,32.0000,40.0000,9.9525,24.0000,0.0406,-1.1516,12,0,0,0.0000
 401868158,2026,1,regular,Southern Utah,Weber State,1,False,fcs,fcs,Big Sky,Big Sky,68,68.0000,19.8290,32.0000,18.0000,0.5528,50.0000,19.2762,-3.7857,14,0,0,0.0000
 401868158,2026,1,regular,Weber State,Southern Utah,0,False,fcs,fcs,Big Sky,Big Sky,76,76.0000,7.1551,30.0000,46.0000,1.1598,30.0000,5.9952,3.7857,13,0,0,0.0000
 401868163,2026,1,regular,San Diego,UC Davis,1,False,fcs,fcs,Pioneer,Big Sky,67,53.0000,-12.1670,15.0000,29.0000,-5.9087,24.0000,-6.2583,5.3641,15,1,14,4.3921
@@ -310,7 +310,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868316,2026,1,regular,SE Louisiana,South Alabama,0,False,fcs,fbs,Southland,Sun Belt,37,33.0000,-2.3176,13.0000,20.0000,3.9899,13.0000,-6.3075,-9.6303,10,0,4,1.6719
 401868316,2026,1,regular,South Alabama,SE Louisiana,1,False,fbs,fcs,Sun Belt,Southland,78,69.0000,-1.6266,27.0000,23.0000,2.5532,46.0000,-4.1798,9.6303,11,3,9,1.1586
 401868324,2026,1,regular,Alabama State,Southern,1,False,fcs,fcs,SWAC,SWAC,61,61.0000,4.2549,22.0000,24.0000,-3.5081,37.0000,7.7631,-3.3123,13,3,0,0.0000
-401868324,2026,1,regular,Southern,Alabama State,0,False,fcs,fcs,SWAC,SWAC,67,67.0000,-1.8600,24.0000,30.0000,-4.3415,37.0000,2.4816,3.3123,12,1,0,0.0000
+401868324,2026,1,regular,Southern,Alabama State,0,False,fcs,fcs,SWAC,SWAC,66,66.0000,-0.4806,24.0000,29.0000,-2.9622,37.0000,2.4816,3.3123,12,1,0,0.0000
 401868336,2026,1,regular,Chattanooga,Tennessee Tech,1,False,fcs,fcs,Southern,Southern,52,52.0000,-18.8973,18.0000,19.0000,-22.1791,33.0000,3.2818,-0.6015,13,3,0,0.0000
 401868336,2026,1,regular,Tennessee Tech,Chattanooga,0,False,fcs,fcs,Southern,Southern,58,58.0000,-7.9437,21.0000,33.0000,-4.0301,25.0000,-3.9137,0.6015,12,1,0,0.0000
 401868356,2026,1,regular,Alcorn State,Southern Miss,0,False,fcs,fbs,SWAC,Sun Belt,58,32.0000,-9.5302,6.0000,16.0000,-1.4190,16.0000,-8.1112,4.0165,12,1,26,3.2627
@@ -344,7 +344,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401917058,2026,1,regular,Campbell,Western Carolina,1,False,fcs,fcs,Coastal Athletic,Southern,81,81.0000,-5.8253,36.0000,47.0000,-5.8658,34.0000,0.0406,-0.6354,13,0,0,0.0000
 401917058,2026,1,regular,Western Carolina,Campbell,0,False,fcs,fcs,Southern,Coastal Athletic,62,62.0000,-1.2278,25.0000,47.0000,5.5986,15.0000,-6.8264,0.6354,13,2,0,0.0000
 401935634,2026,1,regular,South Dakota,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,63,38.0000,-7.0223,16.0000,21.0000,-9.0080,17.0000,1.9856,-1.6635,10,0,25,6.4190
-401935634,2026,1,regular,South Dakota State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,69,52.0000,8.8166,29.0000,21.0000,2.1085,31.0000,6.7081,1.6635,9,1,17,-0.4546
+401935634,2026,1,regular,South Dakota State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,68,51.0000,9.6338,29.0000,20.0000,2.9257,31.0000,6.7081,1.6635,9,1,17,-0.4546
 401935635,2026,1,regular,Montana State,Stephen F. Austin,1,False,fcs,fcs,Big Sky,Southland,59,59.0000,7.1876,29.0000,28.0000,7.7608,31.0000,-0.5732,7.0602,11,2,0,0.0000
 401935635,2026,1,regular,Stephen F. Austin,Montana State,0,False,fcs,fcs,Southland,Big Sky,78,78.0000,6.0087,37.0000,46.0000,1.4678,32.0000,4.5409,-7.0602,12,0,0,0.0000
 401856670,2026,2,regular,Arkansas,Utah,0,False,fbs,fbs,SEC,Big 12,76,41.0000,-7.3239,12.0000,26.0000,-3.7344,15.0000,-3.5895,-3.2884,11,1,35,4.1893
@@ -521,7 +521,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867867,2026,2,regular,Valparaiso,Murray State,0,False,fcs,fcs,Pioneer,MVFC,58,58.0000,-3.8843,21.0000,36.0000,-1.6947,22.0000,-2.1896,-3.3777,12,1,0,0.0000
 401867876,2026,2,regular,North Dakota,Portland State,0,False,fcs,fcs,MVFC,Big Sky,68,56.0000,17.1140,32.0000,30.0000,12.1050,26.0000,5.0090,12.0570,12,1,12,-0.2122
 401867876,2026,2,regular,Portland State,North Dakota,1,False,fcs,fcs,Big Sky,MVFC,68,56.0000,3.3111,23.0000,34.0000,4.4042,22.0000,-1.0931,-12.0570,12,0,12,5.3950
-401867884,2026,2,regular,Eastern Washington,South Dakota,0,False,fcs,fcs,Big Sky,MVFC,70,50.0000,-6.7699,16.0000,30.0000,-8.0853,20.0000,1.3154,2.2399,13,1,20,13.6526
+401867884,2026,2,regular,Eastern Washington,South Dakota,0,False,fcs,fcs,Big Sky,MVFC,69,49.0000,-5.7283,16.0000,29.0000,-7.0437,20.0000,1.3154,2.2399,13,1,20,13.6526
 401867884,2026,2,regular,South Dakota,Eastern Washington,1,False,fcs,fcs,MVFC,Big Sky,67,67.0000,13.0616,34.0000,25.0000,7.9216,42.0000,5.1400,-2.2399,11,2,0,0.0000
 401867890,2026,2,regular,Southeast Missouri State,Southern Illinois,0,False,fcs,fcs,OVC,MVFC,78,78.0000,-18.1275,22.0000,46.0000,-5.0485,32.0000,-13.0790,5.8433,15,2,0,0.0000
 401867890,2026,2,regular,Southern Illinois,Southeast Missouri State,1,False,fcs,fcs,MVFC,OVC,67,67.0000,9.2501,24.0000,30.0000,2.9962,37.0000,6.2540,-5.8433,14,0,0,0.0000
@@ -681,7 +681,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401858460,2026,3,regular,Wisconsin,Eastern Michigan,1,False,fbs,fbs,Big Ten,Mid-American,63,51.0000,20.4033,28.0000,27.0000,19.2093,24.0000,1.1940,2.1915,9,2,12,4.2747
 401858471,2026,3,regular,Iowa,Northern Iowa,1,False,fbs,fcs,Big Ten,MVFC,64,36.0000,26.2947,29.0000,19.0000,10.5615,17.0000,15.7332,0.5093,13,0,28,1.3697
 401858471,2026,3,regular,Northern Iowa,Iowa,0,False,fcs,fbs,MVFC,Big Ten,58,28.0000,-7.6011,8.0000,18.0000,-5.2963,10.0000,-2.3048,-0.5093,13,0,30,-9.7248
-401860885,2026,3,regular,Boise State,South Dakota,1,False,fbs,fcs,Pac-12,MVFC,79,79.0000,15.7062,46.0000,33.0000,3.9826,46.0000,11.7236,-5.4490,13,1,0,0.0000
+401860885,2026,3,regular,Boise State,South Dakota,1,False,fbs,fcs,Pac-12,MVFC,78,78.0000,18.7910,46.0000,32.0000,7.0674,46.0000,11.7236,-5.4490,13,1,0,0.0000
 401860885,2026,3,regular,South Dakota,Boise State,0,False,fcs,fbs,MVFC,Pac-12,51,51.0000,-3.9988,12.0000,30.0000,5.5601,21.0000,-9.5589,5.4490,13,1,0,0.0000
 401860886,2026,3,regular,Montana,Oregon State,0,False,fcs,fbs,Big Sky,Pac-12,71,35.0000,-8.8403,9.0000,23.0000,-8.8218,12.0000,-0.0185,2.8714,12,1,36,16.5554
 401860886,2026,3,regular,Oregon State,Montana,1,False,fbs,fcs,Pac-12,Big Sky,67,39.0000,18.2299,20.0000,27.0000,17.7832,12.0000,0.4467,-2.8714,11,1,28,2.3067
@@ -1031,7 +1031,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868299,2026,4,regular,Florida A&M,Alabama A&M,1,False,fcs,fcs,SWAC,SWAC,59,59.0000,-13.2893,15.0000,35.0000,1.3127,24.0000,-14.6021,4.1532,15,0,0,0.0000
 401868318,2026,4,regular,Northwestern State,SE Louisiana,1,False,fcs,fcs,Southland,Southland,53,40.0000,7.6844,19.0000,21.0000,8.0058,19.0000,-0.3214,-6.3690,12,0,13,6.6742
 401868318,2026,4,regular,SE Louisiana,Northwestern State,0,False,fcs,fcs,Southland,Southland,66,54.0000,8.1130,26.0000,28.0000,-6.4858,26.0000,14.5988,6.3690,12,1,12,1.0167
-401868327,2026,4,regular,Alabama State,Mississippi Valley State,1,False,fcs,fcs,SWAC,SWAC,55,55.0000,-10.5084,15.0000,24.0000,-5.9032,31.0000,-4.6052,9.3300,13,2,0,0.0000
+401868327,2026,4,regular,Alabama State,Mississippi Valley State,1,False,fcs,fcs,SWAC,SWAC,54,54.0000,-11.6510,14.0000,23.0000,-7.0459,31.0000,-4.6052,9.3300,13,2,0,0.0000
 401868327,2026,4,regular,Mississippi Valley State,Alabama State,0,False,fcs,fcs,SWAC,SWAC,57,57.0000,-6.5815,16.0000,23.0000,7.0461,34.0000,-13.6276,-9.3300,12,1,0,0.0000
 401868338,2026,4,regular,Chattanooga,The Citadel,0,False,fcs,fcs,Southern,Southern,50,50.0000,3.3244,21.0000,14.0000,-4.0265,36.0000,7.3509,2.2902,11,0,0,0.0000
 401868338,2026,4,regular,The Citadel,Chattanooga,1,False,fcs,fcs,Southern,Southern,64,56.0000,-15.6417,20.0000,18.0000,-4.8216,38.0000,-10.8201,-2.2902,11,0,8,3.3965
@@ -1408,7 +1408,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867877,2026,6,regular,North Dakota,Northern Iowa,0,False,fcs,fcs,MVFC,MVFC,81,81.0000,-16.6368,32.0000,45.0000,-25.0774,36.0000,8.4406,0.3130,15,1,0,0.0000
 401867877,2026,6,regular,Northern Iowa,North Dakota,1,False,fcs,fcs,MVFC,MVFC,57,57.0000,-19.4068,17.0000,25.0000,-10.1201,32.0000,-9.2867,-0.3130,15,1,0,0.0000
 401867886,2026,6,regular,South Dakota,Southern Illinois,1,False,fcs,fcs,MVFC,MVFC,52,52.0000,23.5252,29.0000,23.0000,11.9496,29.0000,11.5756,-2.0759,9,1,0,0.0000
-401867886,2026,6,regular,Southern Illinois,South Dakota,0,False,fcs,fcs,MVFC,MVFC,66,66.0000,-0.8262,28.0000,32.0000,2.0971,34.0000,-2.9234,2.0759,9,1,0,0.0000
+401867886,2026,6,regular,Southern Illinois,South Dakota,0,False,fcs,fcs,MVFC,MVFC,65,65.0000,-0.2018,28.0000,31.0000,2.7216,34.0000,-2.9234,2.0759,9,1,0,0.0000
 401867911,2026,6,regular,Duquesne,Long Island University,1,False,fcs,fcs,NEC,NEC,66,66.0000,-12.4312,25.0000,26.0000,-4.4644,40.0000,-7.9668,2.3874,12,0,0,0.0000
 401867911,2026,6,regular,Long Island University,Duquesne,0,False,fcs,fcs,NEC,NEC,55,55.0000,-10.6110,18.0000,19.0000,1.2714,36.0000,-11.8824,-2.3874,12,1,0,0.0000
 401867919,2026,6,regular,Morgan State,Robert Morris,1,False,fcs,fcs,MEAC,NEC,56,56.0000,23.8287,24.0000,29.0000,11.7271,27.0000,12.1017,6.0252,9,2,0,0.0000
@@ -1440,7 +1440,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868144,2026,6,regular,Eastern Kentucky,West Georgia,1,False,fcs,fcs,UAC,UAC,76,76.0000,5.3877,39.0000,27.0000,5.1598,49.0000,0.2279,-1.2292,11,3,0,0.0000
 401868144,2026,6,regular,West Georgia,Eastern Kentucky,0,False,fcs,fcs,UAC,UAC,56,56.0000,4.8471,27.0000,36.0000,4.2021,20.0000,0.6450,1.2292,11,2,0,0.0000
 401868156,2026,6,regular,Portland State,Utah Tech,1,False,fcs,fcs,Big Sky,Big Sky,59,54.0000,14.3917,25.0000,18.0000,11.3370,36.0000,3.0547,10.6966,10,1,5,-4.3046
-401868156,2026,6,regular,Utah Tech,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,76,51.0000,-2.2515,17.0000,30.0000,4.2548,21.0000,-6.5063,-10.6966,9,0,25,-1.9801
+401868156,2026,6,regular,Utah Tech,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,74,49.0000,-0.7103,17.0000,28.0000,5.7961,21.0000,-6.5063,-10.6966,9,0,25,-1.9801
 401868180,2026,6,regular,Eastern Illinois,Gardner-Webb,0,False,fcs,fcs,OVC,OVC,53,53.0000,-22.4117,14.0000,4.0000,-2.4796,49.0000,-19.9320,6.7575,16,0,0,0.0000
 401868180,2026,6,regular,Gardner-Webb,Eastern Illinois,1,False,fcs,fcs,OVC,OVC,70,70.0000,-25.0737,20.0000,25.0000,-8.8008,45.0000,-16.2730,-6.7575,15,0,0,0.0000
 401868198,2026,6,regular,Tennessee State,UT Martin,1,False,fcs,fcs,OVC,OVC,59,59.0000,-6.4460,20.0000,40.0000,5.9842,19.0000,-12.4302,-1.9856,13,0,0,0.0000
@@ -1631,7 +1631,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867841,2026,7,regular,Holy Cross,Harvard,0,False,fcs,fcs,Patriot,Ivy,52,43.0000,2.1225,15.0000,20.0000,0.4280,23.0000,1.6945,-8.0546,10,0,9,-5.8789
 401867849,2026,7,regular,Illinois State,Southern Illinois,0,False,fcs,fcs,MVFC,MVFC,63,56.0000,9.0153,22.0000,24.0000,3.6251,32.0000,5.3901,-1.7074,11,0,7,-3.7987
 401867849,2026,7,regular,Southern Illinois,Illinois State,1,False,fcs,fcs,MVFC,MVFC,66,43.0000,-16.7357,11.0000,28.0000,-14.6020,15.0000,-2.1337,1.7074,10,0,23,9.3941
-401867870,2026,7,regular,Murray State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,64,44.0000,-12.8212,11.0000,23.0000,-9.0179,21.0000,-3.8033,-6.4993,11,0,20,6.0727
+401867870,2026,7,regular,Murray State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,63,43.0000,-11.5314,11.0000,22.0000,-7.7281,21.0000,-3.8033,-6.4993,11,0,20,6.0727
 401867870,2026,7,regular,South Dakota,Murray State,0,False,fcs,fcs,MVFC,MVFC,72,72.0000,11.3136,36.0000,27.0000,10.4399,45.0000,0.8738,6.4993,11,0,0,0.0000
 401867878,2026,7,regular,North Dakota,South Dakota State,1,False,fcs,fcs,MVFC,MVFC,59,59.0000,0.5321,25.0000,18.0000,4.8692,41.0000,-4.3371,2.2606,11,0,0,0.0000
 401867878,2026,7,regular,South Dakota State,North Dakota,0,False,fcs,fcs,MVFC,MVFC,67,67.0000,-4.1077,23.0000,36.0000,-4.5814,31.0000,0.4737,-2.2606,11,1,0,0.0000
@@ -1665,7 +1665,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868096,2026,7,regular,Montana,Idaho,1,False,fcs,fcs,Big Sky,Big Sky,58,58.0000,34.4637,34.0000,33.0000,29.4381,25.0000,5.0256,-2.1130,8,0,0,0.0000
 401868105,2026,7,regular,Idaho State,Weber State,0,False,fcs,fcs,Big Sky,Big Sky,73,73.0000,-13.3951,30.0000,38.0000,-4.9759,35.0000,-8.4192,-8.4907,13,0,0,0.0000
 401868105,2026,7,regular,Weber State,Idaho State,1,False,fcs,fcs,Big Sky,Big Sky,70,70.0000,-5.9253,28.0000,35.0000,-6.0356,35.0000,0.1103,8.4907,13,0,0,0.0000
-401868125,2026,7,regular,Northern Arizona,Portland State,1,False,fcs,fcs,Big Sky,Big Sky,64,64.0000,23.8200,31.0000,36.0000,13.4180,28.0000,10.4021,0.8501,9,1,0,0.0000
+401868125,2026,7,regular,Northern Arizona,Portland State,1,False,fcs,fcs,Big Sky,Big Sky,63,63.0000,24.9227,31.0000,35.0000,14.5207,28.0000,10.4021,0.8501,9,1,0,0.0000
 401868125,2026,7,regular,Portland State,Northern Arizona,0,False,fcs,fcs,Big Sky,Big Sky,66,66.0000,11.3112,30.0000,32.0000,-0.9290,34.0000,12.2402,-0.8501,10,1,0,0.0000
 401868134,2026,7,regular,Central Arkansas,Tarleton State,0,False,fcs,fcs,UAC,UAC,76,76.0000,23.4647,39.0000,38.0000,18.2736,38.0000,5.1912,-8.9695,11,0,0,0.0000
 401868134,2026,7,regular,Tarleton State,Central Arkansas,1,False,fcs,fcs,UAC,UAC,56,56.0000,26.8780,34.0000,29.0000,16.2349,27.0000,10.6431,8.9695,10,0,0,0.0000
@@ -1698,7 +1698,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868319,2026,7,regular,Lamar,SE Louisiana,0,False,fcs,fcs,Southland,Southland,67,67.0000,22.1698,31.0000,43.0000,18.2681,24.0000,3.9016,-6.5287,9,3,0,0.0000
 401868319,2026,7,regular,SE Louisiana,Lamar,1,False,fcs,fcs,Southland,Southland,50,50.0000,12.1705,19.0000,14.0000,-1.6858,36.0000,13.8563,6.5287,10,2,0,0.0000
 401868330,2026,7,regular,Alabama State,Arkansas-Pine Bluff,0,False,fcs,fcs,SWAC,SWAC,41,41.0000,6.4976,22.0000,17.0000,0.7416,24.0000,5.7559,-1.1420,8,0,0,0.0000
-401868330,2026,7,regular,Arkansas-Pine Bluff,Alabama State,1,False,fcs,fcs,SWAC,SWAC,83,83.0000,-6.8512,37.0000,49.0000,-3.1763,34.0000,-3.6749,1.1420,9,3,0,0.0000
+401868330,2026,7,regular,Arkansas-Pine Bluff,Alabama State,1,False,fcs,fcs,SWAC,SWAC,79,79.0000,-0.5066,37.0000,45.0000,3.1683,34.0000,-3.6749,1.1420,9,3,0,0.0000
 401868361,2026,7,regular,Alcorn State,Prairie View A&M,0,False,fcs,fcs,SWAC,SWAC,70,70.0000,19.3908,29.0000,42.0000,11.3450,28.0000,8.0458,-5.3890,12,1,0,0.0000
 401868361,2026,7,regular,Prairie View A&M,Alcorn State,1,False,fcs,fcs,SWAC,SWAC,56,56.0000,8.2927,26.0000,19.0000,8.4039,37.0000,-0.1112,5.3890,11,2,0,0.0000
 401868383,2026,7,regular,Mercer,Samford,0,False,fcs,fcs,Southern,Southern,60,60.0000,3.3271,25.0000,23.0000,-5.0860,37.0000,8.4131,0.0011,12,1,0,0.0000
@@ -1847,7 +1847,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867850,2026,8,regular,Indiana State,Illinois State,0,False,fcs,fcs,MVFC,MVFC,72,72.0000,-17.7381,30.0000,46.0000,-6.4470,26.0000,-11.2911,-2.6870,12,1,0,0.0000
 401867871,2026,8,regular,Murray State,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,64,44.0000,-9.0106,16.0000,24.0000,-7.7680,20.0000,-1.2426,2.7428,12,3,20,-6.0828
 401867871,2026,8,regular,South Dakota State,Murray State,1,False,fcs,fcs,MVFC,MVFC,75,58.0000,6.2798,33.0000,29.0000,-1.1424,29.0000,7.4222,-2.7428,11,2,17,3.2597
-401867879,2026,8,regular,North Dakota,South Dakota,0,False,fcs,fcs,MVFC,MVFC,71,71.0000,0.9908,24.0000,47.0000,2.1176,24.0000,-1.1268,1.3982,13,3,0,0.0000
+401867879,2026,8,regular,North Dakota,South Dakota,0,False,fcs,fcs,MVFC,MVFC,70,70.0000,1.7412,24.0000,46.0000,2.8680,24.0000,-1.1268,1.3982,13,3,0,0.0000
 401867879,2026,8,regular,South Dakota,North Dakota,1,False,fcs,fcs,MVFC,MVFC,63,63.0000,-2.0522,26.0000,27.0000,0.4791,36.0000,-2.5313,-1.3982,12,2,0,0.0000
 401867892,2026,8,regular,Northern Iowa,Southern Illinois,0,False,fcs,fcs,MVFC,MVFC,76,76.0000,-1.4710,27.0000,44.0000,1.5464,32.0000,-3.0174,-2.0255,9,1,0,0.0000
 401867892,2026,8,regular,Southern Illinois,Northern Iowa,1,False,fcs,fcs,MVFC,MVFC,55,55.0000,-13.3352,20.0000,23.0000,-12.0484,32.0000,-1.2868,2.0255,10,2,0,0.0000
@@ -2131,7 +2131,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868258,2026,9,regular,Morehead State,Drake,1,False,fcs,fcs,Pioneer,Pioneer,79,79.0000,18.3803,37.0000,43.0000,18.0890,36.0000,0.2913,-6.6173,13,0,0,0.0000
 401868267,2026,9,regular,Marist,San Diego,0,False,fcs,fcs,Pioneer,Pioneer,75,75.0000,23.2651,34.0000,39.0000,5.5711,36.0000,17.6939,-0.0547,12,0,0,0.0000
 401868267,2026,9,regular,San Diego,Marist,1,False,fcs,fcs,Pioneer,Pioneer,80,80.0000,20.1892,45.0000,42.0000,18.8438,38.0000,1.3454,0.0547,12,0,0,0.0000
-401868296,2026,9,regular,Alabama A&M,Alabama State,1,False,fcs,fcs,SWAC,SWAC,67,67.0000,11.3049,34.0000,37.0000,3.8883,30.0000,7.4166,-10.1882,9,1,0,0.0000
+401868296,2026,9,regular,Alabama A&M,Alabama State,1,False,fcs,fcs,SWAC,SWAC,66,66.0000,12.4643,34.0000,36.0000,5.0477,30.0000,7.4166,-10.1882,9,1,0,0.0000
 401868296,2026,9,regular,Alabama State,Alabama A&M,0,False,fcs,fcs,SWAC,SWAC,65,65.0000,7.8861,33.0000,23.0000,1.8910,42.0000,5.9951,10.1882,11,0,0,0.0000
 401868312,2026,9,regular,Houston Christian,Stephen F. Austin,0,False,fcs,fcs,Southland,Southland,80,58.0000,-13.1174,18.0000,38.0000,-13.8550,20.0000,0.7375,-7.5208,13,2,22,-5.1579
 401868312,2026,9,regular,Stephen F. Austin,Houston Christian,1,False,fcs,fcs,Southland,Southland,59,43.0000,4.1241,18.0000,22.0000,4.9481,21.0000,-0.8239,7.5208,11,1,16,-4.5164
@@ -2345,7 +2345,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868090,2026,10,regular,Idaho,Eastern Washington,1,False,fcs,fcs,Big Sky,Big Sky,74,57.0000,29.3849,33.0000,33.0000,16.6093,24.0000,12.7756,-2.9406,12,2,17,4.1549
 401868108,2026,10,regular,Idaho State,Montana State,1,False,fcs,fcs,Big Sky,Big Sky,73,73.0000,10.3373,37.0000,47.0000,7.5640,26.0000,2.7733,2.2981,12,4,0,0.0000
 401868108,2026,10,regular,Montana State,Idaho State,0,False,fcs,fcs,Big Sky,Big Sky,59,59.0000,3.8173,25.0000,34.0000,5.3005,25.0000,-1.4832,-2.2981,12,4,0,0.0000
-401868116,2026,10,regular,Montana,Portland State,1,False,fcs,fcs,Big Sky,Big Sky,61,46.0000,28.9781,27.0000,28.0000,14.0815,18.0000,14.8966,-0.6325,10,0,15,6.5039
+401868116,2026,10,regular,Montana,Portland State,1,False,fcs,fcs,Big Sky,Big Sky,60,45.0000,29.6583,27.0000,27.0000,14.7618,18.0000,14.8966,-0.6325,10,0,15,6.5039
 401868116,2026,10,regular,Portland State,Montana,0,False,fcs,fcs,Big Sky,Big Sky,73,48.0000,0.8841,21.0000,28.0000,-0.7542,20.0000,1.6384,0.6325,10,1,25,11.7977
 401868137,2026,10,regular,Central Arkansas,West Georgia,1,False,fcs,fcs,UAC,UAC,85,85.0000,8.8400,41.0000,34.0000,6.3302,51.0000,2.5098,4.7628,11,2,0,0.0000
 401868137,2026,10,regular,West Georgia,Central Arkansas,0,False,fcs,fcs,UAC,UAC,55,55.0000,0.5946,15.0000,29.0000,4.8151,26.0000,-4.2205,-4.7628,12,0,0,0.0000
@@ -2382,7 +2382,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868321,2026,10,regular,Incarnate Word,SE Louisiana,0,False,fcs,fcs,Southland,Southland,63,63.0000,19.0439,32.0000,24.0000,10.3223,39.0000,8.7216,-14.2608,11,0,0,0.0000
 401868321,2026,10,regular,SE Louisiana,Incarnate Word,1,False,fcs,fcs,Southland,Southland,59,59.0000,-15.7633,19.0000,29.0000,-8.7859,30.0000,-6.9774,14.2608,10,3,0,0.0000
 401868331,2026,10,regular,Alabama State,Texas Southern,0,False,fcs,fcs,SWAC,SWAC,54,54.0000,27.6496,31.0000,17.0000,14.4896,37.0000,13.1601,-8.8247,12,0,0,0.0000
-401868331,2026,10,regular,Texas Southern,Alabama State,1,False,fcs,fcs,SWAC,SWAC,61,61.0000,2.0398,20.0000,24.0000,-3.0905,37.0000,5.1303,8.8247,10,1,0,0.0000
+401868331,2026,10,regular,Texas Southern,Alabama State,1,False,fcs,fcs,SWAC,SWAC,58,58.0000,7.0067,20.0000,21.0000,1.8764,37.0000,5.1303,8.8247,10,1,0,0.0000
 401868343,2026,10,regular,Chattanooga,Mercer,1,False,fcs,fcs,Southern,Southern,49,49.0000,-10.4105,16.0000,8.0000,-2.4018,41.0000,-8.0087,5.8624,10,0,0,0.0000
 401868343,2026,10,regular,Mercer,Chattanooga,0,False,fcs,fcs,Southern,Southern,67,67.0000,-6.7021,26.0000,27.0000,-0.1198,40.0000,-6.5823,-5.8624,11,0,0,0.0000
 401868350,2026,10,regular,East Tennessee State,Samford,1,False,fcs,fcs,Southern,Southern,64,64.0000,5.4354,23.0000,30.0000,2.7735,34.0000,2.6619,-8.4617,13,0,0,0.0000
@@ -2567,7 +2567,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867853,2026,11,regular,Youngstown State,Illinois State,1,False,fcs,fcs,MVFC,MVFC,65,65.0000,14.6241,26.0000,27.0000,2.7290,38.0000,11.8952,3.3989,10,2,0,0.0000
 401867863,2026,11,regular,Indiana State,Murray State,1,False,fcs,fcs,MVFC,MVFC,49,34.0000,-13.0524,6.0000,18.0000,-12.4298,16.0000,-0.6226,10.7691,12,0,15,0.1250
 401867863,2026,11,regular,Murray State,Indiana State,0,False,fcs,fcs,MVFC,MVFC,77,63.0000,19.8362,36.0000,32.0000,13.3538,31.0000,6.4824,-10.7691,12,1,14,3.9788
-401867888,2026,11,regular,Northern Iowa,South Dakota,0,False,fcs,fcs,MVFC,MVFC,72,72.0000,2.3434,31.0000,49.0000,4.1510,23.0000,-1.8076,-1.7395,12,1,0,0.0000
+401867888,2026,11,regular,Northern Iowa,South Dakota,0,False,fcs,fcs,MVFC,MVFC,71,71.0000,3.2373,31.0000,48.0000,5.0449,23.0000,-1.8076,-1.7395,12,1,0,0.0000
 401867888,2026,11,regular,South Dakota,Northern Iowa,1,False,fcs,fcs,MVFC,MVFC,62,62.0000,21.9848,27.0000,33.0000,23.6608,29.0000,-1.6760,1.7395,12,0,0,0.0000
 401867893,2026,11,regular,South Dakota State,Southern Illinois,0,False,fcs,fcs,MVFC,MVFC,81,68.0000,15.2430,37.0000,34.0000,12.5058,34.0000,2.7372,1.1319,12,1,13,9.8994
 401867893,2026,11,regular,Southern Illinois,South Dakota State,1,False,fcs,fcs,MVFC,MVFC,63,41.0000,-4.3999,13.0000,27.0000,0.4894,14.0000,-4.8892,-1.1319,13,1,22,2.3626
@@ -2608,7 +2608,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401868138,2026,11,regular,Central Arkansas,Eastern Kentucky,0,False,fcs,fcs,UAC,UAC,75,75.0000,29.2700,36.0000,22.0000,14.4194,53.0000,14.8507,-8.0486,9,1,0,0.0000
 401868138,2026,11,regular,Eastern Kentucky,Central Arkansas,1,False,fcs,fcs,UAC,UAC,48,48.0000,9.1568,18.0000,20.0000,4.4104,28.0000,4.7464,8.0486,9,0,0,0.0000
 401868157,2026,11,regular,Portland State,Southern Utah,1,False,fcs,fcs,Big Sky,Big Sky,71,71.0000,1.1346,33.0000,33.0000,-6.9573,38.0000,8.0919,-3.0646,9,0,0,0.0000
-401868157,2026,11,regular,Southern Utah,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,57,57.0000,4.9256,30.0000,24.0000,4.5532,33.0000,0.3724,3.0646,9,3,0,0.0000
+401868157,2026,11,regular,Southern Utah,Portland State,0,False,fcs,fcs,Big Sky,Big Sky,56,56.0000,5.1665,30.0000,23.0000,4.7941,33.0000,0.3724,3.0646,9,3,0,0.0000
 401868177,2026,11,regular,Charleston Southern,Southeast Missouri State,1,False,fcs,fcs,OVC,OVC,58,55.0000,0.0182,14.0000,36.0000,0.0677,19.0000,-0.0495,-7.3777,15,1,3,-1.5809
 401868177,2026,11,regular,Southeast Missouri State,Charleston Southern,0,False,fcs,fcs,OVC,OVC,64,54.0000,2.4410,18.0000,19.0000,7.3568,35.0000,-4.9158,7.3777,13,2,10,5.2977
 401868185,2026,11,regular,Eastern Illinois,Tennessee State,0,False,fcs,fcs,OVC,OVC,50,50.0000,-24.6980,12.0000,25.0000,-20.0885,25.0000,-4.6094,7.4220,11,1,0,0.0000
@@ -2827,7 +2827,7 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401867825,2026,12,regular,Cornell,Columbia,0,False,fcs,fcs,Ivy,Ivy,70,70.0000,30.5564,37.0000,34.0000,12.6173,36.0000,17.9391,-5.4520,10,1,0,0.0000
 401867844,2026,12,regular,Harvard,Yale,1,False,fcs,fcs,Ivy,Ivy,64,64.0000,-4.8450,27.0000,29.0000,-17.5796,35.0000,12.7346,-5.1006,9,1,0,0.0000
 401867844,2026,12,regular,Yale,Harvard,0,False,fcs,fcs,Ivy,Ivy,66,66.0000,1.1936,25.0000,26.0000,-1.9117,40.0000,3.1053,5.1006,10,2,0,0.0000
-401867854,2026,12,regular,Illinois State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,79,79.0000,-19.4156,27.0000,45.0000,-12.9061,34.0000,-6.5094,2.3639,12,1,0,0.0000
+401867854,2026,12,regular,Illinois State,South Dakota,1,False,fcs,fcs,MVFC,MVFC,77,77.0000,-18.0176,27.0000,43.0000,-11.5081,34.0000,-6.5094,2.3639,12,1,0,0.0000
 401867854,2026,12,regular,South Dakota,Illinois State,0,False,fcs,fcs,MVFC,MVFC,58,58.0000,-6.4881,20.0000,35.0000,-1.9880,23.0000,-4.5001,-2.3639,11,1,0,0.0000
 401867864,2026,12,regular,Indiana State,South Dakota State,0,False,fcs,fcs,MVFC,MVFC,64,44.0000,10.5169,15.0000,27.0000,12.8819,17.0000,-2.3650,-4.8190,12,0,20,-7.1913
 401867864,2026,12,regular,South Dakota State,Indiana State,1,False,fcs,fcs,MVFC,MVFC,78,58.0000,13.3117,41.0000,28.0000,1.2393,30.0000,12.0725,4.8190,12,1,20,2.7697
@@ -3201,5 +3201,9 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874420,2026,18,postseason,Marshall,Central Michigan,0,True,fbs,fbs,Sun Belt,Mid-American,50,50.0000,21.0756,24.0000,19.0000,7.0575,31.0000,14.0181,11.0845,11,2,0,0.0000
 401874422,2026,18,postseason,Minnesota,UCF,0,True,fbs,fbs,Big Ten,Big 12,56,56.0000,-23.4098,20.0000,29.0000,-13.9207,27.0000,-9.4892,6.1651,12,1,0,0.0000
 401874422,2026,18,postseason,UCF,Minnesota,1,True,fbs,fbs,Big 12,Big Ten,70,70.0000,-4.0884,25.0000,34.0000,-1.9803,36.0000,-2.1081,-6.1651,13,1,0,0.0000
+401874423,2026,18,postseason,Army,Virginia Tech,0,True,fbs,fbs,American Athletic,ACC,66,66.0000,7.4228,30.0000,4.0000,1.5214,62.0000,5.9014,0.4215,10,0,0,0.0000
+401874423,2026,18,postseason,Virginia Tech,Army,1,True,fbs,fbs,ACC,American Athletic,45,45.0000,0.9403,19.0000,14.0000,-10.8360,31.0000,11.7764,-0.4215,9,1,0,0.0000
 401915245,2026,18,postseason,Oregon State,Stanford,1,True,fbs,fbs,Pac-12,ACC,65,65.0000,9.6146,30.0000,39.0000,3.4934,26.0000,6.1213,-10.8895,12,0,0,0.0000
 401915245,2026,18,postseason,Stanford,Oregon State,0,True,fbs,fbs,ACC,Pac-12,69,69.0000,9.9061,30.0000,35.0000,11.2402,34.0000,-1.3341,10.8895,13,5,0,0.0000
+401915453,2026,18,postseason,Arizona,Duke,1,True,fbs,fbs,Big 12,ACC,64,64.0000,13.4119,34.0000,37.0000,9.7596,27.0000,3.6524,3.2709,9,1,0,0.0000
+401915453,2026,18,postseason,Duke,Arizona,0,True,fbs,fbs,ACC,Big 12,63,63.0000,8.8070,24.0000,34.0000,8.6487,29.0000,0.1584,-3.2709,10,0,0,0.0000

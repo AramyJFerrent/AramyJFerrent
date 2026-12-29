@@ -185,7 +185,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5227088,Alabama State,0,0,0,1
 5227093,Alabama State,0,0,0,1
 5227241,Alabama State,0,0,0,2
-5229506,Alabama State,0,18,0,18
+5229506,Alabama State,0,9,0,9
 5229557,Alabama State,0,350,0,0
 5238619,Alabama State,0,215,8,0
 5238621,Alabama State,0,0,0,3
@@ -198,7 +198,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5429974,Alabama State,0,0,0,1
 5432405,Alabama State,0,0,0,1
 5434670,Alabama State,0,54,184,0
-5441396,Alabama State,1090,3,521,0
+5441396,Alabama State,1081,3,521,0
 5441402,Alabama State,0,0,0,12
 5441413,Alabama State,0,55,0,0
 5441414,Alabama State,0,124,0,0
@@ -271,16 +271,16 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5397623,App State,0,0,0,2
 4612624,Arizona,0,6,185,0
 4613119,Arizona,0,0,0,1
-4709804,Arizona,0,114,0,0
-4801717,Arizona,3606,0,344,0
-4804879,Arizona,0,166,279,0
+4709804,Arizona,0,141,0,0
+4801717,Arizona,3913,0,383,0
+4804879,Arizona,0,180,321,0
 4816108,Arizona,0,77,0,0
 4833600,Arizona,0,0,0,6
 4870618,Arizona,0,0,0,3
 4870754,Arizona,0,75,0,0
 4870982,Arizona,0,0,0,1
 4891198,Arizona,0,314,8,0
-4899361,Arizona,0,59,413,0
+4899361,Arizona,0,74,432,0
 4910223,Arizona,0,0,0,2
 5075776,Arizona,0,0,0,6
 5075795,Arizona,0,0,0,4
@@ -288,23 +288,23 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5083142,Arizona,0,0,0,6
 5084798,Arizona,0,5,63,0
 5086035,Arizona,0,0,0,3
-5093837,Arizona,0,425,3,0
+5093837,Arizona,0,456,3,0
 5093889,Arizona,0,0,0,1
 5119569,Arizona,0,0,0,5
-5121936,Arizona,0,302,0,0
+5121936,Arizona,0,361,0,0
 5123193,Arizona,0,46,0,0
-5152639,Arizona,0,0,0,2
+5152639,Arizona,0,0,0,3
 5159095,Arizona,0,0,0,1
 5166910,Arizona,0,0,0,1
-5198318,Arizona,0,998,9,0
+5198318,Arizona,0,1032,33,0
 5210412,Arizona,0,42,0,0
-5214651,Arizona,0,142,12,0
+5214651,Arizona,0,151,12,0
 5215577,Arizona,0,0,0,1
-5217700,Arizona,0,700,19,0
+5217700,Arizona,0,777,19,0
 5219141,Arizona,0,0,0,1
 5220541,Arizona,0,0,0,9
 5229997,Arizona,0,0,0,4
-5236393,Arizona,0,97,0,0
+5236393,Arizona,0,138,0,0
 5265298,Arizona,0,0,0,3
 5290568,Arizona,0,38,0,0
 5290704,Arizona,0,0,0,1
@@ -442,27 +442,27 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5441856,Arkansas-Pine Bluff,0,0,0,2
 5441879,Arkansas-Pine Bluff,0,0,0,2
 4923279,Army,0,0,0,1
-5082118,Army,82,120,329,0
+5082118,Army,82,147,337,0
 5082128,Army,0,0,0,5
-5150297,Army,640,0,1105,0
+5150297,Army,673,0,1170,0
 5150298,Army,0,0,0,2
-5150316,Army,0,140,392,0
+5150316,Army,0,146,399,0
 5150319,Army,0,0,0,1
-5150326,Army,0,20,151,0
-5150329,Army,0,0,215,0
+5150326,Army,0,20,171,0
+5150329,Army,0,0,220,0
 5150333,Army,0,104,0,0
 5150364,Army,0,0,0,1
-5150369,Army,0,0,0,3
+5150369,Army,0,0,0,4
 5150373,Army,0,76,0,0
-5150374,Army,0,0,0,2
+5150374,Army,0,0,0,3
 5203608,Army,0,0,0,1
-5219412,Army,0,0,0,8
+5219412,Army,0,0,0,9
 5219421,Army,0,0,0,4
 5219436,Army,0,206,49,0
 5219438,Army,0,0,0,2
 5293682,Army,0,0,0,7
-5293684,Army,19,0,374,0
-5293685,Army,0,24,718,0
+5293684,Army,19,0,501,0
+5293685,Army,0,24,827,0
 5293689,Army,0,0,0,2
 5293691,Army,0,0,0,1
 5293698,Army,0,29,17,0
@@ -1721,34 +1721,35 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5404635,Drake,0,0,0,5
 5404656,Drake,0,182,0,0
 5404660,Drake,0,0,0,1
-3949586,Duke,0,95,0,0
+3949586,Duke,0,138,0,0
 4602921,Duke,0,0,0,5
 4694149,Duke,2249,0,14,0
-4816323,Duke,0,23,0,0
+4816323,Duke,0,38,0,0
 4869728,Duke,0,439,0,0
 4870242,Duke,0,0,0,4
-4873588,Duke,0,29,262,0
-4879192,Duke,0,440,0,0
+4873588,Duke,0,43,283,0
+4879192,Duke,0,489,0,0
 4923041,Duke,0,0,0,2
-4923294,Duke,0,0,0,1
+4923294,Duke,0,0,0,2
 5077267,Duke,0,0,0,1
 5078552,Duke,0,0,0,4
 5079610,Duke,0,132,0,0
+5079752,Duke,0,0,0,1
 5081131,Duke,0,207,0,0
 5082164,Duke,0,0,0,3
 5084409,Duke,0,237,0,0
 5086842,Duke,0,0,0,3
 5124964,Duke,0,0,0,2
-5125153,Duke,0,0,0,2
-5127043,Duke,0,0,0,1
+5125153,Duke,0,0,0,3
+5127043,Duke,0,0,0,3
 5141404,Duke,0,0,0,4
-5146896,Duke,0,0,0,3
+5146896,Duke,0,0,0,4
 5146906,Duke,0,0,0,3
-5161004,Duke,0,66,0,0
-5164332,Duke,44,482,1423,0
-5185699,Duke,217,0,52,0
+5161004,Duke,0,114,0,0
+5164332,Duke,58,508,1472,0
+5185699,Duke,510,0,70,0
 5197251,Duke,0,0,0,1
-5200108,Duke,0,263,0,0
+5200108,Duke,0,359,0,0
 5208949,Duke,0,0,0,1
 5215542,Duke,0,0,0,4
 5216844,Duke,0,97,16,0
@@ -5712,7 +5713,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5152778,Portland State,663,0,30,0
 5152791,Portland State,0,235,949,0
 5158771,Portland State,0,0,0,1
-5220667,Portland State,0,0,0,12
+5220667,Portland State,0,0,0,6
 5223873,Portland State,0,0,0,5
 5225571,Portland State,0,239,104,0
 5225576,Portland State,736,0,170,0
@@ -6453,7 +6454,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4950547,South Dakota,0,0,0,3
 5078272,South Dakota,0,263,0,0
 5081337,South Dakota,0,0,0,6
-5084390,South Dakota,0,0,0,22
+5084390,South Dakota,0,0,0,11
 5086818,South Dakota,0,0,0,3
 5088421,South Dakota,0,132,683,0
 5088435,South Dakota,0,437,0,0
@@ -8230,19 +8231,20 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5110464,Virginia Tech,0,0,0,1
 5127806,Virginia Tech,0,0,0,3
 5138342,Virginia Tech,0,0,0,3
-5138451,Virginia Tech,18,641,1,0
+5138451,Virginia Tech,18,658,1,0
+5141366,Virginia Tech,9,0,35,0
 5141504,Virginia Tech,0,0,0,6
-5144078,Virginia Tech,2830,0,206,0
+5144078,Virginia Tech,2882,0,209,0
 5146425,Virginia Tech,0,0,0,5
 5146856,Virginia Tech,0,0,0,2
 5149000,Virginia Tech,0,0,0,1
-5158951,Virginia Tech,0,296,-9,0
-5159010,Virginia Tech,0,0,31,0
-5161652,Virginia Tech,0,48,0,0
+5158951,Virginia Tech,0,311,-9,0
+5159010,Virginia Tech,0,0,53,0
+5161652,Virginia Tech,0,60,0,0
 5178083,Virginia Tech,0,0,0,3
 5213303,Virginia Tech,0,10,0,1
 5214409,Virginia Tech,0,250,0,0
-5218787,Virginia Tech,0,903,47,0
+5218787,Virginia Tech,0,920,47,0
 5239158,Virginia Tech,0,0,0,1
 5260847,Virginia Tech,0,80,0,0
 5276983,Virginia Tech,0,0,0,1
