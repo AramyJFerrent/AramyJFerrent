@@ -477,10 +477,10 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910204,2027,R,2026-12-28 01:30:00+00:00,GSW,MIN,105.0,104.0,4.0,False,Chase Center,San Francisco,CA
 401910205,2027,R,2026-12-28 02:00:00+00:00,LAC,PHI,117.0,119.0,4.0,False,Intuit Dome,Inglewood,CA
 401910206,2027,R,2026-12-28 02:00:00+00:00,LAL,MEM,110.0,98.0,4.0,False,crypto.com Arena,Los Angeles,CA
-401910207,2027,R,2026-12-29 00:30:00+00:00,TOR,NOP,,,,False,Scotiabank Arena,Toronto,ON
-401910208,2027,R,2026-12-29 01:00:00+00:00,BOS,CLE,,,,False,TD Garden,Boston,MA
-401910209,2027,R,2026-12-29 02:00:00+00:00,PHX,GSW,,,,False,Mortgage Matchup Center,Phoenix,AZ
-401910210,2027,R,2026-12-29 03:30:00+00:00,DEN,MIN,,,,False,Ball Arena,Denver,CO
+401910207,2027,R,2026-12-29 00:30:00+00:00,TOR,NOP,108.0,95.0,4.0,False,Scotiabank Arena,Toronto,ON
+401910208,2027,R,2026-12-29 01:00:00+00:00,BOS,CLE,134.0,120.0,4.0,False,TD Garden,Boston,MA
+401910209,2027,R,2026-12-29 02:00:00+00:00,PHX,GSW,110.0,107.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
+401910210,2027,R,2026-12-29 03:30:00+00:00,DEN,MIN,101.0,113.0,4.0,False,Ball Arena,Denver,CO
 401910211,2027,R,2026-12-30 00:00:00+00:00,ATL,CHI,,,,False,State Farm Arena,Atlanta,GA
 401910212,2027,R,2026-12-30 00:00:00+00:00,CHA,ORL,,,,False,Spectrum Center,Charlotte,NC
 401910213,2027,R,2026-12-30 00:00:00+00:00,IND,LAC,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
