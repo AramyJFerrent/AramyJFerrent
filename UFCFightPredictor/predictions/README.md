@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Mon Dec 28, 2026 06:30 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Tue Dec 29, 2026 03:57 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -108,10 +108,10 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Virna Jandiroba | 1834 | 244 | 9-5 | 2026-11-07 |
 |  | 3 | Mackenzie Dern | 1797 | 232 | 12-5 | 2026-08-15 |
 |  | 4 | Gillian Robertson | 1785 | 233 | 14-7 | 2026-08-15 |
-|  | 5 | Jessica Andrade | 1753 | 222 | 17-13 | 2025-08-16 |
+|  | 5 | Jessica Andrade | 1753 | 223 | 17-13 | 2025-08-16 |
 | Women's Flyweight | 1 | Valentina Shevchenko | 1998 | 257 | 15-3-1 | 2025-11-15 |
 |  | 2 | Zhang Weili | 1981 | 259 | 10-3 | 2025-11-15 |
-|  | 3 | Erin Blanchfield | 1984 | 286 | 8-2 | 2026-10-17 |
+|  | 3 | Erin Blanchfield | 1984 | 287 | 8-2 | 2026-10-17 |
 |  | 4 | Natalia Silva | 2007 | 312 | 9-0 | 2026-10-03 |
 |  | 5 | Manon Fiorot | 1961 | 289 | 8-2 | 2026-09-12 |
 | Women's Bantamweight | 1 | Kayla Harrison | 2165 | 402 | 4-0 | 2026-11-14 |
