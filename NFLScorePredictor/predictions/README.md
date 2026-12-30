@@ -1,6 +1,6 @@
 # NFL score predictions
 
-Updated Tue Dec 29, 2026 03:46 PM ET. Refreshed automatically every day of the season; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team.
+Updated Wed Dec 30, 2026 03:14 PM ET. Refreshed automatically every day of the season; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees.
 
@@ -12,43 +12,43 @@ The edge columns price every side of the spread, moneyline and total with the fi
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | QBs | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Thu 12/31 8:15 PM | BAL @ CIN | BAL 20, CIN 30 | CIN 75% | BAL +295 / CIN -295 | 21.7 – 29.8 | 10–34 / 18–42 | CIN -5.0 / CIN -8.5 | 50.8 / 51.5 | no edge | no edge | no edge | Jacoby Brissett / Joe Burrow |  |
-| Sat 1/02 4:30 PM | WAS @ JAX | WAS 20, JAX 27 | JAX 70% | WAS +230 / JAX -230 | 19.5 – 26.0 | 9–31 / 14–38 | JAX -6.6 / JAX -6.5 | 45.6 / 45.5 | no edge | no edge | no edge | Jayden Daniels / Trevor Lawrence |  |
-| Sat 1/02 8:00 PM | KC @ LAC | KC 24, LAC 17 | KC 72% | KC -260 / LAC +260 | 25.4 – 18.1 | 14–38 / 7–30 | KC -4.7 / KC -7.5 | 43.2 / 43.5 | no edge | no edge | no edge | Patrick Mahomes / Justin Herbert |  |
-| Sun 1/03 1:00 PM | BUF @ MIA | BUF 30, MIA 13 | BUF 91% | BUF -1050 / MIA +1050 | 29.8 – 13.7 | 17–42 / 3–24 | BUF -12.3 / BUF -16.5 | 47.2 / 43.5 | no edge | no edge | no edge | Josh Allen / Kyle McCord |  |
-| Sun 1/03 1:00 PM | IND @ CLE | IND 20, CLE 23 | CLE 64% | IND +180 / CLE -180 | 18.1 – 22.4 | 7–30 / 10–34 | CLE -2.3 / CLE -4.5 | 38.0 / 40.5 | no edge | no edge | no edge | Anthony Richardson / Shedeur Sanders |  |
-| Sun 1/03 1:00 PM | LA @ TB | LA 20, TB 17 | LA 61% | LA -155 / TB +155 | 21.9 – 18.6 | 10–34 / 7–30 | LA -1.5 / LA -3.5 | 45.0 / 40.5 | no edge | no edge | no edge | Matthew Stafford / Baker Mayfield |  |
-| Sun 1/03 1:00 PM | MIN @ NYJ | MIN 20, NYJ 17 | MIN 64% | MIN -180 / NYJ +180 | 20.6 – 16.3 | 10–32 / 6–27 | MIN -2.3 / MIN -4.5 | 41.4 / 37.5 | no edge | no edge | no edge | Kirk Cousins / Geno Smith | wind 13 mph |
-| Sun 1/03 1:00 PM | NO @ ATL | NO 23, ATL 20 | NO 58% | NO -140 / ATL +140 | 23.5 – 21.0 | 13–36 / 10–33 | ATL -1.6 / NO -3.0 | 41.0 / 44.5 | no edge | no edge | no edge | Spencer Rattler / Daniel Jones |  |
-| Sun 1/03 1:00 PM | NYG @ DAL | NYG 24, DAL 27 | DAL 61% | NYG +160 / DAL -160 | 25.0 – 28.5 | 13–37 / 17–41 | DAL -3.4 / DAL -3.5 | 52.5 / 53.5 | no edge | no edge | no edge | J.J. McCarthy / Dak Prescott |  |
-| Sun 1/03 1:00 PM | PIT @ TEN | PIT 20, TEN 17 | PIT 54% | PIT -115 / TEN +115 | 19.4 – 18.1 | 9–31 / 7–30 | TEN -1.3 / PIT -1.5 | 38.2 / 37.5 | no edge | no edge | no edge | Will Howard / Cam Ward |  |
-| Sun 1/03 1:00 PM | SEA @ CAR | SEA 23, CAR 20 | SEA 60% | SEA -150 / CAR +150 | 24.3 – 21.2 | 13–37 / 10–33 | SEA -4.1 / SEA -3.0 | 45.5 / 45.5 | no edge | no edge | no edge | Sam Darnold / Bryce Young |  |
-| Sun 1/03 4:05 PM | LV @ ARI | LV 23, ARI 20 | LV 65% | LV -185 / ARI +185 | 25.7 – 20.8 | 14–38 / 10–32 | ARI -0.2 / LV -5.5 | 41.1 / 46.5 | no edge | no edge | no edge | Fernando Mendoza / Kedon Slovis |  |
-| Sun 1/03 4:25 PM | DET @ CHI | DET 24, CHI 27 | CHI 64% | DET +175 / CHI -175 | 22.5 – 26.8 | 11–34 / 15–39 | CHI -2.3 / CHI -4.5 | 49.8 / 49.5 | no edge | no edge | no edge | Jared Goff / Caleb Williams |  |
-| Sun 1/03 4:25 PM | PHI @ SF | PHI 10, SF 27 | SF 92% | PHI +1120 / SF -1120 | 12.0 – 28.0 | 3–21 / 16–41 | SF -11.2 / SF -16.5 | 46.4 / 40.5 | no edge | no edge | no edge | Joe Milton III / Brock Purdy | wind 13 mph |
-| Sun 1/03 8:20 PM | DEN @ NE | DEN 20, NE 17 | DEN 59% | DEN -145 / NE +145 | 20.7 – 17.7 | 10–32 / 7–29 | DEN -3.0 / DEN -3.0 | 40.7 / 38.5 | no edge | no edge | no edge | Bo Nix / Tommy DeVito |  |
-| Mon 1/04 8:15 PM | HOU @ GB | HOU 17, GB 20 | GB 61% | HOU +155 / GB -155 | 18.5 – 21.9 | 9–30 / 10–34 | GB -2.7 / GB -3.5 | 44.6 / 41.5 | no edge | no edge | no edge | C.J. Stroud / Jordan Love | wind 16 mph |
+| Thu 12/31 8:15 PM | BAL @ CIN | BAL 20, CIN 30 | CIN 79% | BAL +380 / CIN -380 | 20.8 – 30.7 | 10–32 / 19–43 | CIN -5.0 / CIN -10.5 | 50.8 / 51.5 | no edge | no edge | no edge | Jacoby Brissett / Joe Burrow |  |
+| Sat 1/02 4:30 PM | WAS @ JAX | WAS 17, JAX 24 | JAX 70% | WAS +235 / JAX -235 | 18.5 – 25.0 | 7–30 / 13–37 | JAX -6.6 / JAX -6.5 | 45.6 / 43.5 | no edge | no edge | no edge | Jayden Daniels / Trevor Lawrence |  |
+| Sat 1/02 8:00 PM | KC @ LAC | KC 27, LAC 20 | KC 72% | KC -260 / LAC +260 | 25.4 – 18.1 | 13–38 / 7–30 | KC -4.7 / KC -7.5 | 43.2 / 43.5 | no edge | no edge | no edge | Patrick Mahomes / Justin Herbert |  |
+| Sun 1/03 1:00 PM | BUF @ MIA | BUF 30, MIA 13 | BUF 91% | BUF -970 / MIA +970 | 29.3 – 14.1 | 17–42 / 3–24 | BUF -12.3 / BUF -15.5 | 47.2 / 43.5 | no edge | no edge | no edge | Josh Allen / Kyle McCord |  |
+| Sun 1/03 1:00 PM | IND @ CLE | IND 17, CLE 20 | CLE 67% | IND +200 / CLE -200 | 17.7 – 22.8 | 7–29 / 12–35 | CLE -2.3 / CLE -5.5 | 38.0 / 40.5 | no edge | no edge | no edge | Anthony Richardson / Shedeur Sanders |  |
+| Sun 1/03 1:00 PM | LA @ TB | LA 23, TB 20 | LA 60% | LA -150 / TB +150 | 21.9 – 18.6 | 10–34 / 7–30 | LA -1.5 / LA -3.5 | 45.0 / 40.5 | no edge | no edge | no edge | Matthew Stafford / Baker Mayfield |  |
+| Sun 1/03 1:00 PM | MIN @ NYJ | MIN 20, NYJ 17 | MIN 64% | MIN -175 / NYJ +175 | 21.4 – 17.1 | 10–33 / 7–28 | MIN -2.3 / MIN -4.5 | 41.4 / 38.5 | no edge | no edge | no edge | Kirk Cousins / Geno Smith |  |
+| Sun 1/03 1:00 PM | NO @ ATL | NO 23, ATL 20 | NO 57% | NO -130 / ATL +130 | 23.3 – 21.2 | 12–35 / 10–33 | ATL -1.6 / NO -2.5 | 41.0 / 44.5 | no edge | no edge | no edge | Spencer Rattler / Daniel Jones |  |
+| Sun 1/03 1:00 PM | NYG @ DAL | NYG 24, DAL 27 | DAL 60% | NYG +150 / DAL -150 | 25.2 – 28.3 | 13–37 / 17–41 | DAL -3.4 / DAL -3.0 | 52.5 / 53.5 | no edge | no edge | no edge | J.J. McCarthy / Dak Prescott |  |
+| Sun 1/03 1:00 PM | PIT @ TEN | PIT 20, TEN 17 | PIT 57% | PIT -135 / TEN +135 | 20.3 – 18.2 | 10–32 / 7–30 | TEN -1.3 / PIT -2.5 | 38.2 / 38.5 | no edge | no edge | no edge | Will Howard / Cam Ward |  |
+| Sun 1/03 1:00 PM | SEA @ CAR | SEA 23, CAR 20 | SEA 62% | SEA -160 / CAR +160 | 24.5 – 21.0 | 13–37 / 10–33 | SEA -4.1 / SEA -3.5 | 45.5 / 45.5 | no edge | no edge | no edge | Sam Darnold / Bryce Young |  |
+| Sun 1/03 4:05 PM | LV @ ARI | LV 23, ARI 20 | LV 66% | LV -190 / ARI +190 | 25.7 – 20.8 | 13–38 / 10–32 | ARI -0.2 / LV -5.5 | 41.1 / 46.5 | no edge | no edge | no edge | Fernando Mendoza / Kedon Slovis |  |
+| Sun 1/03 4:25 PM | DET @ CHI | DET 24, CHI 27 | CHI 66% | DET +195 / CHI -195 | 21.9 – 27.1 | 10–34 / 16–39 | CHI -2.3 / CHI -5.5 | 49.8 / 49.5 | no edge | no edge | no edge | Jared Goff / Caleb Williams | wind 13 mph |
+| Sun 1/03 4:25 PM | PHI @ SF | PHI 13, SF 30 | SF 92% | PHI +1115 / SF -1115 | 12.8 – 28.7 | 3–23 / 17–41 | SF -11.2 / SF -16.5 | 46.4 / 41.5 | no edge | PHI (+960): EV +3.9%, 10%, stake 0.1u | no edge | Joe Milton III / Brock Purdy |  |
+| Sun 1/03 8:20 PM | DEN @ NE | DEN 20, NE 17 | DEN 58% | DEN -140 / NE +140 | 20.5 – 18.0 | 10–32 / 7–30 | DEN -3.0 / DEN -2.5 | 40.7 / 38.5 | no edge | no edge | no edge | Bo Nix / Tommy DeVito |  |
+| Mon 1/04 8:15 PM | HOU @ GB | HOU 17, GB 20 | GB 62% | HOU +160 / GB -160 | 18.2 – 21.6 | 7–30 / 10–34 | GB -2.7 / GB -3.5 | 44.6 / 41.5 | no edge | no edge | Under 41.5 (-110): EV +6.6%, 56%, stake 1.8u | C.J. Stroud / Jordan Love | wind 19 mph |
 
 ## 2026 Week 18
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | QBs | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 1/10 1:00 PM | ATL @ CAR | ATL 20, CAR 27 | CAR 72% | ATL +260 / CAR -260 | 19.2 – 26.3 | 9–30 / 14–38 | CAR -7.1 / – | 45.5 / – | no line yet | no line yet | no line yet | D.Jones / B.Young |  |
+| Sun 1/10 1:00 PM | ATL @ CAR | ATL 20, CAR 27 | CAR 72% | ATL +265 / CAR -265 | 19.2 – 26.3 | 9–30 / 14–38 | CAR -7.1 / – | 45.5 / – | no line yet | no line yet | no line yet | D.Jones / B.Young |  |
 | Sun 1/10 1:00 PM | CHI @ MIN | CHI 20, MIN 23 | MIN 52% | CHI +110 / MIN -110 | 20.9 – 21.4 | 10–32 / 10–33 | MIN -0.5 / – | 42.2 / – | no line yet | no line yet | no line yet | C.Williams / K.Cousins |  |
-| Sun 1/10 1:00 PM | CLE @ CIN | CLE 20, CIN 27 | CIN 73% | CLE +270 / CIN -270 | 19.2 – 27.0 | 9–30 / 15–39 | CIN -7.8 / – | 46.1 / – | no line yet | no line yet | no line yet | S.Sanders / J.Burrow |  |
-| Sun 1/10 1:00 PM | DAL @ WAS | DAL 27, WAS 30 | WAS 57% | DAL +130 / WAS -130 | 26.1 – 28.2 | 14–38 / 16–41 | WAS -2.1 / – | 54.3 / – | no line yet | no line yet | no line yet | D.Prescott / J.Daniels |  |
-| Sun 1/10 1:00 PM | DET @ GB | DET 27, GB 24 | DET 52% | DET -105 / GB +105 | 25.5 – 25.0 | 14–38 / 13–37 | DET -0.5 / – | 50.5 / – | no line yet | no line yet | no line yet | J.Goff / J.Love |  |
-| Sun 1/10 1:00 PM | JAX @ IND | JAX 24, IND 17 | JAX 73% | JAX -270 / IND +270 | 24.5 – 17.4 | 13–37 / 7–28 | JAX -7.1 / – | 41.9 / – | no line yet | no line yet | no line yet | T.Lawrence / A.Richardson |  |
+| Sun 1/10 1:00 PM | CLE @ CIN | CLE 20, CIN 27 | CIN 73% | CLE +275 / CIN -275 | 19.2 – 27.0 | 9–31 / 15–39 | CIN -7.8 / – | 46.1 / – | no line yet | no line yet | no line yet | S.Sanders / J.Burrow |  |
+| Sun 1/10 1:00 PM | DAL @ WAS | DAL 27, WAS 30 | WAS 56% | DAL +130 / WAS -130 | 26.1 – 28.2 | 14–38 / 16–41 | WAS -2.1 / – | 54.3 / – | no line yet | no line yet | no line yet | D.Prescott / J.Daniels |  |
+| Sun 1/10 1:00 PM | DET @ GB | DET 27, GB 24 | DET 52% | DET -110 / GB +110 | 25.5 – 25.0 | 14–38 / 13–37 | DET -0.5 / – | 50.5 / – | no line yet | no line yet | no line yet | J.Goff / J.Love |  |
+| Sun 1/10 1:00 PM | JAX @ IND | JAX 24, IND 17 | JAX 72% | JAX -265 / IND +265 | 24.5 – 17.4 | 13–37 / 7–28 | JAX -7.1 / – | 41.9 / – | no line yet | no line yet | no line yet | T.Lawrence / A.Richardson |  |
 | Sun 1/10 1:00 PM | LAC @ DEN | LAC 17, DEN 24 | DEN 71% | LAC +250 / DEN -250 | 17.2 – 24.0 | 7–28 / 13–36 | DEN -6.8 / – | 41.2 / – | no line yet | no line yet | no line yet | J.Herbert / B.Nix |  |
-| Sun 1/10 1:00 PM | LV @ KC | LV 13, KC 27 | KC 85% | LV +565 / KC -565 | 15.8 – 28.3 | 6–27 / 16–41 | KC -12.6 / – | 44.1 / – | no line yet | no line yet | no line yet | F.Mendoza / P.Mahomes |  |
-| Sun 1/10 1:00 PM | MIA @ NE | MIA 17, NE 23 | NE 70% | MIA +235 / NE -235 | 17.2 – 23.4 | 7–28 / 12–35 | NE -6.2 / – | 40.6 / – | no line yet | no line yet | no line yet | M.Willis / T.DeVito |  |
-| Sun 1/10 1:00 PM | NYJ @ BUF | NYJ 20, BUF 30 | BUF 78% | NYJ +350 / BUF -350 | 19.9 – 29.6 | 9–31 / 17–42 | BUF -9.6 / – | 49.5 / – | no line yet | no line yet | no line yet | C.Klubnik / J.Allen |  |
-| Sun 1/10 1:00 PM | PHI @ NYG | PHI 17, NYG 20 | NYG 66% | PHI +190 / NYG -190 | 17.3 – 22.1 | 7–28 / 10–34 | NYG -4.8 / – | 39.4 / – | no line yet | no line yet | no line yet | T.McKee / J.McCarthy |  |
-| Sun 1/10 1:00 PM | PIT @ BAL | PIT 17, BAL 24 | BAL 73% | PIT +275 / BAL -275 | 15.0 – 22.1 | 6–26 / 10–34 | BAL -7.1 / – | 37.1 / – | no line yet | no line yet | no line yet | W.Howard / J.Brissett |  |
-| Sun 1/10 1:00 PM | SEA @ LA | SEA 23, LA 20 | SEA 55% | SEA -120 / LA +120 | 22.7 – 21.3 | 11–34 / 10–33 | SEA -1.3 / – | 44.0 / – | no line yet | no line yet | no line yet | S.Darnold / M.Stafford |  |
-| Sun 1/10 1:00 PM | SF @ ARI | SF 31, ARI 17 | SF 86% | SF -620 / ARI +620 | 30.8 – 18.0 | 19–43 / 7–29 | SF -12.9 / – | 48.8 / – | no line yet | no line yet | no line yet | B.Purdy / C.Beck |  |
+| Sun 1/10 1:00 PM | LV @ KC | LV 13, KC 27 | KC 85% | LV +590 / KC -590 | 15.8 – 28.3 | 6–27 / 16–41 | KC -12.6 / – | 44.1 / – | no line yet | no line yet | no line yet | F.Mendoza / P.Mahomes |  |
+| Sun 1/10 1:00 PM | MIA @ NE | MIA 17, NE 23 | NE 70% | MIA +230 / NE -230 | 17.2 – 23.4 | 7–28 / 13–36 | NE -6.2 / – | 40.6 / – | no line yet | no line yet | no line yet | M.Willis / T.DeVito |  |
+| Sun 1/10 1:00 PM | NYJ @ BUF | NYJ 20, BUF 30 | BUF 78% | NYJ +355 / BUF -355 | 19.9 – 29.6 | 9–31 / 17–42 | BUF -9.6 / – | 49.5 / – | no line yet | no line yet | no line yet | C.Klubnik / J.Allen |  |
+| Sun 1/10 1:00 PM | PHI @ NYG | PHI 17, NYG 20 | NYG 65% | PHI +190 / NYG -190 | 17.3 – 22.1 | 7–28 / 10–34 | NYG -4.8 / – | 39.4 / – | no line yet | no line yet | no line yet | T.McKee / J.McCarthy |  |
+| Sun 1/10 1:00 PM | PIT @ BAL | PIT 13, BAL 20 | BAL 73% | PIT +265 / BAL -265 | 15.0 – 22.1 | 6–26 / 10–34 | BAL -7.1 / – | 37.1 / – | no line yet | no line yet | no line yet | W.Howard / J.Brissett |  |
+| Sun 1/10 1:00 PM | SEA @ LA | SEA 23, LA 20 | SEA 55% | SEA -120 / LA +120 | 22.7 – 21.3 | 10–34 / 10–34 | SEA -1.3 / – | 44.0 / – | no line yet | no line yet | no line yet | S.Darnold / M.Stafford |  |
+| Sun 1/10 1:00 PM | SF @ ARI | SF 31, ARI 17 | SF 86% | SF -600 / ARI +600 | 30.8 – 18.0 | 19–44 / 7–30 | SF -12.9 / – | 48.8 / – | no line yet | no line yet | no line yet | B.Purdy / C.Beck |  |
 | Sun 1/10 1:00 PM | TB @ NO | TB 23, NO 20 | TB 58% | TB -135 / NO +135 | 22.1 – 19.8 | 10–34 / 9–31 | TB -2.4 / – | 41.9 / – | no line yet | no line yet | no line yet | B.Mayfield / S.Rattler |  |
-| Sun 1/10 1:00 PM | TEN @ HOU | TEN 17, HOU 27 | HOU 77% | TEN +330 / HOU -330 | 17.1 – 25.8 | 7–28 / 14–38 | HOU -8.7 / – | 43.0 / – | no line yet | no line yet | no line yet | C.Ward / C.Stroud |  |
+| Sun 1/10 1:00 PM | TEN @ HOU | TEN 17, HOU 27 | HOU 77% | TEN +330 / HOU -330 | 17.1 – 25.8 | 6–28 / 14–38 | HOU -8.7 / – | 43.0 / – | no line yet | no line yet | no line yet | C.Ward / C.Stroud |  |
 
 ## How the 2026 predictions have done
 
