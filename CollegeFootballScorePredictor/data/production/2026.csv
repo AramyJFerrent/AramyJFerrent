@@ -1298,39 +1298,39 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4379471,Clemson,0,336,83,0
 4685243,Clemson,0,0,0,1
 4812339,Clemson,0,0,0,1
-4832060,Clemson,0,0,0,6
-4871026,Clemson,0,0,0,16
+4832060,Clemson,0,0,0,9
+4871026,Clemson,0,0,0,17
 4899369,Clemson,203,0,27,0
 4917980,Clemson,0,0,0,2
-4950559,Clemson,0,0,0,2
+4950559,Clemson,0,0,0,3
 5077977,Clemson,0,0,0,8
 5079324,Clemson,0,172,0,0
-5079342,Clemson,0,0,0,3
+5079342,Clemson,0,0,0,5
 5079415,Clemson,0,0,0,1
 5079608,Clemson,0,0,0,2
-5081434,Clemson,371,0,93,0
+5081434,Clemson,513,0,110,0
 5081438,Clemson,0,0,0,1
 5093141,Clemson,0,81,390,0
-5112674,Clemson,36,589,4,0
+5112674,Clemson,36,642,4,0
 5127019,Clemson,0,0,0,6
 5127738,Clemson,0,0,0,16
 5141349,Clemson,0,0,0,2
-5141422,Clemson,0,13,508,0
+5141422,Clemson,0,46,515,0
 5141592,Clemson,0,0,0,6
 5150556,Clemson,0,3,37,0
-5150561,Clemson,0,141,0,0
-5156116,Clemson,0,113,11,0
+5150561,Clemson,0,148,0,0
+5156116,Clemson,0,122,11,0
 5159078,Clemson,1461,0,464,0
-5159948,Clemson,0,14,67,0
+5159948,Clemson,0,35,67,0
 5193354,Clemson,0,0,0,8
 5193390,Clemson,0,0,0,2
 5194806,Clemson,0,0,0,5
-5210003,Clemson,0,4,137,0
+5210003,Clemson,0,4,177,0
 5214386,Clemson,0,0,0,3
 5218753,Clemson,0,442,0,0
 5218756,Clemson,0,59,0,0
 5224756,Clemson,0,0,0,1
-5371961,Clemson,0,102,0,0
+5371961,Clemson,0,115,0,0
 5371966,Clemson,0,0,0,2
 4685602,Coastal Carolina,0,0,0,12
 4717697,Coastal Carolina,0,0,0,1
@@ -1782,40 +1782,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5298162,Duquesne,0,339,0,0
 5298166,Duquesne,0,0,0,1
 5442954,Duquesne,0,0,0,2
-4433829,East Carolina,954,0,165,0
+4433829,East Carolina,1255,0,179,0
 4611524,East Carolina,0,0,0,1
 4685237,East Carolina,0,49,148,0
 4869324,East Carolina,0,219,0,0
 4869657,East Carolina,0,0,0,2
 4870687,East Carolina,0,0,0,2
-4870770,East Carolina,0,410,55,0
+4870770,East Carolina,0,495,58,0
 4891875,East Carolina,0,0,0,4
-4911906,East Carolina,0,35,0,0
+4911906,East Carolina,0,51,0,0
 5075800,East Carolina,1136,0,191,0
 5077368,East Carolina,0,0,0,1
 5078009,East Carolina,0,0,0,4
-5078101,East Carolina,0,0,0,4
+5078101,East Carolina,0,0,0,6
 5078217,East Carolina,0,0,0,4
-5079419,East Carolina,0,55,829,0
+5079419,East Carolina,0,84,925,0
 5079623,East Carolina,0,0,0,1
 5095838,East Carolina,0,0,0,2
+5095851,East Carolina,0,0,0,1
 5095852,East Carolina,0,0,0,2
 5095853,East Carolina,0,0,0,2
-5109795,East Carolina,0,0,0,1
+5109795,East Carolina,0,0,0,2
 5119661,East Carolina,0,0,0,3
-5122006,East Carolina,0,483,0,0
+5122006,East Carolina,0,485,0,0
 5145453,East Carolina,0,128,0,0
 5148791,East Carolina,0,0,0,1
 5148837,East Carolina,0,90,0,0
 5149451,East Carolina,0,0,0,4
 5153369,East Carolina,0,72,0,0
 5159027,East Carolina,0,25,0,0
-5160078,East Carolina,0,0,0,1
-5194306,East Carolina,0,114,527,0
+5159190,East Carolina,0,0,0,1
+5160078,East Carolina,0,0,0,2
+5194306,East Carolina,0,114,534,0
 5196371,East Carolina,0,0,0,1
 5213304,East Carolina,0,0,0,6
 5215550,East Carolina,0,0,0,1
-5226083,East Carolina,32,249,7,0
+5226083,East Carolina,32,352,7,0
 5226091,East Carolina,0,0,0,1
 5293904,East Carolina,0,0,0,1
 5296201,East Carolina,0,0,0,1
@@ -2699,29 +2701,29 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4685534,Houston,0,0,0,1
 4685574,Houston,2550,0,368,0
 4702830,Houston,0,30,0,0
-4816098,Houston,0,113,964,0
+4816098,Houston,0,116,1071,0
 4833590,Houston,0,0,0,6
 4870898,Houston,0,0,0,6
 4873636,Houston,0,0,0,11
 4875686,Houston,0,0,0,1
-4879567,Houston,0,526,0,0
+4879567,Houston,0,540,0,0
 4966464,Houston,0,0,0,14
 5076083,Houston,0,0,0,4
-5077060,Houston,0,950,0,0
+5077060,Houston,0,995,0,0
 5078223,Houston,0,171,718,0
 5092546,Houston,0,0,0,2
 5118341,Houston,0,0,0,2
-5120299,Houston,0,710,1,0
+5120299,Houston,0,788,1,0
 5125734,Houston,0,142,0,0
-5146728,Houston,0,453,92,0
+5146728,Houston,0,515,91,0
 5148848,Houston,0,0,0,8
-5149563,Houston,0,1,48,0
+5149563,Houston,0,1,100,0
 5153781,Houston,0,0,0,1
-5159035,Houston,552,0,182,0
+5159035,Houston,758,4,217,0
 5207794,Houston,0,0,0,1
 5210557,Houston,0,0,0,1
 5216686,Houston,0,0,0,1
-5232344,Houston,0,0,0,10
+5232344,Houston,0,0,0,12
 4691966,Houston Christian,394,0,84,0
 4702832,Houston Christian,0,204,8,0
 4833613,Houston Christian,0,0,0,1
@@ -5439,36 +5441,38 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5228149,Oklahoma,0,51,0,0
 5293826,Oklahoma,0,0,0,1
 5293827,Oklahoma,0,175,0,0
-4685380,Oklahoma State,0,0,0,5
+4685380,Oklahoma State,0,0,0,7
 4685588,Oklahoma State,0,0,0,1
 4715347,Oklahoma State,0,0,0,1
 4869314,Oklahoma State,0,0,0,2
-4875861,Oklahoma State,0,38,185,0
-4912301,Oklahoma State,0,0,0,4
+4875861,Oklahoma State,0,38,196,0
+4912301,Oklahoma State,0,0,0,5
 4918428,Oklahoma State,0,0,0,1
+4988081,Oklahoma State,0,0,0,1
 5078222,Oklahoma State,0,0,0,1
 5080244,Oklahoma State,0,0,0,1
-5083747,Oklahoma State,0,977,0,0
+5083747,Oklahoma State,0,994,0,0
 5083966,Oklahoma State,0,30,1,0
 5092199,Oklahoma State,0,0,0,3
 5092690,Oklahoma State,0,0,0,1
-5099451,Oklahoma State,0,0,0,4
+5099451,Oklahoma State,0,0,0,5
 5121895,Oklahoma State,0,0,0,3
 5124996,Oklahoma State,0,0,0,2
-5148787,Oklahoma State,0,952,11,0
+5148787,Oklahoma State,0,987,13,0
 5148822,Oklahoma State,0,267,0,0
-5149007,Oklahoma State,0,515,0,0
+5149007,Oklahoma State,0,578,0,0
 5152021,Oklahoma State,0,0,0,2
-5156853,Oklahoma State,0,0,0,12
+5156853,Oklahoma State,0,0,0,14
 5159497,Oklahoma State,0,0,0,2
 5207931,Oklahoma State,0,312,7,0
 5219834,Oklahoma State,3853,0,277,0
-5219835,Oklahoma State,0,84,0,0
-5219841,Oklahoma State,0,0,0,4
+5219835,Oklahoma State,0,100,0,0
+5219841,Oklahoma State,0,0,0,5
 5224505,Oklahoma State,0,0,28,0
 5228041,Oklahoma State,0,48,0,0
-5258016,Oklahoma State,0,603,1318,0
-5390453,Oklahoma State,0,21,121,0
+5258016,Oklahoma State,0,641,1463,0
+5291690,Oklahoma State,169,0,34,0
+5390453,Oklahoma State,0,21,197,0
 4832875,Old Dominion,0,429,0,0
 4879884,Old Dominion,0,0,0,4
 4922993,Old Dominion,0,213,472,0
@@ -5538,20 +5542,22 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4685565,Oregon,0,519,-2,0
 4870921,Oregon,943,0,12,0
 4871005,Oregon,30,0,0,5
-4871052,Oregon,0,30,0,9
+4871052,Oregon,0,30,0,10
 4899488,Oregon,0,0,0,6
-4922988,Oregon,10,455,2,0
-5041962,Oregon,0,0,0,4
+4922988,Oregon,10,455,1,0
+5041962,Oregon,0,0,0,5
 5077878,Oregon,0,0,0,1
 5079428,Oregon,0,0,0,1
-5079519,Oregon,0,344,4,0
+5079519,Oregon,0,472,4,0
 5079551,Oregon,0,0,0,11
-5079572,Oregon,1955,0,32,0
+5079572,Oregon,2249,0,26,0
 5079696,Oregon,0,0,0,2
-5079753,Oregon,0,0,0,2
-5141423,Oregon,0,21,431,0
-5141499,Oregon,0,301,553,0
-5141586,Oregon,0,805,-1,0
+5079710,Oregon,0,0,0,1
+5079753,Oregon,0,0,0,3
+5141423,Oregon,0,21,457,0
+5141499,Oregon,0,303,615,0
+5141586,Oregon,0,845,-1,0
+5141608,Oregon,0,0,0,1
 5141617,Oregon,0,0,0,11
 5141730,Oregon,0,0,0,5
 5142588,Oregon,0,0,0,4
@@ -5559,13 +5565,14 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5158446,Oregon,178,0,1,0
 5158447,Oregon,0,0,0,1
 5158936,Oregon,0,0,0,3
-5158939,Oregon,0,0,24,0
-5158995,Oregon,0,151,0,0
-5159026,Oregon,0,65,0,0
-5159063,Oregon,0,0,0,2
-5179153,Oregon,0,0,0,3
+5158939,Oregon,0,7,45,0
+5158995,Oregon,0,244,0,0
+5159026,Oregon,0,80,0,0
+5159063,Oregon,0,0,0,3
+5179153,Oregon,0,0,0,4
 5198309,Oregon,0,0,0,1
-5198506,Oregon,0,175,374,0
+5198506,Oregon,0,175,406,0
+5201878,Oregon,0,28,0,0
 5211889,Oregon,0,114,0,0
 5282366,Oregon,0,68,0,0
 4685497,Oregon State,1231,2,5,0
@@ -6376,41 +6383,45 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5295070,South Alabama,0,140,652,0
 5395308,South Alabama,0,0,0,1
 5395309,South Alabama,0,0,0,4
-4683210,South Carolina,0,250,0,0
+4683210,South Carolina,0,293,0,0
+4685500,South Carolina,0,0,0,1
 4833630,South Carolina,0,0,0,4
-4870667,South Carolina,0,0,0,2
+4870667,South Carolina,0,0,0,3
 4870738,South Carolina,0,0,0,3
 4870745,South Carolina,0,411,0,0
-4875127,South Carolina,2266,0,841,0
+4875127,South Carolina,2524,0,941,0
 4878232,South Carolina,0,0,0,4
 4921117,South Carolina,0,20,0,6
-4921292,South Carolina,0,23,130,0
+4921292,South Carolina,0,30,163,0
 5077110,South Carolina,0,0,0,4
 5079329,South Carolina,0,604,10,0
-5081213,South Carolina,0,405,0,0
+5079721,South Carolina,0,0,0,1
+5081213,South Carolina,0,445,0,0
 5084052,South Carolina,0,0,0,5
-5093005,South Carolina,0,0,0,1
+5093005,South Carolina,0,0,0,2
 5119869,South Carolina,0,0,0,1
-5127724,South Carolina,0,17,86,0
+5127724,South Carolina,0,19,108,0
 5130792,South Carolina,0,39,4,0
-5141742,South Carolina,0,113,408,0
+5141742,South Carolina,0,115,433,0
 5142601,South Carolina,0,0,0,1
 5145737,South Carolina,0,147,499,0
 5147140,South Carolina,0,0,0,2
 5147146,South Carolina,0,0,0,5
-5149824,South Carolina,0,0,0,3
-5154341,South Carolina,0,153,-2,0
+5149824,South Carolina,0,0,0,5
+5154341,South Carolina,0,164,-1,0
 5157410,South Carolina,0,30,0,0
 5159002,South Carolina,0,0,0,1
-5159232,South Carolina,0,16,46,0
-5164334,South Carolina,278,0,7,0
+5159232,South Carolina,0,16,107,0
+5164334,South Carolina,285,0,7,0
 5169550,South Carolina,0,35,0,0
-5200374,South Carolina,0,230,0,0
-5209406,South Carolina,0,0,0,2
-5209528,South Carolina,0,0,0,2
+5200374,South Carolina,0,300,0,0
+5202117,South Carolina,0,20,0,0
+5209406,South Carolina,0,0,0,3
+5209528,South Carolina,0,0,0,4
 5209681,South Carolina,0,0,0,3
 5271180,South Carolina,0,0,0,1
-5280258,South Carolina,0,42,-2,0
+5278582,South Carolina,0,0,0,3
+5280258,South Carolina,0,95,-2,0
 4696098,South Carolina State,0,0,0,2
 4837256,South Carolina State,0,0,0,3
 4838271,South Carolina State,0,0,0,2

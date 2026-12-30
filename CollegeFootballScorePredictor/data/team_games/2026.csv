@@ -3203,7 +3203,13 @@ game_id,season,week,season_type,team,opp,home,neutral,division,opp_division,conf
 401874422,2026,18,postseason,UCF,Minnesota,1,True,fbs,fbs,Big 12,Big Ten,70,70.0000,-4.0884,25.0000,34.0000,-1.9803,36.0000,-2.1081,-6.1651,13,1,0,0.0000
 401874423,2026,18,postseason,Army,Virginia Tech,0,True,fbs,fbs,American Athletic,ACC,66,66.0000,7.4228,30.0000,4.0000,1.5214,62.0000,5.9014,0.4215,10,0,0,0.0000
 401874423,2026,18,postseason,Virginia Tech,Army,1,True,fbs,fbs,ACC,American Athletic,45,45.0000,0.9403,19.0000,14.0000,-10.8360,31.0000,11.7764,-0.4215,9,1,0,0.0000
+401874424,2026,18,postseason,East Carolina,South Carolina,0,True,fbs,fbs,American Athletic,SEC,74,74.0000,-7.4892,19.0000,38.0000,0.1143,36.0000,-7.6036,2.7357,14,2,0,0.0000
+401874424,2026,18,postseason,South Carolina,East Carolina,1,True,fbs,fbs,SEC,American Athletic,79,79.0000,12.9553,39.0000,35.0000,3.8485,44.0000,9.1068,-2.7357,14,0,0,0.0000
 401915245,2026,18,postseason,Oregon State,Stanford,1,True,fbs,fbs,Pac-12,ACC,65,65.0000,9.6146,30.0000,39.0000,3.4934,26.0000,6.1213,-10.8895,12,0,0,0.0000
 401915245,2026,18,postseason,Stanford,Oregon State,0,True,fbs,fbs,ACC,Pac-12,69,69.0000,9.9061,30.0000,35.0000,11.2402,34.0000,-1.3341,10.8895,13,5,0,0.0000
 401915453,2026,18,postseason,Arizona,Duke,1,True,fbs,fbs,Big 12,ACC,64,64.0000,13.4119,34.0000,37.0000,9.7596,27.0000,3.6524,3.2709,9,1,0,0.0000
 401915453,2026,18,postseason,Duke,Arizona,0,True,fbs,fbs,ACC,Big 12,63,63.0000,8.8070,24.0000,34.0000,8.6487,29.0000,0.1584,-3.2709,10,0,0,0.0000
+401874425,2026,19,postseason,Clemson,Oklahoma State,1,True,fbs,fbs,ACC,Big 12,75,56.0000,-20.3566,16.0000,34.0000,-14.1842,22.0000,-6.1724,-2.7222,14,2,19,1.4652
+401874425,2026,19,postseason,Oklahoma State,Clemson,0,True,fbs,fbs,Big 12,ACC,69,63.0000,0.6265,31.0000,30.0000,-8.1672,33.0000,8.7937,2.7222,13,3,6,1.6210
+401874426,2026,19,postseason,Houston,Oregon,0,True,fbs,fbs,Big 12,Big Ten,71,71.0000,-9.5258,36.0000,36.0000,-20.7566,35.0000,11.2308,2.0194,11,3,0,0.0000
+401874426,2026,19,postseason,Oregon,Houston,1,True,fbs,fbs,Big Ten,Big 12,75,75.0000,12.7448,34.0000,37.0000,14.0769,38.0000,-1.3321,-2.0194,10,1,0,0.0000
