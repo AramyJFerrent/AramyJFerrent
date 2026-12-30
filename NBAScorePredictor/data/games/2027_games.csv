@@ -481,15 +481,15 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910208,2027,R,2026-12-29 01:00:00+00:00,BOS,CLE,134.0,120.0,4.0,False,TD Garden,Boston,MA
 401910209,2027,R,2026-12-29 02:00:00+00:00,PHX,GSW,110.0,107.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
 401910210,2027,R,2026-12-29 03:30:00+00:00,DEN,MIN,101.0,113.0,4.0,False,Ball Arena,Denver,CO
-401910211,2027,R,2026-12-30 00:00:00+00:00,ATL,CHI,,,,False,State Farm Arena,Atlanta,GA
-401910212,2027,R,2026-12-30 00:00:00+00:00,CHA,ORL,,,,False,Spectrum Center,Charlotte,NC
-401910213,2027,R,2026-12-30 00:00:00+00:00,IND,LAC,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401910214,2027,R,2026-12-30 01:00:00+00:00,DAL,MIA,,,,False,American Airlines Center,Dallas,TX
-401910215,2027,R,2026-12-30 01:00:00+00:00,MEM,SAS,,,,False,FedExForum,Memphis,TN
-401910216,2027,R,2026-12-30 01:00:00+00:00,OKC,MIL,,,,False,Paycom Center,Oklahoma City,OK
-401910217,2027,R,2026-12-30 03:00:00+00:00,POR,BKN,,,,False,Moda Center,Portland,OR
-401910218,2027,R,2026-12-30 03:00:00+00:00,SAC,PHI,,,,False,Golden 1 Center,Sacramento,CA
-401910219,2027,R,2026-12-30 03:30:00+00:00,LAL,HOU,,,,False,crypto.com Arena,Los Angeles,CA
+401910211,2027,R,2026-12-30 00:00:00+00:00,ATL,CHI,112.0,111.0,4.0,False,State Farm Arena,Atlanta,GA
+401910212,2027,R,2026-12-30 00:00:00+00:00,CHA,ORL,102.0,79.0,4.0,False,Spectrum Center,Charlotte,NC
+401910213,2027,R,2026-12-30 00:00:00+00:00,IND,LAC,120.0,118.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401910214,2027,R,2026-12-30 01:00:00+00:00,DAL,MIA,115.0,99.0,4.0,False,American Airlines Center,Dallas,TX
+401910215,2027,R,2026-12-30 01:00:00+00:00,MEM,SAS,104.0,123.0,4.0,False,FedExForum,Memphis,TN
+401910216,2027,R,2026-12-30 01:00:00+00:00,OKC,MIL,116.0,104.0,4.0,False,Paycom Center,Oklahoma City,OK
+401910217,2027,R,2026-12-30 03:00:00+00:00,POR,BKN,132.0,118.0,4.0,False,Moda Center,Portland,OR
+401910218,2027,R,2026-12-30 03:00:00+00:00,SAC,PHI,85.0,128.0,4.0,False,Golden 1 Center,Sacramento,CA
+401910219,2027,R,2026-12-30 03:30:00+00:00,LAL,HOU,131.0,113.0,4.0,False,crypto.com Arena,Los Angeles,CA
 401910220,2027,R,2026-12-31 00:00:00+00:00,DET,NOP,,,,False,Little Caesars Arena,Detroit,MI
 401910221,2027,R,2026-12-31 00:30:00+00:00,TOR,WAS,,,,False,Scotiabank Arena,Toronto,ON
 401910222,2027,R,2026-12-31 01:00:00+00:00,CHI,BOS,,,,False,United Center,Chicago,IL
