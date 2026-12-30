@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Tue Dec 29, 2026 03:57 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Wed Dec 30, 2026 03:25 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -73,14 +73,14 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Merab Dvalishvili | 2128 | 226 | 14-4 | 2026-10-24 |
 |  | 3 | Song Yadong | 2064 | 227 | 13-4-1 | 2026-08-29 |
 |  | 4 | Cory Sandhagen | 2059 | 233 | 11-6 | 2026-07-11 |
-|  | 5 | Sean O'Malley | 2059 | 245 | 12-3 | 2026-06-14 |
+|  | 5 | Sean O'Malley | 2059 | 246 | 12-3 | 2026-06-14 |
 | Featherweight | 1 | Alexander Volkanovski | 2214 | 227 | 16-3 | 2026-10-24 |
 |  | 2 | Diego Lopes | 2188 | 252 | 8-3 | 2026-12-12 |
 |  | 3 | Aljamain Sterling | 2073 | 222 | 18-6 | 2026-11-21 |
 |  | 4 | Jean Silva | 2075 | 303 | 7-1 | 2026-09-12 |
 |  | 5 | Jose Aldo | 2015 | 248 | 14-9 | 2025-05-10 |
 | Lightweight | 1 | Ilia Topuria | 2274 | 298 | 9-1 | 2026-06-14 |
-|  | 2 | Justin Gaethje | 2193 | 241 | 11-5 | 2026-06-14 |
+|  | 2 | Justin Gaethje | 2193 | 242 | 11-5 | 2026-06-14 |
 |  | 3 | Charles Oliveira | 2118 | 206 | 25-12 | 2026-12-12 |
 |  | 4 | Arman Tsarukyan | 2148 | 269 | 11-2 | 2026-09-19 |
 |  | 5 | Dustin Poirier | 2096 | 232 | 22-9 | 2025-07-19 |
@@ -103,7 +103,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 2 | Alex Pereira | 2299 | 243 | 11-3 | 2026-12-12 |
 |  | 3 | Alexander Volkov | 2246 | 232 | 15-5 | 2026-10-24 |
 |  | 4 | Tom Aspinall | 2279 | 303 | 8-1 | 2025-10-25 |
-|  | 5 | Curtis Blaydes | 2161 | 240 | 15-6 | 2026-09-12 |
+|  | 5 | Curtis Blaydes | 2161 | 241 | 15-6 | 2026-09-12 |
 | Women's Strawweight | 1 | Tatiana Suarez | 2021 | 296 | 10-1 | 2026-11-07 |
 |  | 2 | Virna Jandiroba | 1834 | 244 | 9-5 | 2026-11-07 |
 |  | 3 | Mackenzie Dern | 1797 | 232 | 12-5 | 2026-08-15 |
