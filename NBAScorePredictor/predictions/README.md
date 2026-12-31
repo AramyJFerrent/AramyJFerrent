@@ -1,6 +1,6 @@
 # NBA score predictions
 
-Updated Wed Dec 30, 2026 10:42 PM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
+Updated Thu Dec 31, 2026 02:39 AM ET. Refreshed automatically several times a day during the season, around the injury report's deadlines; each game's prediction is locked at tip-off and graded once the final score is in.
 
 Each team's expected points are its expected possessions times its expected points per possession, from team efficiency ratings and the ratings of the players expected to play, blended with the betting line. Each game is then simulated 10,000 times, overtime included. The predicted score is the expected points rounded; the 80% range holds 80% of simulated outcomes for each team. Basketball is the most predictable major sport, but a team's score still varies by about ±14 points around the forecast, so read the win chance and the ranges too.
 
@@ -14,26 +14,26 @@ The edge columns check every side of the spread, the moneyline and the total for
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1:00 PM | SAS @ CHA | SAS 108, CHA 100 | SAS 73% | SAS -270 / CHA +270<br>posted SAS -363 / CHA +289 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 208.8 / 208.5 (over 50%) | 95–122 / 87–115 | 5% | SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.7)<br>CHA: Coby White (out); Kon Knueppel (out) (-0.4) | no edge | no edge | no edge |
-| 3:00 PM | MIL @ ATL | MIL 109, ATL 119 | ATL 77% | MIL +340 / ATL -340<br>posted MIL +320 / ATL -407 | ATL -10.3 / ATL -10.5 (fav covers 48%) | 228.4 / 228.5 (over 49%) | 94–124 / 105–134 | 4% | MIL: Ryan Rollins (out); Jaime Jaquez Jr. (out); Kyle Kuzma (out); Myles Turner (out) (-1.5)<br>ATL: Jalen Johnson (out); Aaron Wiggins (out) (+0.7) | no edge | no edge | no edge |
+| 1:00 PM | SAS @ CHA | SAS 107, CHA 99 | SAS 73% | SAS -275 / CHA +275<br>posted SAS -359 / CHA +287 | SAS -8.1 / SAS -8.5 (fav covers 48%) | 205.7 / 205.5 (over 50%) | 93–120 / 85–113 | 5% | SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.7)<br>CHA: Coby White (out); Kon Knueppel (out) (-0.4) | no edge | no edge | no edge |
+| 3:00 PM | MIL @ ATL | MIL 110, ATL 120 | ATL 77% | MIL +340 / ATL -340<br>posted MIL +331 / ATL -423 | ATL -10.3 / ATL -10.5 (fav covers 48%) | 229.3 / 229.5 (over 49%) | 95–124 / 106–134 | 4% | MIL: Ryan Rollins (out); Jaime Jaquez Jr. (out); Kyle Kuzma (out); Myles Turner (out) (-1.5)<br>ATL: Jalen Johnson (out); Aaron Wiggins (out) (+0.7) | no edge | no edge | no edge |
 | 3:00 PM | LAC @ CLE | LAC 109, CLE 120 | CLE 80% | LAC +390 / CLE -390<br>posted LAC +407 / CLE -539 | CLE -11.2 / CLE -11.5 (fav covers 47%) | 229.5 / 229.5 (over 50%) | 94–124 / 106–134 | 4% | LAC: Keaton Wagler (day-to-day); Baba Miller (day-to-day); Jordan Miller (out); Darius Garland (out); Bradley Beal (out) (+0.4) | no edge | no edge | no edge |
-| 3:00 PM | ORL @ IND | ORL 108, IND 110 | IND 58% | ORL +135 / IND -135<br>posted ORL +124 / IND -148 | IND -2.5 / IND -2.5 (fav covers 51%) | 217.8 / 217.5 (over 50%) | 93–122 / 96–125 | 6% | ORL: Paolo Banchero (out); Franz Wagner (out); Goga Bitadze (out) (-1.0)<br>IND: Tyrese Haliburton (out); Ben Sheppard (out); Quenton Jackson (out) (+0.1) | no edge | no edge | no edge |
-| 4:00 PM | DEN @ MIN | DEN 116, MIN 114 | DEN 54% | DEN -120 / MIN +120<br>posted DEN -130 / MIN +110 | DEN -1.5 / DEN -2.5 (fav covers 49%) | 229.7 / 229.5 (over 49%) | 101–130 / 100–129 | 6% | DEN: Rui Hachimura (out); Trevon Brazile (out); Derrick Jones Jr. (out) (+1.0)<br>MIN: Anthony Edwards (out); Jonathan Kuminga (out); Joan Beringer (out); Terrence Shannon Jr. (out); Jaylen Clark (out); Bones Hyland (out) (+0.3) | no edge | no edge | no edge |
-| 6:00 PM | BKN @ SAC | BKN 115, SAC 111 | BKN 63% | BKN -175 / SAC +175<br>posted BKN -176 / SAC +148 | BKN -4.4 / BKN -4.5 (fav covers 52%) | 225.5 / 225.5 (over 50%) | 100–129 / 96–125 | 5% | BKN: Nolan Traore (out) (+0.9)<br>SAC: De'Andre Hunter (day-to-day); Keegan Murray (out); Leaky Black (out) (-0.9) | no edge | no edge | no edge |
-| 8:00 PM | LAL @ NOP | LAL 119, NOP 107 | LAL 81% | LAL -440 / NOP +440<br>posted LAL -680 / NOP +493 | LAL -12.2 / LAL -12.5 (fav covers 47%) | 226.2 / 226.5 (over 49%) | 105–133 / 92–122 | 4% | NOP: Michael Porter Jr. (out); Saddiq Bey (out) (-1.5) | no edge | no edge | no edge |
-| 8:00 PM | MIA @ OKC | MIA 114, OKC 116 | OKC 57% | MIA +130 / OKC -130<br>posted MIA +107 / OKC -126 | OKC -2.3 / OKC -2.5 (fav covers 51%) | 229.6 / 229.5 (over 49%) | 99–128 / 102–130 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Ajay Mitchell (out); Cason Wallace (out) (-0.9) | no edge | no edge | no edge |
-| 9:00 PM | NYK @ PHX | NYK 110, PHX 108 | NYK 56% | NYK -125 / PHX +125 | NYK -2.1 | 217.6 | 96–124 / 93–122 | 5% | NYK: Miles McBride (out) (+0.2)<br>PHX: Dillon Brooks (out); Mark Williams (out) (+0.2) | no line yet | no line yet | no line yet |
+| 3:00 PM | ORL @ IND | ORL 108, IND 110 | IND 58% | ORL +135 / IND -135<br>posted ORL +119 / IND -142 | IND -2.5 / IND -2.5 (fav covers 51%) | 217.8 / 217.5 (over 50%) | 93–122 / 96–125 | 6% | ORL: Paolo Banchero (out); Franz Wagner (out); Goga Bitadze (out) (-1.0)<br>IND: Tyrese Haliburton (out); Ben Sheppard (out); Quenton Jackson (out) (+0.1) | no edge | no edge | no edge |
+| 4:00 PM | DEN @ MIN | DEN 117, MIN 115 | DEN 54% | DEN -120 / MIN +120<br>posted DEN -135 / MIN +114 | DEN -1.5 / DEN -2.5 (fav covers 49%) | 231.7 / 231.5 (over 49%) | 102–131 / 100–130 | 6% | DEN: Rui Hachimura (out); Trevon Brazile (out); Derrick Jones Jr. (out) (+1.0)<br>MIN: Anthony Edwards (out); Jonathan Kuminga (out); Joan Beringer (out); Terrence Shannon Jr. (out); Jaylen Clark (out); Bones Hyland (out) (+0.3) | no edge | no edge | no edge |
+| 6:00 PM | BKN @ SAC | BKN 115, SAC 111 | BKN 63% | BKN -170 / SAC +170<br>posted BKN -197 / SAC +164 | BKN -4.4 / BKN -4.5 (fav covers 52%) | 225.5 / 225.5 (over 50%) | 100–129 / 96–125 | 5% | BKN: Nolan Traore (out) (+0.9)<br>SAC: De'Andre Hunter (day-to-day); Keegan Murray (out); Leaky Black (out) (-0.9) | no edge | no edge | no edge |
+| 8:00 PM | LAL @ NOP | LAL 119, NOP 107 | LAL 81% | LAL -425 / NOP +425<br>posted LAL -660 / NOP +479 | LAL -12 / LAL -12.5 (fav covers 46%) | 226.2 / 226.5 (over 48%) | 105–133 / 93–122 | 4% | NOP: Michael Porter Jr. (day-to-day); Saddiq Bey (day-to-day) (-0.4) | no edge | no edge | no edge |
+| 8:00 PM | MIA @ OKC | MIA 114, OKC 116 | OKC 57% | MIA +130 / OKC -130<br>posted MIA +113 / OKC -134 | OKC -2.3 / OKC -2.5 (fav covers 51%) | 229.6 / 229.5 (over 49%) | 99–128 / 102–130 | 5% | OKC: Chet Holmgren (out); Jalen Williams (out); Ajay Mitchell (out); Cason Wallace (out) (-0.9) | no edge | no edge | no edge |
+| 9:00 PM | NYK @ PHX | NYK 108, PHX 106 | NYK 57% | NYK -130 / PHX +130<br>posted NYK -126 / PHX +106 | NYK -2.5 / NYK -2.5 (fav covers 51%) | 213.7 / 213.5 (over 49%) | 94–122 / 91–120 | 5% | NYK: Miles McBride (out) (+0.2)<br>PHX: Dillon Brooks (out); Mark Williams (out) (+0.2) | no edge | no edge | no edge |
 
 ## Friday, January 1
 
 | Time (ET) | Game | Predicted score | Win chance | Fair moneyline | Spread: model / line | Total: model / line | 80% range | Overtime | Missing (effect on margin) | Spread edge | Moneyline edge | Total edge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 5:00 PM | SAS @ WAS | SAS 115, WAS 105 | SAS 78% | SAS -355 / WAS +355 | SAS -10.1 | 220.0 | 101–129 / 91–119 | 4% | SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.7)<br>WAS: Kyshawn George (out); Jamir Watkins (out); Moses Moody (out); Will Riley (out); Draymond Green (out); Kristaps Porzingis (out); Justin Champagnie (out); Tristan Vukcevic (out) (-1.4) | no line yet | no line yet | no line yet |
+| 5:00 PM | SAS @ WAS | SAS 116, WAS 105 | SAS 80% | SAS -405 / WAS +405 | SAS -11 | 220.1 | 102–130 / 90–119 | 3% | SAS: De'Aaron Fox (out); Keldon Johnson (out) (+0.7)<br>WAS: Kyshawn George (out); Jamir Watkins (out); Moses Moody (out); Will Riley (day-to-day); Draymond Green (out); Kristaps Porzingis (out); Justin Champagnie (out); Tristan Vukcevic (out) (-2.2) | no line yet | no line yet | no line yet |
 | 7:30 PM | ORL @ DET | ORL 102, DET 110 | DET 72% | ORL +260 / DET -260 | DET -7.6 | 212.5 | 88–116 / 96–124 | 4% | ORL: Paolo Banchero (out); Franz Wagner (out); Goga Bitadze (out) (-1.0)<br>DET: Cade Cunningham (out); John Collins (out) (-0.1) | no line yet | no line yet | no line yet |
-| 7:30 PM | LAC @ TOR | LAC 109, TOR 114 | TOR 64% | LAC +180 / TOR -180 | TOR -4.8 | 223.3 | 95–124 / 100–128 | 5% | LAC: Keaton Wagler (day-to-day); Baba Miller (day-to-day); Jordan Miller (out); Darius Garland (out); Bradley Beal (out) (+0.4)<br>TOR: Scottie Barnes (out); Immanuel Quickley (out); Kawhi Leonard (out) (-5.3) | no line yet | no line yet | no line yet |
-| 8:00 PM | PHI @ MIL | PHI 118, MIL 112 | PHI 67% | PHI -205 / MIL +205 | PHI -6.2 | 229.4 | 103–132 / 97–127 | 5% | PHI: Joel Embiid (out); LeBron James (out) (-2.6)<br>MIL: Ryan Rollins (out); Jaime Jaquez Jr. (out); Kyle Kuzma (out); Myles Turner (out) (-1.5) | no line yet | no line yet | no line yet |
-| 8:30 PM | DAL @ HOU | DAL 108, HOU 115 | HOU 69% | DAL +220 / HOU -220 | HOU -6.5 | 223.0 | 94–123 / 101–129 | 5% | DAL: Cooper Flagg (day-to-day); P.J. Washington (out); Kyrie Irving (out); Dereck Lively II (out) (-3.2)<br>HOU: Kevin Durant (out); Fred VanVleet (out); Tari Eason (out) (-3.0) | no line yet | no line yet | no line yet |
-| 9:30 PM | BOS @ UTA | BOS 120, UTA 109 | BOS 78% | BOS -350 / UTA +350 | BOS -10.4 | 229.4 | 105–134 / 95–124 | 4% | UTA: Darryn Peterson (out); Jaxson Hayes (out); Jusuf Nurkic (out); Josh Green (out) (-0.5) | no line yet | no line yet | no line yet |
+| 7:30 PM | LAC @ TOR | LAC 109, TOR 115 | TOR 67% | LAC +205 / TOR -205 | TOR -5.9 | 223.3 | 94–123 / 100–129 | 5% | LAC: Keaton Wagler (day-to-day); Baba Miller (day-to-day); Jordan Miller (out); Darius Garland (out); Bradley Beal (out) (+0.4)<br>TOR: Scottie Barnes (out); Immanuel Quickley (day-to-day); Kawhi Leonard (out) (-4.2) | no line yet | no line yet | no line yet |
+| 8:00 PM | PHI @ MIL | PHI 119, MIL 111 | PHI 72% | PHI -255 / MIL +255 | PHI -8.1 | 229.5 | 104–133 / 96–126 | 5% | PHI: VJ Edgecombe (day-to-day); Joel Embiid (day-to-day); LeBron James (day-to-day) (-0.7)<br>MIL: Ryan Rollins (out); Jaime Jaquez Jr. (out); Kyle Kuzma (out); Myles Turner (out) (-1.5) | no line yet | no line yet | no line yet |
+| 8:30 PM | DAL @ HOU | DAL 108, HOU 117 | HOU 75% | DAL +295 / HOU -295 | HOU -8.9 | 224.8 | 93–123 / 103–131 | 4% | DAL: Cooper Flagg (day-to-day); P.J. Washington (out); Kyrie Irving (out); Dereck Lively II (out) (-3.2)<br>HOU: Kevin Durant (day-to-day); Fred VanVleet (day-to-day); Tari Eason (day-to-day) (-0.6) | no line yet | no line yet | no line yet |
+| 9:30 PM | BOS @ UTA | BOS 119, UTA 109 | BOS 77% | BOS -340 / UTA +340 | BOS -10.1 | 228.5 | 105–134 / 95–124 | 4% | UTA: Darryn Peterson (out); Jaxson Hayes (day-to-day); Jusuf Nurkic (out); Josh Green (out) (-0.4) | no line yet | no line yet | no line yet |
 
 ## How the 2026-27 predictions have done
 
@@ -82,36 +82,36 @@ Points per 100 possessions better than an average team on a neutral floor, combi
 
 | # | Team | Net per 100 | Net per game | Offense | Defense | Pace | Injury effect now | Elo |
 |---|---|---|---|---|---|---|---|---|
-| 1 | BOS | +9.2 | +9.2 | +3.1 | +6.1 | 99.9 | +0.2 | 1710 |
+| 1 | BOS | +9.2 | +9.2 | +3.1 | +6.1 | 99.9 | +0.1 | 1710 |
 | 2 | SAS | +6.5 | +6.4 | +1.4 | +5.1 | 98.0 | +0.7 | 1733 |
-| 3 | HOU | +5.9 | +5.9 | +4.0 | +2.0 | 100.3 | -3.1 | 1623 |
+| 3 | HOU | +5.9 | +5.9 | +4.0 | +2.0 | 100.2 | -0.6 | 1623 |
 | 4 | LAL | +3.8 | +3.8 | +3.1 | +0.7 | 99.7 | +0.1 | 1606 |
 | 5 | NYK | +3.5 | +3.3 | +0.5 | +2.9 | 96.3 | +0.2 | 1573 |
-| 6 | DET | +3.4 | +3.3 | +1.8 | +1.6 | 96.5 | -0.1 | 1596 |
+| 6 | DET | +3.4 | +3.3 | +1.8 | +1.6 | 96.6 | -0.1 | 1596 |
 | 7 | MIN | +2.7 | +2.8 | +0.3 | +2.4 | 103.4 | +0.3 | 1599 |
-| 8 | OKC | +2.4 | +2.3 | +0.4 | +2.0 | 96.3 | -0.8 | 1613 |
+| 8 | OKC | +2.4 | +2.3 | +0.4 | +2.0 | 96.4 | -0.8 | 1613 |
 | 9 | CLE | +2.1 | +2.1 | +3.1 | -1.0 | 100.8 | +0.2 | 1512 |
 | 10 | DAL | +1.5 | +1.4 | +1.5 | +0.0 | 97.1 | -3.2 | 1545 |
 | 11 | POR | +1.5 | +1.5 | -0.1 | +1.6 | 103.7 | +0.5 | 1514 |
-| 12 | GSW | +1.3 | +1.3 | +1.7 | -0.5 | 100.7 | -6.1 | 1457 |
+| 12 | GSW | +1.3 | +1.3 | +1.7 | -0.4 | 100.7 | -3.0 | 1457 |
 | 13 | MIA | +1.2 | +1.2 | +1.7 | -0.5 | 103.2 | +0.0 | 1507 |
-| 14 | DEN | +1.1 | +1.1 | +1.1 | +0.0 | 103.4 | +1.0 | 1576 |
-| 15 | PHI | +0.5 | +0.5 | +0.4 | +0.2 | 99.4 | -2.6 | 1543 |
-| 16 | TOR | +0.4 | +0.4 | +0.1 | +0.3 | 99.2 | -5.2 | 1469 |
+| 14 | DEN | +1.1 | +1.1 | +1.1 | +0.0 | 103.3 | +1.0 | 1576 |
+| 15 | PHI | +0.5 | +0.5 | +0.4 | +0.2 | 99.4 | -0.7 | 1543 |
+| 16 | TOR | +0.4 | +0.4 | +0.1 | +0.3 | 99.2 | -4.2 | 1469 |
 | 17 | ORL | +0.3 | +0.3 | -1.7 | +1.9 | 96.3 | -1.0 | 1518 |
-| 18 | MEM | +0.3 | +0.3 | +0.4 | -0.2 | 98.2 | -0.3 | 1525 |
+| 18 | MEM | +0.3 | +0.2 | +0.4 | -0.2 | 98.2 | -0.3 | 1525 |
 | 19 | IND | +0.3 | +0.3 | +1.0 | -0.8 | 100.2 | +0.1 | 1498 |
-| 20 | PHX | -0.7 | -0.6 | +0.5 | -1.2 | 96.7 | +0.2 | 1501 |
-| 21 | CHA | -1.4 | -1.2 | -0.9 | -0.5 | 91.0 | -0.4 | 1528 |
+| 20 | PHX | -0.7 | -0.6 | +0.5 | -1.1 | 96.7 | +0.2 | 1501 |
+| 21 | CHA | -1.4 | -1.2 | -0.9 | -0.5 | 91.1 | -0.4 | 1528 |
 | 22 | ATL | -2.0 | -2.1 | -1.9 | -0.2 | 102.8 | +0.7 | 1565 |
-| 23 | UTA | -2.5 | -2.6 | -0.8 | -1.7 | 103.3 | -0.5 | 1378 |
+| 23 | UTA | -2.5 | -2.6 | -0.8 | -1.7 | 103.3 | -0.4 | 1378 |
 | 24 | CHI | -2.7 | -2.8 | -1.4 | -1.3 | 104.9 | -1.1 | 1466 |
-| 25 | BKN | -5.1 | -5.0 | -2.1 | -3.0 | 97.1 | +0.9 | 1388 |
-| 26 | NOP | -5.3 | -5.3 | -2.3 | -2.9 | 101.7 | -1.6 | 1323 |
-| 27 | WAS | -5.6 | -5.8 | -3.7 | -2.0 | 102.0 | -1.5 | 1350 |
+| 25 | BKN | -5.1 | -5.0 | -2.1 | -3.0 | 97.2 | +0.9 | 1388 |
+| 26 | NOP | -5.2 | -5.3 | -2.3 | -2.9 | 101.7 | -0.4 | 1323 |
+| 27 | WAS | -5.6 | -5.8 | -3.7 | -2.0 | 102.0 | -2.3 | 1350 |
 | 28 | LAC | -6.3 | -6.4 | -3.5 | -2.8 | 101.7 | +0.4 | 1361 |
-| 29 | MIL | -6.9 | -7.0 | -2.9 | -4.1 | 101.1 | -1.5 | 1303 |
-| 30 | SAC | -9.2 | -9.5 | -4.9 | -4.3 | 103.3 | -0.9 | 1270 |
+| 29 | MIL | -6.9 | -7.0 | -2.9 | -4.0 | 101.1 | -1.5 | 1303 |
+| 30 | SAC | -9.2 | -9.5 | -4.9 | -4.3 | 103.2 | -0.9 | 1270 |
 
 ## Top players
 
@@ -128,7 +128,7 @@ Regularized adjusted plus-minus from every lineup this season and past ones: poi
 | 7 | Dyson Daniels | ATL | +3.8 | +0.4 | +3.4 | 33 |
 | 8 | Derrick White | BOS | +3.8 | +1.0 | +2.8 | 31 |
 | 9 | Giannis Antetokounmpo | MIA | +3.7 | +3.6 | +0.1 | 32 |
-| 10 | Stephen Curry | GSW | +3.6 | +5.0 | -1.5 | 31 |
+| 10 | Stephen Curry | GSW | +3.5 | +5.0 | -1.5 | 31 |
 | 11 | Kyrie Irving | DAL | +3.1 | +3.1 | +0.0 | 28 |
 | 12 | Paul George | BOS | +2.9 | +1.2 | +1.7 | 32 |
 | 13 | Pascal Siakam | IND | +2.8 | +2.2 | +0.5 | 32 |
