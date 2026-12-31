@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Wed Dec 30, 2026 03:25 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Thu Dec 31, 2026 03:40 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -102,7 +102,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 | Heavyweight | 1 | Ciryl Gane | 2349 | 261 | 12-2 | 2026-11-14 |
 |  | 2 | Alex Pereira | 2299 | 243 | 11-3 | 2026-12-12 |
 |  | 3 | Alexander Volkov | 2246 | 232 | 15-5 | 2026-10-24 |
-|  | 4 | Tom Aspinall | 2279 | 303 | 8-1 | 2025-10-25 |
+|  | 4 | Tom Aspinall | 2279 | 304 | 8-1 | 2025-10-25 |
 |  | 5 | Curtis Blaydes | 2161 | 241 | 15-6 | 2026-09-12 |
 | Women's Strawweight | 1 | Tatiana Suarez | 2021 | 296 | 10-1 | 2026-11-07 |
 |  | 2 | Virna Jandiroba | 1834 | 244 | 9-5 | 2026-11-07 |
@@ -115,7 +115,7 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 |  | 4 | Natalia Silva | 2007 | 312 | 9-0 | 2026-10-03 |
 |  | 5 | Manon Fiorot | 1961 | 289 | 8-2 | 2026-09-12 |
 | Women's Bantamweight | 1 | Kayla Harrison | 2165 | 402 | 4-0 | 2026-11-14 |
-|  | 2 | Amanda Nunes | 1981 | 280 | 16-3 | 2026-11-14 |
+|  | 2 | Amanda Nunes | 1981 | 281 | 16-3 | 2026-11-14 |
 |  | 3 | Luana Santos | 1846 | 324 | 7-1 | 2026-10-31 |
 |  | 4 | Ketlen Vieira | 1773 | 252 | 10-5 | 2026-05-16 |
 |  | 5 | Julianna Pena | 1821 | 308 | 8-4 | 2025-06-07 |
