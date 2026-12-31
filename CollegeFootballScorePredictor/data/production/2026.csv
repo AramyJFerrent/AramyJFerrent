@@ -396,7 +396,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5121571,Arkansas State,0,24,66,0
 5121601,Arkansas State,0,485,0,0
 5122081,Arkansas State,0,106,0,0
-5123665,Arkansas State,2557,0,434,0
+5123665,Arkansas State,2572,0,434,0
 5148417,Arkansas State,0,14,0,6
 5152671,Arkansas State,0,0,0,6
 5154884,Arkansas State,0,0,0,5
@@ -404,7 +404,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5156937,Arkansas State,0,0,0,4
 5209965,Arkansas State,0,0,0,3
 5217106,Arkansas State,0,0,0,1
-5221048,Arkansas State,0,201,0,0
+5221048,Arkansas State,0,216,0,0
 5221050,Arkansas State,0,0,0,1
 5221571,Arkansas State,0,0,0,3
 5258442,Arkansas State,0,0,0,1
@@ -467,41 +467,42 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5293691,Army,0,0,0,1
 5293698,Army,0,29,17,0
 5293700,Army,0,0,0,2
-4685414,Auburn,0,112,0,0
+4685414,Auburn,0,139,0,0
 4692683,Auburn,0,0,0,2
 4702556,Auburn,0,109,0,0
 4868900,Auburn,0,0,0,5
-4870642,Auburn,0,142,597,0
+4870642,Auburn,0,142,693,0
 4871006,Auburn,0,0,0,3
-4880272,Auburn,2197,5,958,0
+4880272,Auburn,2374,5,1167,0
 4880967,Auburn,0,0,0,6
 4954455,Auburn,0,19,73,0
 5079309,Auburn,0,0,0,4
 5079382,Auburn,0,58,0,0
 5079437,Auburn,0,0,0,1
 5079688,Auburn,0,0,0,1
-5081367,Auburn,0,623,0,0
-5121879,Auburn,0,809,0,0
+5081367,Auburn,0,689,0,0
+5088774,Auburn,20,0,0,0
+5121879,Auburn,0,870,0,0
 5141363,Auburn,0,0,0,1
 5141397,Auburn,0,0,0,2
 5141433,Auburn,0,0,0,4
-5141696,Auburn,0,0,0,2
+5141696,Auburn,0,0,0,3
 5141764,Auburn,0,0,0,1
 5141769,Auburn,0,0,0,4
 5143922,Auburn,0,0,0,13
 5145207,Auburn,0,5,32,0
 5148663,Auburn,0,0,0,3
-5148883,Auburn,0,0,0,1
+5148883,Auburn,0,0,0,2
 5150284,Auburn,0,0,0,2
 5150287,Auburn,0,0,0,1
 5151209,Auburn,0,0,0,1
 5155759,Auburn,0,0,0,2
 5157291,Auburn,0,0,0,4
 5209319,Auburn,0,0,0,7
-5209337,Auburn,0,137,11,0
-5209679,Auburn,0,215,0,0
+5209337,Auburn,0,158,11,0
+5209679,Auburn,0,237,0,0
 5210501,Auburn,232,0,1,0
-5217041,Auburn,0,79,242,0
+5217041,Auburn,0,79,241,0
 5294521,Auburn,0,0,0,1
 5296027,Auburn,29,129,0,0
 4826528,Austin Peay,0,0,0,3
@@ -1437,7 +1438,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4809893,Colorado State,0,0,0,3
 4837204,Colorado State,0,0,0,2
 4870905,Colorado State,0,0,0,3
-4894661,Colorado State,0,107,519,0
+4894661,Colorado State,0,107,567,0
 4899418,Colorado State,0,125,0,0
 5077224,Colorado State,0,0,0,2
 5077803,Colorado State,0,459,0,0
@@ -1584,7 +1585,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5298601,Davidson,0,32,0,0
 5298602,Davidson,0,33,-1,0
 5298603,Davidson,0,0,0,1
-5298606,Davidson,0,0,0,5
+5298606,Davidson,0,0,0,4
 5438935,Davidson,0,154,0,0
 5438943,Davidson,0,0,0,4
 5438964,Davidson,0,0,0,2
@@ -1623,7 +1624,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5086956,Delaware,0,208,0,0
 5086960,Delaware,0,0,0,2
 5087158,Delaware,0,0,0,7
-5153846,Delaware,3118,0,264,0
+5153846,Delaware,3085,0,264,0
 5153851,Delaware,0,0,0,3
 5153857,Delaware,0,0,0,5
 5153858,Delaware,0,0,0,2
@@ -1636,7 +1637,6 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5224768,Delaware,0,0,0,3
 5224774,Delaware,0,0,0,1
 5224777,Delaware,0,0,0,1
-5224783,Delaware,0,33,0,0
 5289314,Delaware,369,15,69,0
 5295765,Delaware,0,80,0,0
 5296312,Delaware,143,0,18,0
@@ -1658,7 +1658,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4892986,Delaware State,0,0,0,3
 4923034,Delaware State,0,0,0,1
 5079307,Delaware State,0,23,80,0
-5085808,Delaware State,436,0,164,0
+5085808,Delaware State,420,0,164,0
 5085814,Delaware State,0,0,0,3
 5085816,Delaware State,0,0,0,7
 5085821,Delaware State,0,0,0,3
@@ -1677,7 +1677,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5303302,Delaware State,0,25,157,0
 5303309,Delaware State,0,0,0,1
 5303333,Delaware State,0,0,0,2
-5405301,Delaware State,0,41,89,1
+5405301,Delaware State,0,25,89,1
 5405302,Delaware State,0,0,0,1
 5405303,Delaware State,0,127,0,0
 5405311,Delaware State,0,0,88,0
@@ -1877,7 +1877,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5299343,East Texas A&M,0,0,0,5
 5306336,East Texas A&M,0,0,0,1
 5441947,East Texas A&M,1243,0,14,0
-5441948,East Texas A&M,0,59,450,0
+5441948,East Texas A&M,0,59,449,0
 5441949,East Texas A&M,0,0,0,1
 5441950,East Texas A&M,0,670,46,0
 5441952,East Texas A&M,0,26,0,0
@@ -2401,7 +2401,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5078453,Georgia,0,199,12,0
 5079334,Georgia,0,0,0,6
 5079335,Georgia,0,118,136,0
-5079561,Georgia,0,153,624,0
+5079561,Georgia,0,153,623,0
 5079679,Georgia,55,0,0,0
 5079698,Georgia,0,0,0,10
 5079767,Georgia,0,0,0,3
@@ -2884,7 +2884,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5196352,Illinois,40,0,104,0
 5196972,Illinois,0,0,0,4
 5198286,Illinois,158,0,11,0
-5203604,Illinois,0,0,141,0
+5203604,Illinois,0,0,135,0
 5203609,Illinois,0,0,80,0
 5211749,Illinois,0,0,0,2
 5211769,Illinois,0,374,0,0
@@ -2933,7 +2933,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4693901,Incarnate Word,0,938,3,0
 4698745,Incarnate Word,0,0,0,1
 4832953,Incarnate Word,0,0,0,4
-4879455,Incarnate Word,0,1,222,0
+4879455,Incarnate Word,0,1,215,0
 4918455,Incarnate Word,0,121,338,0
 5076959,Incarnate Word,0,0,0,1
 5083149,Incarnate Word,0,38,0,0
@@ -3040,7 +3040,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5075920,Iowa,0,54,0,0
 5079353,Iowa,0,0,4,4
 5079690,Iowa,0,0,0,4
-5081341,Iowa,0,0,0,4
+5081341,Iowa,0,0,0,5
 5089314,Iowa,2021,0,261,0
 5093886,Iowa,0,35,491,0
 5119233,Iowa,0,26,0,0
@@ -3074,7 +3074,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5110516,Iowa State,0,3,128,0
 5120867,Iowa State,0,0,0,2
 5125393,Iowa State,0,0,0,4
-5140620,Iowa State,58,0,51,0
+5140620,Iowa State,58,0,39,0
 5150693,Iowa State,0,188,0,0
 5150695,Iowa State,0,0,0,2
 5153035,Iowa State,0,0,0,5
@@ -3329,33 +3329,36 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5302915,Kent State,0,0,0,2
 5327601,Kent State,0,144,312,0
 5388310,Kent State,234,0,20,0
-4685269,Kentucky,0,34,370,0
-4699866,Kentucky,0,246,0,0
+4685269,Kentucky,0,34,461,0
+4699866,Kentucky,0,278,0,0
 4819224,Kentucky,0,0,0,1
-4826637,Kentucky,0,129,2,0
+4826637,Kentucky,0,155,2,0
 4870609,Kentucky,2,93,591,0
 4870660,Kentucky,0,0,0,8
 4870698,Kentucky,0,0,0,8
-4870763,Kentucky,0,0,0,5
+4870763,Kentucky,0,0,0,6
 4912293,Kentucky,0,0,0,1
 4918099,Kentucky,2510,0,218,0
-4966262,Kentucky,0,0,0,7
+4966262,Kentucky,0,0,0,8
 5065596,Kentucky,0,0,0,4
 5075564,Kentucky,0,0,0,1
 5079543,Kentucky,0,0,0,10
 5088438,Kentucky,0,0,0,4
 5101117,Kentucky,0,0,0,4
-5123048,Kentucky,0,52,474,0
+5123048,Kentucky,0,52,511,0
 5125302,Kentucky,0,0,0,1
 5136838,Kentucky,0,603,6,0
 5141449,Kentucky,0,68,0,0
 5146878,Kentucky,0,0,0,2
-5148945,Kentucky,0,0,0,6
-5167714,Kentucky,0,0,0,6
-5212635,Kentucky,0,91,189,0
-5215172,Kentucky,0,782,9,0
-5224388,Kentucky,0,26,0,0
-5276985,Kentucky,0,0,0,2
+5148945,Kentucky,0,0,0,7
+5164333,Kentucky,0,0,23,0
+5167714,Kentucky,0,0,0,9
+5212635,Kentucky,0,100,189,0
+5215172,Kentucky,0,793,9,0
+5224388,Kentucky,0,49,0,0
+5243671,Kentucky,0,33,0,0
+5244730,Kentucky,119,0,4,0
+5276985,Kentucky,0,0,0,3
 5290572,Kentucky,0,28,0,0
 5294137,Kentucky,0,345,0,0
 4870696,LSU,0,113,0,0
@@ -3658,7 +3661,8 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4683149,Louisville,0,0,0,6
 4685387,Louisville,0,0,0,8
 4685560,Louisville,0,364,0,0
-4836476,Louisville,23,0,0,0
+4819226,Louisville,0,39,0,0
+4836476,Louisville,66,0,48,0
 4838276,Louisville,0,0,0,1
 4869698,Louisville,0,0,0,4
 4870664,Louisville,0,0,0,6
@@ -3666,8 +3670,9 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4917353,Louisville,0,0,0,6
 4918459,Louisville,0,0,0,2
 4921271,Louisville,0,0,0,6
-4923046,Louisville,0,56,713,0
-5077877,Louisville,0,65,0,0
+4923046,Louisville,0,66,770,0
+5077877,Louisville,0,90,0,0
+5078049,Louisville,0,20,0,0
 5078278,Louisville,2910,0,595,0
 5079312,Louisville,0,0,0,1
 5079321,Louisville,0,0,0,12
@@ -3675,16 +3680,17 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5079349,Louisville,0,199,752,0
 5079697,Louisville,0,0,0,2
 5082149,Louisville,0,0,0,7
-5085609,Louisville,0,595,0,0
-5086096,Louisville,0,681,0,0
+5085609,Louisville,0,684,0,0
+5086096,Louisville,0,699,0,0
 5092262,Louisville,0,0,0,1
-5141420,Louisville,0,18,121,0
-5144023,Louisville,0,44,0,0
+5141420,Louisville,0,18,128,0
+5144023,Louisville,0,100,0,0
+5158996,Louisville,180,0,6,0
 5214562,Louisville,0,0,0,1
 5217872,Louisville,0,0,0,1
-5224791,Louisville,0,0,0,2
+5224791,Louisville,0,3,0,2
 5294063,Louisville,0,870,195,0
-5296136,Louisville,0,0,115,0
+5296136,Louisville,0,0,133,0
 518623,Maine,0,0,20,0
 4837273,Maine,0,0,0,5
 5081210,Maine,0,0,0,1
@@ -4003,19 +4009,19 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5303177,Merrimack,0,0,0,2
 5437576,Merrimack,0,0,0,3
 4682490,Miami,0,0,0,1
-4804878,Miami,0,887,0,0
+4804878,Miami,0,916,0,0
 4870650,Miami,0,0,0,2
-4870736,Miami,0,203,766,0
-4870842,Miami,0,371,-4,0
+4870736,Miami,0,246,811,0
+4870842,Miami,0,395,-4,0
 4871089,Miami,0,0,0,6
 4916996,Miami,0,0,0,1
 4919038,Miami,0,0,0,3
 5078098,Miami,0,0,0,1
-5079503,Miami,0,432,0,0
+5079503,Miami,0,464,0,0
 5079565,Miami,0,0,0,1
-5079591,Miami,0,31,155,0
-5079678,Miami,0,0,0,2
-5121169,Miami,4129,0,249,0
+5079591,Miami,0,60,190,0
+5079678,Miami,0,0,0,3
+5121169,Miami,4386,0,250,0
 5126999,Miami,0,0,0,11
 5127735,Miami,0,0,0,8
 5141368,Miami,0,0,0,1
@@ -4024,10 +4030,10 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5142262,Miami,0,0,0,2
 5150903,Miami,0,0,0,2
 5156998,Miami,0,12,67,0
-5159175,Miami,0,1158,60,0
-5160496,Miami,0,210,496,0
+5159175,Miami,21,1216,65,0
+5160496,Miami,0,210,493,0
 5164331,Miami,0,51,86,0
-5164365,Miami,0,568,0,0
+5164365,Miami,0,631,0,0
 5196025,Miami,0,0,0,3
 5200381,Miami,0,50,0,0
 5214513,Miami,0,0,0,1
@@ -4109,14 +4115,14 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4700135,Michigan State,176,0,44,0
 4832042,Michigan State,0,0,0,1
 4869121,Michigan State,0,0,0,2
-4869599,Michigan State,0,485,19,0
+4869599,Michigan State,0,500,19,0
 4869649,Michigan State,0,0,0,1
 4870681,Michigan State,0,0,0,3
 4870991,Michigan State,0,0,0,3
 4894451,Michigan State,0,69,0,0
-4905609,Michigan State,0,398,11,0
-4911541,Michigan State,27,47,25,0
-5081332,Michigan State,0,82,421,0
+4905609,Michigan State,0,406,11,0
+4911541,Michigan State,27,47,30,0
+5081332,Michigan State,0,82,432,0
 5083652,Michigan State,0,38,0,0
 5083730,Michigan State,0,0,0,2
 5086034,Michigan State,0,35,304,0
@@ -4133,7 +4139,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5192908,Michigan State,0,0,0,1
 5196925,Michigan State,0,0,0,1
 5207598,Michigan State,0,92,0,0
-5211482,Michigan State,0,237,0,0
+5211482,Michigan State,0,237,3,0
 5214448,Michigan State,0,271,0,0
 5214515,Michigan State,0,0,0,1
 5215135,Michigan State,0,33,0,0
@@ -4141,7 +4147,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5225872,Michigan State,0,0,0,2
 5258024,Michigan State,0,35,105,0
 5260691,Michigan State,0,257,4,0
-5266583,Michigan State,374,0,36,0
+5266583,Michigan State,397,0,41,0
 5277125,Michigan State,0,25,15,0
 5290768,Michigan State,0,0,0,1
 5295655,Michigan State,0,0,0,1
@@ -4520,7 +4526,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5193343,Murray State,316,0,16,0
 5224219,Murray State,0,72,0,0
 5227844,Murray State,0,0,0,1
-5227853,Murray State,0,171,375,0
+5227853,Murray State,0,171,377,0
 5227854,Murray State,314,0,168,0
 5301281,Murray State,0,230,124,0
 5301283,Murray State,0,0,0,1
@@ -4779,9 +4785,9 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5095156,New Mexico State,0,34,0,1
 5120866,New Mexico State,0,1,64,0
 5125534,New Mexico State,0,0,0,3
-5152503,New Mexico State,519,4,12,0
+5152503,New Mexico State,514,4,12,0
 5154587,New Mexico State,0,0,0,3
-5156057,New Mexico State,0,219,0,0
+5156057,New Mexico State,0,214,0,0
 5157271,New Mexico State,0,0,0,1
 5165490,New Mexico State,0,0,0,2
 5193263,New Mexico State,0,0,0,1
@@ -4802,7 +4808,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5301984,New Mexico State,0,195,0,0
 5384715,New Mexico State,0,0,0,5
 5384718,New Mexico State,65,0,16,0
-4870791,Nicholls,0,6,0,3
+4870791,Nicholls,0,6,0,4
 4911835,Nicholls,0,0,0,6
 5078911,Nicholls,0,52,0,0
 5084254,Nicholls,0,0,0,2
@@ -4820,7 +4826,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5226545,Nicholls,0,48,0,0
 5226547,Nicholls,0,0,0,1
 5274370,Nicholls,0,103,4,0
-5295527,Nicholls,0,0,0,2
+5295527,Nicholls,0,0,0,3
 5295667,Nicholls,0,0,0,3
 5299961,Nicholls,0,0,0,1
 5299977,Nicholls,0,0,0,2
@@ -4830,7 +4836,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5439278,Nicholls,0,0,0,3
 5439286,Nicholls,0,12,357,0
 5439291,Nicholls,0,0,0,3
-5439294,Nicholls,0,0,0,5
+5439294,Nicholls,0,0,0,6
 5439298,Nicholls,0,52,0,0
 5439300,Nicholls,0,3,0,2
 5439303,Nicholls,0,0,0,4
@@ -5554,6 +5560,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5079696,Oregon,0,0,0,2
 5079710,Oregon,0,0,0,1
 5079753,Oregon,0,0,0,3
+5126541,Oregon,0,0,0,1
 5141423,Oregon,0,21,457,0
 5141499,Oregon,0,303,615,0
 5141586,Oregon,0,845,-1,0
@@ -5594,7 +5601,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5160504,Oregon State,0,317,0,0
 5161892,Oregon State,0,36,0,0
 5165051,Oregon State,0,0,0,1
-5167313,Oregon State,0,19,350,0
+5167313,Oregon State,0,19,342,0
 5193051,Oregon State,0,0,0,1
 5209304,Oregon State,0,86,161,0
 5209415,Oregon State,0,43,0,0
@@ -5604,7 +5611,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5218519,Oregon State,0,0,0,8
 5218521,Oregon State,0,0,0,1
 5218523,Oregon State,0,0,0,5
-5225274,Oregon State,0,0,0,6
+5225274,Oregon State,0,0,0,7
 5258366,Oregon State,0,0,0,3
 5289510,Oregon State,0,1371,-9,0
 5293573,Oregon State,0,188,0,0
@@ -5612,36 +5619,37 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5300309,Oregon State,0,232,6,0
 5393668,Oregon State,0,0,0,1
 4431612,Penn State,0,0,0,2
-4801299,Penn State,2578,0,286,0
+4801299,Penn State,2712,0,308,0
 4826502,Penn State,0,0,0,2
 4833357,Penn State,0,0,0,4
 4837460,Penn State,0,10,11,10
-4869519,Penn State,0,77,0,0
-4870608,Penn State,0,399,0,0
+4869519,Penn State,0,87,0,0
+4870608,Penn State,0,560,0,0
 4899484,Penn State,0,314,0,0
 4912067,Penn State,0,778,0,0
 4918098,Penn State,0,0,0,12
-4950395,Penn State,0,0,0,2
+4950395,Penn State,0,0,0,3
 5076123,Penn State,0,0,0,4
-5077502,Penn State,0,56,616,0
-5079577,Penn State,0,32,174,0
+5077502,Penn State,0,56,640,0
+5079577,Penn State,0,32,229,0
 5081877,Penn State,0,0,0,1
-5100946,Penn State,0,0,0,5
+5100946,Penn State,0,0,0,8
 5110454,Penn State,0,32,207,0
-5121541,Penn State,0,10,374,0
+5121541,Penn State,0,10,375,0
 5141411,Penn State,0,0,0,8
 5141483,Penn State,0,0,0,1
 5141525,Penn State,0,306,24,0
-5146686,Penn State,0,0,0,1
-5148535,Penn State,0,257,0,0
-5164316,Penn State,38,0,9,0
-5195461,Penn State,0,0,0,4
-5213238,Penn State,0,0,0,3
+5142598,Penn State,0,0,0,2
+5146686,Penn State,0,0,0,2
+5148535,Penn State,0,295,0,0
+5164316,Penn State,113,0,30,0
+5195461,Penn State,0,0,0,7
+5213238,Penn State,0,0,0,4
 5215273,Penn State,0,0,0,3
 5220003,Penn State,0,0,0,1
 5273821,Penn State,0,59,0,0
 5289311,Penn State,0,0,0,5
-5296212,Penn State,0,299,6,0
+5296212,Penn State,0,299,11,0
 5155353,Pennsylvania,0,105,0,0
 5155357,Pennsylvania,0,0,0,5
 5155360,Pennsylvania,0,0,0,13
@@ -5677,7 +5685,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5442857,Pennsylvania,4,161,22,0
 5442858,Pennsylvania,0,479,0,0
 4683234,Pittsburgh,0,71,300,0
-4714300,Pittsburgh,712,0,50,0
+4714300,Pittsburgh,676,0,50,0
 4806851,Pittsburgh,0,0,0,2
 4870865,Pittsburgh,0,0,0,2
 4917983,Pittsburgh,0,0,0,4
@@ -5692,7 +5700,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5083135,Pittsburgh,0,344,2,0
 5089539,Pittsburgh,0,380,2,0
 5089549,Pittsburgh,0,268,-2,0
-5102556,Pittsburgh,0,672,0,0
+5102556,Pittsburgh,0,636,0,0
 5121617,Pittsburgh,0,0,0,2
 5138653,Pittsburgh,0,0,0,5
 5141677,Pittsburgh,0,169,263,0
@@ -6065,7 +6073,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5301240,SE Louisiana,0,49,235,0
 5301243,SE Louisiana,0,211,0,0
 5301244,SE Louisiana,0,20,369,0
-5303488,SE Louisiana,0,102,435,0
+5303488,SE Louisiana,0,102,430,0
 5405583,SE Louisiana,0,0,0,1
 5405584,SE Louisiana,0,0,0,1
 5405588,SE Louisiana,0,0,0,7
@@ -6272,7 +6280,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5442974,San Diego,0,9,41,0
 5442977,San Diego,0,0,0,1
 5442978,San Diego,0,0,0,1
-5442988,San Diego,0,0,0,3
+5442988,San Diego,0,0,0,2
 5442999,San Diego,0,121,0,0
 4685311,San Diego State,828,0,50,0
 4685379,San Diego State,0,0,0,6
@@ -7871,13 +7879,13 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 4879217,UT Rio Grande Valley,0,0,0,3
 4880792,UT Rio Grande Valley,0,0,0,7
 5085643,UT Rio Grande Valley,0,0,0,3
-5141955,UT Rio Grande Valley,0,367,0,0
+5141955,UT Rio Grande Valley,0,429,0,0
 5152230,UT Rio Grande Valley,0,0,0,5
 5193050,UT Rio Grande Valley,0,31,0,0
 5219509,UT Rio Grande Valley,0,258,0,0
 5300836,UT Rio Grande Valley,0,0,0,2
 5300845,UT Rio Grande Valley,0,0,0,1
-5300846,UT Rio Grande Valley,0,27,195,0
+5300846,UT Rio Grande Valley,0,27,211,0
 5300847,UT Rio Grande Valley,190,0,46,0
 5300851,UT Rio Grande Valley,0,131,0,0
 5300855,UT Rio Grande Valley,0,60,351,0
@@ -7887,15 +7895,15 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5300873,UT Rio Grande Valley,0,0,0,4
 5300877,UT Rio Grande Valley,0,140,0,0
 5300879,UT Rio Grande Valley,0,0,0,1
-5300880,UT Rio Grande Valley,1150,0,165,0
-5300882,UT Rio Grande Valley,0,545,2,0
+5300880,UT Rio Grande Valley,1221,0,171,0
+5300882,UT Rio Grande Valley,0,554,2,0
 5300885,UT Rio Grande Valley,0,0,0,1
 5300891,UT Rio Grande Valley,0,0,0,1
 5300892,UT Rio Grande Valley,0,0,0,12
 5300898,UT Rio Grande Valley,0,0,0,2
 5300900,UT Rio Grande Valley,0,0,0,7
 5300903,UT Rio Grande Valley,0,93,0,0
-5300907,UT Rio Grande Valley,0,7,270,0
+5300907,UT Rio Grande Valley,0,7,277,0
 5405187,UT Rio Grande Valley,0,0,0,2
 5405188,UT Rio Grande Valley,0,221,0,0
 5405191,UT Rio Grande Valley,0,0,0,1
@@ -7966,31 +7974,31 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5394625,UTSA,0,0,0,3
 4430691,Utah,0,0,0,4
 4597311,Utah,0,0,0,4
-4685704,Utah,0,227,0,0
-4808760,Utah,0,0,0,7
+4685704,Utah,0,255,0,0
+4808760,Utah,0,0,0,8
 4816097,Utah,0,0,0,5
-4869422,Utah,0,999,12,1
-4871040,Utah,29,511,0,0
+4869422,Utah,0,1006,12,1
+4871040,Utah,38,573,0,0
 4878108,Utah,0,0,0,1
-4900351,Utah,0,355,0,0
-4903471,Utah,0,0,0,7
+4900351,Utah,0,364,0,0
+4903471,Utah,0,0,0,8
 5078818,Utah,0,0,0,5
 5104280,Utah,0,0,0,2
-5105849,Utah,3096,29,825,0
+5105849,Utah,3267,38,865,0
 5114312,Utah,0,28,0,0
 5132652,Utah,0,286,0,0
 5141570,Utah,0,0,0,1
 5147164,Utah,0,0,0,7
-5148821,Utah,0,166,47,0
+5148821,Utah,0,176,47,0
 5152199,Utah,0,0,0,3
 5167189,Utah,0,0,0,6
 5167750,Utah,0,0,0,3
-5173431,Utah,0,313,761,0
-5193707,Utah,0,0,0,5
-5203476,Utah,0,171,528,0
-5215636,Utah,0,0,0,2
-5219991,Utah,0,0,0,11
-5219993,Utah,0,0,0,7
+5173431,Utah,0,353,914,0
+5193707,Utah,0,0,4,7
+5203476,Utah,0,186,534,0
+5215636,Utah,0,0,0,3
+5219991,Utah,0,0,0,12
+5219993,Utah,0,0,-1,8
 5220596,Utah,0,45,0,0
 5258445,Utah,0,0,0,1
 5294263,Utah,56,50,83,0
@@ -8270,7 +8278,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5160224,Wagner,27,0,0,0
 5160572,Wagner,0,239,3,0
 5160579,Wagner,0,0,0,1
-5160581,Wagner,0,19,119,0
+5160581,Wagner,0,10,119,0
 5160593,Wagner,0,341,-2,0
 5160610,Wagner,0,60,7,0
 5160617,Wagner,0,65,0,0
@@ -8293,7 +8301,7 @@ athlete_id,team,pass_yds,rec_yds,rush_yds,def_plays
 5302607,Wagner,0,58,11,0
 5302613,Wagner,0,41,0,0
 5302624,Wagner,0,0,0,3
-5302638,Wagner,916,0,106,0
+5302638,Wagner,907,0,106,0
 5302641,Wagner,0,235,1,0
 5440711,Wagner,0,0,0,1
 5440713,Wagner,0,0,0,2
