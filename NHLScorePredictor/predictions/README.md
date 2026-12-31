@@ -1,6 +1,6 @@
 # NHL score predictions
 
-Updated Wed Dec 30, 2026 10:00 PM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at puck drop and graded once the final score is in.
+Updated Wed Dec 30, 2026 10:52 PM ET. Refreshed automatically several times a day during the season; each game's prediction is locked at puck drop and graded once the final score is in.
 
 Each game is simulated 10,000 times minute by minute, with pulled goalies, empty-net goals, overtime and shootouts. The predicted score is the most common final score in which the likelier winner wins; as in the official result, a shootout winner gets one extra goal. Hockey is low-scoring and luck-heavy, so read the win chance and the ranges (80% of simulated outcomes for each team) before the single score.
 
@@ -19,7 +19,7 @@ The edge columns price each side of the puck line, moneyline and total with the 
 | 2:00 PM | MTL @ TBL | MTL 2, TBL 3 | TBL 55% | MTL +120 / TBL -120 | 2.8 – 3.1 | 1–5 / 1–5 | 23% | TBL -1.5 33% | 5.9 / 5.5 (over 51%) | Jacob Fowler (expected) / Andrei Vasilevskiy (expected) | MTL -102 / TBL -118 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
 | 2:00 PM | WSH @ CBJ | WSH 4, CBJ 3 | WSH 51% | WSH -105 / CBJ +105 | 3.3 – 3.3 | 1–6 / 1–6 | 21% | WSH -1.5 31% | 6.6 / 6.5 (over 51%) | Charlie Lindgren (confirmed) / Jet Greaves (expected) | WSH -118 / CBJ -102 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
 | 3:00 PM | STL @ VGK | STL 3, VGK 4 | VGK 57% | STL +130 / VGK -130 | 2.9 – 3.4 | 1–5 / 1–6 | 22% | VGK -1.5 35% | 6.3 / 6.5 (over 46%) | Joel Hofer (expected) / Carter Hart (expected) | STL +130 / VGK -155 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
-| 6:00 PM | COL @ UTA | COL 4, UTA 3 | COL 53% | COL -115 / UTA +115 | 3.3 – 3.0 | 1–6 / 1–5 | 21% | COL -1.5 34% | 6.3 / 6.5 (over 47%) | Scott Wedgewood (expected) / Karel Vejmelka (confirmed) | COL -130 / UTA +110 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
+| 6:00 PM | COL @ UTA | COL 4, UTA 3 | COL 53% | COL -115 / UTA +115 | 3.3 – 3.0 | 1–6 / 1–5 | 21% | COL -1.5 34% | 6.3 / 6.5 (over 47%) | Scott Wedgewood (confirmed) / Karel Vejmelka (confirmed) | COL -130 / UTA +110 | no edge | no edge | no edge |
 | 8:00 PM | WPG @ CGY | WPG 4, CGY 3 | WPG 55% | WPG -120 / CGY +120 | 3.4 – 3.0 | 1–6 / 1–5 | 21% | WPG -1.5 34% | 6.4 / 6.5 (over 48%) | Stuart Skinner (expected) / Dustin Wolf (expected) | WPG -135 / CGY +114 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
 | 9:00 PM | NYR @ DAL | NYR 2, DAL 3 | DAL 60% | NYR +150 / DAL -150 | 2.7 – 3.3 | 1–5 / 1–6 | 21% | DAL -1.5 38% | 5.9 / 5.5 (over 51%) | Joonas Korpisalo (expected) / Jake Oettinger (expected) | NYR +136 / DAL -162 | waiting for confirmed goalies | waiting for confirmed goalies | waiting for confirmed goalies |
 
