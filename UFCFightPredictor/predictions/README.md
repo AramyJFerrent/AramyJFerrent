@@ -1,8 +1,8 @@
 # UFC fight predictions
 
-Updated Thu Dec 31, 2026 03:40 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Fri Jan 01, 2027 03:59 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
-Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 80% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
+Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 81% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
 The fair odds are the American odds that match the win chance with no bookmaker margin: -200 means risk $200 to win $100, +200 means risk $100 to win $200. A sportsbook only offers value on a fighter when its price beats the fair line.
 
@@ -12,51 +12,9 @@ See the backtest (backtest.md) for how these edges did against the dataset's clo
 
 No upcoming bouts found on the next cards yet.
 
-## How the 2026 predictions have done
+## How the 2027 predictions have done
 
-| Predictor | Fights | Log loss | Brier | Winners |
-|---|---|---|---|---|
-| Final prediction | 540 | 0.6225 | 0.217 | 64.3% |
-| Model alone (before the market) | 540 | 0.6367 | 0.222 | 62.8% |
-| Glicko-2 rating alone | 540 | 0.6815 | 0.244 | 57.4% |
-| Final, on fights with a price | 202 | 0.5631 | 0.191 | 71.8% |
-| Market price when predicted | 202 | 0.5724 | 0.194 | 72.3% |
-| Coin flip | 540 | 0.6931 | 0.250 | – |
-
-Log loss scores the win chances (lower is better; a coin flip scores 0.693, and the betting market about 0.61). Brier is the squared error of the win chance. Picking every betting favorite already gets about two thirds of winners right, so the win rate says little on its own.
-
-- Winner and method (six outcomes): log loss 1.569 on 539 fights, against 1.792 for guessing uniformly. The single most likely result happened 35% of the time.
-- Went the distance: predicted 48% on average, actual 44%.
-
-450 of these fights happened before the predictor went live. They are backfilled walk-forward (each fight predicted from earlier fights only, with models fitted on earlier years) using the odds dataset's approximate closing prices, which run only through March 2026, so later backfilled fights use the model alone. Every fight since is graded on the prediction logged before it started.
-
-### Edge record
-
-Every edge logged with a live prediction (the last one before the fight), at the stake and price logged with it; edges logged before edges were priced from the final prediction are left out. Pushes return the stake (a no contest voids every bet; a draw refunds the moneyline). Units are 1% of the bankroll; ROI is units won per unit staked, and expected ROI is what the edges' EVs promised.
-
-| Market | Edges | Record (W-L-P) | Staked | Units won | ROI | Expected ROI |
-|---|---|---|---|---|---|---|
-| Moneyline | 16 | 11-5-0 | 34.3 | +5.07 | +14.8% | +6.5% |
-| Round total | 0 | 0-0-0 | 0.0 | +0.00 | – | – |
-| Method of victory | 0 | 0-0-0 | 0.0 | +0.00 | – | – |
-
-### Latest results: UFC 335: Oliveira vs. Lopes
-
-| Bout | Predicted | Result | Chance given to the winner | Chance given to the exact result |
-|---|---|---|---|---|
-| Charles Oliveira vs. Diego Lopes | Oliveira 58% | Diego Lopes by KO/TKO, R1 | 42% | 22% |
-| Alex Pereira vs. Sergei Pavlovich | Pavlovich 66% | Alex Pereira by KO/TKO, R2 | 34% | 24% |
-| Brandon Moreno vs. Charles Johnson | Moreno 73% | Brandon Moreno by decision | 73% | 42% |
-| King Green vs. Jared Gordon | Green 71% | Jared Gordon by decision | 29% | 15% |
-| Damian Pinas vs. Chris Ewert | Pinas 91% | Damian Pinas by KO/TKO, R1 | 91% | 78% |
-| Kyler Phillips vs. Ethyn Ewing | Ewing 73% | Ethyn Ewing by decision | 73% | 49% |
-| Chase Hooper vs. Chris Padilla | Padilla 63% | no contest | – | – |
-| Chris Gutierrez vs. Cody Haddon | Haddon 80% | Cody Haddon by submission, R2 | 80% | 6% |
-| Quentin Pasley vs. Junior Tafa | Pasley 75% | Junior Tafa by KO/TKO, R1 | 25% | 10% |
-| Jacqueline Cavalcanti vs. Michelle Montague | Montague 58% | Michelle Montague by submission, R2 | 58% | 5% |
-| Malcolm Wellmaker vs. John Yannis | Wellmaker 55% | John Yannis by decision | 45% | 19% |
-| Angela Hill vs. Shanelle Dyer | Dyer 81% | Angela Hill by decision | 19% | 15% |
-| Roque Conceição vs. Nilson Rojas | Conceição 68% | Roque Conceição by decision | 68% | 27% |
+Nothing graded yet; results appear here after the first predicted fights.
 
 ## Top fighters by division
 
@@ -122,6 +80,6 @@ Glicko-2 rating from UFC results, with finishes counting as clearer wins than de
 
 ## Current model fit
 
-- Fitted on 5420 fights from 2016–2026.
-- Market blend: 80% weight on the de-vigged price, total slope 1.27 (above 1 stretches favorites, correcting the favorite-longshot bias). Without a price: slope 1.02 on the model alone.
-- Strongest win-model inputs (log-odds per standard deviation, A minus B): age -0.28, glicko_logit +0.21, strike_matchup +0.17, debut -0.13, age_decline -0.11, sapm -0.09.
+- Fitted on 4937 fights from 2017–2026.
+- Market blend: 81% weight on the de-vigged price, total slope 1.28 (above 1 stretches favorites, correcting the favorite-longshot bias). Without a price: slope 1.02 on the model alone.
+- Strongest win-model inputs (log-odds per standard deviation, A minus B): age -0.26, glicko_logit +0.21, strike_matchup +0.18, age_decline -0.13, debut -0.12, sapm -0.10.
