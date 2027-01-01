@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Thu Dec 31, 2026 03:39 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Thu Dec 31, 2026 09:42 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,15 +12,13 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Thu 12/31 3:45 PM | USC vs Ole Miss | USC 31, Ole Miss 38 | Ole Miss 66% | USC +195 / Ole Miss -195 | 31.4 – 38.5 | 17–46 / 24–55 | Ole Miss -3.0 / Ole Miss -7.5 | 62.6 / 71.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Thu 12/31 7:30 PM | Baylor vs Missouri | Baylor 21, Missouri 24 | Missouri 59% | Baylor +145 / Missouri -145 | 21.7 – 25.3 | 10–35 / 13–38 | Missouri -4.3 / Missouri -3.5 | 51.4 / 46.0 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Fri 1/01 12:00 PM | Iowa vs Notre Dame | Iowa 17, Notre Dame 27 | Notre Dame 76% | Iowa +320 / Notre Dame -320 | 16.8 – 26.9 | 6–29 / 13–41 | Notre Dame -8.1 / Notre Dame -10.2 | 45.0 / 43.5 | no edge | no edge | no edge | neutral site |
-| Fri 1/01 4:00 PM | BYU vs Georgia | BYU 17, Georgia 34 | Georgia 89% | BYU +780 / Georgia -780 | 16.1 – 33.2 | 6–28 / 19–49 | Georgia -13.0 / Georgia -17.5 | 45.9 / 50.0 | no edge | no edge | no edge | neutral site |
-| Fri 1/01 8:00 PM | Texas vs Wake Forest | Texas 24, Wake Forest 21 | Texas 60% | Texas -145 / Wake Forest +145 | 23.8 – 20.5 | 10–38 / 7–34 | Texas -1.4 / Texas -3.5 | 46.6 / 43.8 | no edge | no edge | no edge | neutral site |
-| Sat 1/02 12:00 PM | Oklahoma vs Wisconsin | Oklahoma 20, Wisconsin 17 | Oklahoma 57% | Oklahoma -135 / Wisconsin +135 | 20.7 – 17.9 | 7–34 / 7–31 | Oklahoma -7.6 / Oklahoma -2.2 | 39.0 / 38.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 3:30 PM | Memphis vs Louisiana Tech | Memphis 31, Louisiana Tech 24 | Memphis 74% | Memphis -280 / Louisiana Tech +280 | 32.6 – 22.9 | 17–48 / 10–36 | Memphis -1.7 / Memphis -10.5 | 55.5 / 55.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 4:30 PM | Ohio vs North Dakota State | Ohio 17, North Dakota State 27 | North Dakota State 75% | Ohio +300 / North Dakota State -300 | 17.5 – 27.2 | 7–30 / 14–42 | North Dakota State -6.9 / North Dakota State -10.0 | 45.8 / 44.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 7:30 PM | Iowa State vs LSU | Iowa State 24, LSU 31 | LSU 69% | Iowa State +225 / LSU -225 | 22.4 – 30.0 | 10–36 / 16–45 | LSU -13.7 / LSU -7.0 | 51.9 / 52.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Fri 1/01 12:00 PM | Iowa vs Notre Dame | Iowa 17, Notre Dame 27 | Notre Dame 76% | Iowa +320 / Notre Dame -320 | 16.8 – 26.9 | 6–28 / 13–41 | Notre Dame -8.1 / Notre Dame -10.2 | 45.0 / 43.5 | no edge | no edge | no edge | neutral site |
+| Fri 1/01 4:00 PM | BYU vs Georgia | BYU 14, Georgia 31 | Georgia 88% | BYU +740 / Georgia -740 | 16.0 – 33.1 | 6–28 / 17–48 | Georgia -13.0 / Georgia -17.5 | 45.9 / 49.8 | no edge | no edge | no edge | neutral site |
+| Fri 1/01 8:00 PM | Texas vs Wake Forest | Texas 24, Wake Forest 21 | Texas 60% | Texas -150 / Wake Forest +150 | 23.8 – 20.5 | 10–38 / 7–34 | Texas -1.4 / Texas -3.5 | 46.6 / 43.8 | no edge | no edge | no edge | neutral site |
+| Sat 1/02 12:00 PM | Oklahoma vs Wisconsin | Oklahoma 20, Wisconsin 17 | Oklahoma 58% | Oklahoma -140 / Wisconsin +140 | 20.7 – 17.9 | 8–34 / 7–30 | Oklahoma -7.6 / Oklahoma -2.2 | 39.0 / 38.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 3:30 PM | Memphis vs Louisiana Tech | Memphis 31, Louisiana Tech 24 | Memphis 74% | Memphis -290 / Louisiana Tech +290 | 32.3 – 22.5 | 17–48 / 10–36 | Memphis -1.7 / Memphis -10.5 | 55.5 / 54.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 4:30 PM | Ohio vs North Dakota State | Ohio 17, North Dakota State 27 | North Dakota State 76% | Ohio +310 / North Dakota State -310 | 17.3 – 27.1 | 7–30 / 14–41 | North Dakota State -6.9 / North Dakota State -10.0 | 45.8 / 44.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 7:30 PM | Iowa State vs LSU | Iowa State 24, LSU 31 | LSU 69% | Iowa State +225 / LSU -225 | 22.5 – 30.1 | 10–35 / 16–45 | LSU -13.7 / LSU -7.0 | 51.9 / 52.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 
 ## How the 2026 predictions have done
 
