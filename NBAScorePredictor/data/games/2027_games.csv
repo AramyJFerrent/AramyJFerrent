@@ -496,15 +496,15 @@ game_id,season,game_type,start,home_team,away_team,home_score,away_score,periods
 401910223,2027,R,2026-12-31 02:00:00+00:00,PHX,PHI,123.0,117.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
 401910224,2027,R,2026-12-31 02:00:00+00:00,UTA,NYK,111.0,115.0,4.0,False,Delta Center,Salt Lake City,UT
 401910225,2027,R,2026-12-31 03:00:00+00:00,GSW,HOU,106.0,105.0,4.0,False,Chase Center,San Francisco,CA
-401910226,2027,R,2026-12-31 18:00:00+00:00,CHA,SAS,,,,False,Spectrum Center,Charlotte,NC
-401910227,2027,R,2026-12-31 20:00:00+00:00,ATL,MIL,,,,False,State Farm Arena,Atlanta,GA
-401910228,2027,R,2026-12-31 20:00:00+00:00,CLE,LAC,,,,False,Rocket Arena,Cleveland,OH
-401910229,2027,R,2026-12-31 20:00:00+00:00,IND,ORL,,,,False,Gainbridge Fieldhouse,Indianapolis,IN
-401910230,2027,R,2026-12-31 21:00:00+00:00,MIN,DEN,,,,False,Target Center,Minneapolis,MN
-401910231,2027,R,2026-12-31 23:00:00+00:00,SAC,BKN,,,,False,Golden 1 Center,Sacramento,CA
-401910232,2027,R,2027-01-01 01:00:00+00:00,NOP,LAL,,,,False,Smoothie King Center,New Orleans,LA
-401910233,2027,R,2027-01-01 01:00:00+00:00,OKC,MIA,,,,False,Paycom Center,Oklahoma City,OK
-401910234,2027,R,2027-01-01 02:00:00+00:00,PHX,NYK,,,,False,Mortgage Matchup Center,Phoenix,AZ
+401910226,2027,R,2026-12-31 18:00:00+00:00,CHA,SAS,93.0,115.0,4.0,False,Spectrum Center,Charlotte,NC
+401910227,2027,R,2026-12-31 20:00:00+00:00,ATL,MIL,128.0,111.0,4.0,False,State Farm Arena,Atlanta,GA
+401910228,2027,R,2026-12-31 20:00:00+00:00,CLE,LAC,135.0,123.0,4.0,False,Rocket Arena,Cleveland,OH
+401910229,2027,R,2026-12-31 20:00:00+00:00,IND,ORL,110.0,135.0,4.0,False,Gainbridge Fieldhouse,Indianapolis,IN
+401910230,2027,R,2026-12-31 21:00:00+00:00,MIN,DEN,114.0,123.0,4.0,False,Target Center,Minneapolis,MN
+401910231,2027,R,2026-12-31 23:00:00+00:00,SAC,BKN,105.0,129.0,4.0,False,Golden 1 Center,Sacramento,CA
+401910232,2027,R,2027-01-01 01:00:00+00:00,NOP,LAL,111.0,116.0,4.0,False,Smoothie King Center,New Orleans,LA
+401910233,2027,R,2027-01-01 01:00:00+00:00,OKC,MIA,114.0,109.0,4.0,False,Paycom Center,Oklahoma City,OK
+401910234,2027,R,2027-01-01 02:00:00+00:00,PHX,NYK,121.0,102.0,4.0,False,Mortgage Matchup Center,Phoenix,AZ
 401910235,2027,R,2027-01-01 22:00:00+00:00,WAS,SAS,,,,False,Capital One Arena,Washington,DC
 401910236,2027,R,2027-01-02 00:30:00+00:00,DET,ORL,,,,False,Little Caesars Arena,Detroit,MI
 401910237,2027,R,2027-01-02 00:30:00+00:00,TOR,LAC,,,,False,Scotiabank Arena,Toronto,ON
