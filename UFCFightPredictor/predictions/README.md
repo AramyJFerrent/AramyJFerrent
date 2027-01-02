@@ -1,6 +1,6 @@
 # UFC fight predictions
 
-Updated Fri Jan 01, 2027 03:59 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
+Updated Fri Jan 01, 2027 07:56 PM ET. Refreshed automatically every day and several times on fight week; each bout's prediction is locked when its part of the card starts and graded once the result is in.
 
 Each bout gets one consistent breakdown: each fighter's chance to win, split into KO/TKO, submission and decision, and the chance it ends in each round. The win chance blends the model with the betting market (about 81% market, the weight that has predicted best on past fights) and corrects the market's habit of underrating heavy favorites. MMA is high-variance: even the most likely single result is usually well under 50%.
 
@@ -10,7 +10,33 @@ The three edge columns value every side of each market at its posted price: expe
 
 See the backtest (backtest.md) for how these edges did against the dataset's closing prices, next to the model alone, which finds a 3% edge in most fights and lost money on them. Treat these columns as a live test, tracked below, not as betting advice.
 
-No upcoming bouts found on the next cards yet.
+## UFC Fight Night: Rodriguez vs. Garcia
+
+Saturday, January 16, 2027 · first bout locks Sat Jan 16, 5:00 PM ET
+
+| Bout | Win chance | Fair odds | Market | Model alone | KO / Sub / Dec | Distance | Most likely result | Moneyline edge | Round total edge | Method edge |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Steven Asplund** vs. **Gokhan Saricam**<br>HW, 3 rds | Asplund 63% – 37% Saricam | -170 / +170 | no line yet | Asplund 63% (-170) | Asplund 40% / 3% / 20%<br>Saricam 23% / 2% / 12% | 32% | Asplund by KO/TKO (40%) | no line yet | no price yet; fair Over 1.5 -105, Under +105 | no prices yet; fair KO / Sub / Dec<br>Asplund +150 / +3170 / +400<br>Saricam +340 / +5815 / +710 |
+| **Gilbert Urbina** vs. **Robert Valentin**<br>MW, 3 rds | Urbina 53% – 47% Valentin | -115 / +115 | no line yet | Urbina 53% (-115) | Urbina 32% / 6% / 16%<br>Valentin 16% / 23% / 8% | 23% | Urbina by KO/TKO (32%) | no line yet | no price yet; fair Over 1.5 +130, Under -130 | no prices yet; fair KO / Sub / Dec<br>Urbina +215 / +1680 / +525<br>Valentin +535 / +330 / +1230 |
+| **Ryan Spann** vs. **Louie Sutherland**<br>HW, 3 rds | Spann 40% – 60% Sutherland | +150 / -150 | no line yet | Spann 40% (+150) | Spann 17% / 16% / 7%<br>Sutherland 27% / 11% / 22% | 29% | Sutherland by KO/TKO (27%) | no line yet | no price yet; fair Over 1.5 +105, Under -105 | no prices yet; fair KO / Sub / Dec<br>Spann +490 / +535 / +1240<br>Sutherland +270 / +835 / +355 |
+| **Alden Coria** vs. **Michael Aljarouj**<br>FLW, 3 rds | Coria 62% – 38% Aljarouj | -165 / +165 | no line yet | Coria 62% (-165) | Coria 13% / 18% / 31%<br>Aljarouj 9% / 12% / 17% | 48% | Coria by decision (31%) | no line yet | no price yet; fair Over 2.5 -105, Under +105 | no prices yet; fair KO / Sub / Dec<br>Coria +660 / +450 / +225<br>Aljarouj +955 / +760 / +495 |
+| **Kennedy Nzechukwu** vs. **Elisha Ellison**<br>HW, 3 rds | Nzechukwu 85% – 15% Ellison | -585 / +585 | no line yet | Nzechukwu 85% (-585) | Nzechukwu 65% / 7% / 14%<br>Ellison 8% / 2% / 5% | 19% | Nzechukwu by KO/TKO (65%) | no line yet | no price yet; fair Over 1.5 +160, Under -160 | no prices yet; fair KO / Sub / Dec<br>Nzechukwu -185 / +1400 / +625<br>Ellison +1160 / +6535 / +1845 |
+| **Sam Hughes** vs. **Karolina Kowalkiewicz**<br>W-SW, 3 rds | Hughes 75% – 25% Kowalkiewicz | -305 / +305 | no line yet | Hughes 75% (-305) | Hughes 10% / 11% / 54%<br>Kowalkiewicz 3% / 2% / 20% | 74% | Hughes by decision (54%) | no line yet | no price yet; fair Over 2.5 -315, Under +315 | no prices yet; fair KO / Sub / Dec<br>Hughes +855 / +825 / -115<br>Kowalkiewicz +3130 / +4865 / +410 |
+| **John Garza** vs. **Toshiomi Kazama**<br>BW, 3 rds | Garza 88% – 12% Kazama | -700 / +700 | no line yet | Garza 88% (-700) | Garza 46% / 10% / 31%<br>Kazama 3% / 3% / 6% | 38% | Garza by KO/TKO (46%) | no line yet | no price yet; fair Over 1.5 -130, Under +130 | no prices yet; fair KO / Sub / Dec<br>Garza +115 / +905 / +220<br>Kazama +3360 / +2985 / +1470 |
+| **Douglas da Lapa** vs. **Jackson McVey**<br>MW, 3 rds, UFC debut: Lapa | Lapa 33% – 67% McVey | +200 / -200 | no line yet | Lapa 33% (+200) | Lapa 11% / 11% / 11%<br>McVey 38% / 9% / 20% | 31% | McVey by KO/TKO (38%) | no line yet | no price yet; fair Over 1.5 -100, Under +100 | no prices yet; fair KO / Sub / Dec<br>Lapa +805 / +780 / +810<br>McVey +165 / +1040 / +405 |
+
+When it ends (either fighter):
+
+| Bout | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 | Decision |
+|---|---|---|---|---|---|---|
+| Asplund vs. Saricam | 38% | 20% | 9% |  |  | 32% |
+| Urbina vs. Valentin | 46% | 22% | 9% |  |  | 23% |
+| Spann vs. Sutherland | 40% | 21% | 9% |  |  | 29% |
+| Coria vs. Aljarouj | 27% | 17% | 8% |  |  | 48% |
+| Nzechukwu vs. Ellison | 50% | 22% | 9% |  |  | 19% |
+| Hughes vs. Kowalkiewicz | 13% | 9% | 5% |  |  | 74% |
+| Garza vs. Kazama | 34% | 19% | 9% |  |  | 38% |
+| Lapa vs. McVey | 39% | 21% | 9% |  |  | 31% |
 
 ## How the 2027 predictions have done
 
