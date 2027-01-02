@@ -1,6 +1,6 @@
 # College football score predictions
 
-Updated Fri Jan 01, 2027 03:59 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
+Updated Fri Jan 01, 2027 09:40 PM ET. Refreshed automatically every day of the season and several times on Saturdays; each game's prediction is locked at kickoff and graded once the final score is in. Scores are the most likely real scoreline near the expected points; ranges cover 80% of simulated outcomes for each team. College scores scatter widely, so read the ranges, not just the headline score.
 
 Expected points blend the model with the betting line using the weight that has predicted best in recent seasons (see Current model fit). The spread and total columns show the model's own numbers next to the line, so you can see where it disagrees. Games without a line yet use the model alone.
 
@@ -12,12 +12,10 @@ The edge columns judge each bet by its expected value per $1 staked at the poste
 
 | Kickoff (ET) | Game | Predicted score | Win chance | Fair moneyline | Expected points | 80% range | Spread: model / line | Total: model / line | Spread edge | Moneyline edge | Total edge | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Fri 1/01 4:00 PM | BYU vs Georgia | BYU 14, Georgia 31 | Georgia 90% | BYU +860 / Georgia -860 | 15.1 – 33.1 | 3–27 / 18–48 | Georgia -12.8 / Georgia -18.5 | 45.8 / 48.8 | no edge | no edge | no edge | neutral site |
-| Fri 1/01 8:00 PM | Texas vs Wake Forest | Texas 27, Wake Forest 24 | Texas 60% | Texas -150 / Wake Forest +150 | 26.4 – 23.0 | 13–41 / 10–37 | Texas -1.7 / Texas -3.5 | 46.6 / 50.0 | no edge | no edge | no edge | neutral site |
-| Sat 1/02 12:00 PM | Oklahoma vs Wisconsin | Oklahoma 20, Wisconsin 17 | Oklahoma 56% | Oklahoma -130 / Wisconsin +130 | 20.0 – 18.0 | 7–33 / 7–30 | Oklahoma -7.5 / Oklahoma -1.5 | 38.9 / 37.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 3:30 PM | Memphis vs Louisiana Tech | Memphis 31, Louisiana Tech 24 | Memphis 76% | Memphis -325 / Louisiana Tech +325 | 32.6 – 22.2 | 17–48 / 10–35 | Memphis -2.1 / Memphis -11.2 | 55.5 / 54.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 4:30 PM | Ohio vs North Dakota State | Ohio 17, North Dakota State 24 | North Dakota State 75% | Ohio +305 / North Dakota State -305 | 17.4 – 27.1 | 7–30 / 14–41 | North Dakota State -6.9 / North Dakota State -10.0 | 45.7 / 44.2 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
-| Sat 1/02 7:30 PM | Iowa State vs LSU | Iowa State 24, LSU 31 | LSU 69% | Iowa State +225 / LSU -225 | 22.5 – 30.1 | 10–36 / 16–45 | LSU -13.4 / LSU -7.0 | 51.8 / 52.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 12:00 PM | Oklahoma vs Wisconsin | Oklahoma 20, Wisconsin 17 | Oklahoma 56% | Oklahoma -125 / Wisconsin +125 | 20.3 – 18.3 | 7–34 / 7–31 | Oklahoma -7.5 / Oklahoma -1.5 | 38.9 / 38.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 3:30 PM | Memphis vs Louisiana Tech | Memphis 31, Louisiana Tech 21 | Memphis 78% | Memphis -360 / Louisiana Tech +360 | 33.3 – 21.2 | 18–48 / 9–35 | Memphis -2.1 / Memphis -13.0 | 55.5 / 54.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 4:30 PM | Ohio vs North Dakota State | Ohio 17, North Dakota State 27 | North Dakota State 76% | Ohio +315 / North Dakota State -315 | 16.9 – 26.9 | 6–29 / 13–41 | North Dakota State -6.9 / North Dakota State -10.2 | 45.7 / 43.5 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
+| Sat 1/02 7:30 PM | Iowa State vs LSU | Iowa State 24, LSU 31 | LSU 69% | Iowa State +230 / LSU -230 | 22.6 – 30.0 | 10–36 / 16–45 | LSU -13.4 / LSU -6.8 | 51.8 / 52.8 | none in bowls (opt-outs) | none in bowls (opt-outs) | none in bowls (opt-outs) | neutral site |
 
 ## How the 2026 predictions have done
 
